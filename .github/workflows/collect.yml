@@ -56,6 +56,8 @@ jobs:
         run: |
           rm -f public/data/catalog.json.tmp
           cp -r site/. public/
+          # a new address for the code on every deploy, so browsers never keep an old copy
+          sed -i -E "s/(href|src)=\"(style\.css|i18n\.js|app\.js|motion\.js)\"/\1=\"\2?v=${GITHUB_SHA::8}\"/g" public/index.html
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
