@@ -1,4 +1,4 @@
-name: Probe the profession API
+name: Gather profession data
 
 on:
   workflow_dispatch:
@@ -7,16 +7,20 @@ permissions:
   contents: read
 
 jobs:
-  probe:
+  gather:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Ask the API
+      - name: Ask the API and the wiki
         env:
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
           BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
-        run: python collector/probe.py
+        run: python collector/professions_dump.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: professions-dump
+          path: dump
