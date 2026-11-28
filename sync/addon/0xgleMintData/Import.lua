@@ -48,12 +48,13 @@ local function pairsOf(text)
   return out
 end
 
--- "low:qty|price:qty,...|day:price,..." -> low, qty, book, history
+-- "low:qty|price:qty,...|day:price,...[|gone a day]" -> low, qty, book, history, gone a day
 function F.Parse(s)
-  local head, book, hist = s:match("^([^|]*)|([^|]*)|(.*)$")
+  local head, book, hist = s:match("^([^|]*)|([^|]*)|([^|]*)")
   if not head then return nil end
   local low, qty = head:match("^(%d+):(%d+)$")
-  return tonumber(low), tonumber(qty), pairsOf(book), pairsOf(hist)
+  local gone = tonumber(s:match("^[^|]*|[^|]*|[^|]*|([%d%.]+)$") or "")
+  return tonumber(low), tonumber(qty), pairsOf(book), pairsOf(hist), gone
 end
 
 -- returns items with a fresher book, items with new history days
@@ -64,7 +65,7 @@ function F.Merge(M, house)
   local maxDays = ((P and P.MAX_DAYS) or 14) * 2
   local fresh, older = 0, 0
   for id, s in pairs(house.items) do
-    local low, qty, book, hist = F.Parse(s)
+    local low, qty, book, hist, gone = F.Parse(s)
     if low or (hist and #hist > 0) then
       local e = prices[id]
       if not e then
@@ -94,6 +95,8 @@ function F.Merge(M, house)
           older = older + 1
         end
       end
+      -- what really sells: the app's hourly comparisons, always the newest
+      if gone then e.v = gone end
       -- the book: only when the app saw the market after the game did
       if low and #book > 0 and house.ts > (e.t or 0) then
         while #book > maxLevels do table.remove(book) end
