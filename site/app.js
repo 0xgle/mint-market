@@ -668,10 +668,15 @@
   pages.mint = function () {
     var h = currentHouse();
     var steps = ["mint_step1", "mint_step2", "mint_step3", "mint_step4"].map(function (k) { return el("li", {}, [el("span", { html: t(k) })]); });
+    var sync = ["sync_step1", "sync_step2", "sync_step3"].map(function (k) { return el("li", {}, [el("span", { html: t(k) })]); });
     return [el("section", { class: "section" }, [el("div", { class: "wrap prose" }, [
       el("h2", { text: t("mint_title") }), el("p", { class: "lede", text: t("mint_lede") }),
+      el("h3", { text: t("sync_title") }), el("p", { text: t("sync_lede") }),
+      el("ol", { class: "steps" }, sync),
+      el("p", { style: "margin-top:22px" }, [el("a", { class: "btn primary", href: "download/MintSync.zip", download: "MintSync.zip", text: t("sync_btn") })]),
+      el("h3", { style: "margin-top:44px", text: t("manual_title") }),
       el("ol", { class: "steps" }, steps),
-      h ? el("p", { style: "margin-top:28px" }, [el("a", { class: "btn primary", href: base() + "mint/Data.lua", download: "Data.lua", text: t("mint_download", { house: houseName(h) }) })]) : null,
+      h ? el("p", { style: "margin-top:28px" }, [el("a", { class: "btn", href: base() + "mint/Data.lua", download: "Data.lua", text: t("mint_download", { house: houseName(h) }) })]) : null,
       el("p", { class: "muted", html: t("mint_note") })
     ])])];
   };

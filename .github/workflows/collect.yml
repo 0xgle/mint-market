@@ -57,6 +57,10 @@ jobs:
         run: |
           rm -f public/data/catalog.json.tmp
           cp -r site/. public/
+          # Mint Sync, ready to download from the Mint page
+          mkdir -p public/download /tmp/pack
+          cp -r sync /tmp/pack/MintSync
+          (cd /tmp/pack && zip -qr "$GITHUB_WORKSPACE/public/download/MintSync.zip" MintSync)
           # a new address for the code on every deploy, so browsers never keep an old copy
           sed -i -E "s/(href|src)=\"(style\.css|i18n\.js|app\.js|motion\.js)\"/\1=\"\2?v=${GITHUB_SHA::8}\"/g" public/index.html
 

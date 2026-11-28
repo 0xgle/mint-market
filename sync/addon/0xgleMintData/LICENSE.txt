@@ -1,0 +1,13 @@
+0xgle Mint Data
+Copyright (c) 2026 0xgle. All rights reserved.
+
+You may: use the addon, read its code, and change it for your own private use.
+
+Without written permission you may not: publish it again, copy it to other
+sites, publish forks, use its code in other addons, remove the author
+information, sell it, or use the names "0xgle" and "0xgle Mint".
+
+PL: Wolno używać addonu, czytać kod i zmieniać go na własny użytek. Bez
+pisemnej zgody nie wolno: publikować go ponownie, kopiować na inne strony,
+publikować forków, używać kodu w innych addonach, usuwać informacji o autorze,
+sprzedawać go ani używać nazw „0xgle” i „0xgle Mint”.

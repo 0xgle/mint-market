@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: |cff3ddc970xgle|r Mint Data
+## Notes: Auction prices from the Blizzard API, kept fresh by Mint Sync or the Mint Collector app. Mint reads them at login.
+## Notes-plPL: Ceny z aukcji z API Blizzarda, odświeżane przez Mint Sync albo aplikację Mint Collector. Mint czyta je przy logowaniu.
+## Author: 0xgle
+## Version: 1.0.0
+## Dependencies: 0xgleMint
+## X-License: All Rights Reserved
+## X-Copyright: (c) 2026 0xgle
+
+Data.lua
+Import.lua
