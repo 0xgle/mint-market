@@ -245,7 +245,7 @@
     var pts = values.map(function (v, i) { return (i * w / (values.length - 1)).toFixed(1) + "," + (h - 3 - (v - lo) * (h - 6) / span).toFixed(1); }).join(" ");
     var last = values[values.length - 1], first = values[0];
     return svg("svg", { class: "spark", viewBox: "0 0 " + w + " " + h, "aria-hidden": "true" },
-      [svg("polyline", { points: pts, fill: "none", stroke: last >= first ? "#3ddc97" : "#f26b5b", "stroke-width": "1.6" })]);
+      [svg("polyline", { points: pts, fill: "none", stroke: last >= first ? "#3ddc97" : "#ff6d60", "stroke-width": "1.6" })]);
   }
   function itemLink(id, right, sub) {
     return el("li", {}, [el("a", { class: "row", href: "#/item/" + id }, [
@@ -260,8 +260,8 @@
   function brand() {
     return el("a", { class: "brand", href: "#/" }, [
       svg("svg", { viewBox: "0 0 32 32", "aria-hidden": "true" }, [
-        svg("circle", { cx: 16, cy: 16, r: 14.5, fill: "none", stroke: "#e8c24a", "stroke-width": "1.5" }),
-        svg("circle", { cx: 16, cy: 16, r: 11, fill: "none", stroke: "#e8c24a", "stroke-width": ".8", "stroke-dasharray": "1.2 2" }),
+        svg("circle", { cx: 16, cy: 16, r: 14.5, fill: "none", stroke: "#e8bc5e", "stroke-width": "1.5" }),
+        svg("circle", { cx: 16, cy: 16, r: 11, fill: "none", stroke: "#e8bc5e", "stroke-width": ".8", "stroke-dasharray": "1.2 2" }),
         svg("path", { d: "M10.5 21V11.5l5.5 6 5.5-6V21", fill: "none", stroke: "#3ddc97", "stroke-width": "2.4", "stroke-linecap": "round", "stroke-linejoin": "round" })
       ]),
       el("b", { text: "Mint" }), el("span", { text: "Market" })
@@ -526,7 +526,7 @@
     }
     if (opts.usual) kids.push(svg("line", { class: "usual", x1: L, x2: W - R, y1: Y(opts.usual), y2: Y(opts.usual) }));
     kids.push(svg("polyline", { class: "line" + (opts.hour ? " hour" : ""), points: points.map(function (p) { return X(p.x).toFixed(1) + "," + Y(p.y).toFixed(1); }).join(" ") }));
-    var dot = svg("circle", { r: 5, fill: opts.hour ? "#3ddc97" : "#e8c24a", stroke: "#0b1512", "stroke-width": "2", visibility: "hidden" });
+    var dot = svg("circle", { r: 5, fill: opts.hour ? "#3ddc97" : "#e8bc5e", stroke: "#15171b", "stroke-width": "2", visibility: "hidden" });
     kids.push(dot);
     var box = svg("svg", { class: "chart", viewBox: "0 0 " + W + " " + H, role: "img", "aria-label": opts.label }, kids);
     var tip = el("div", { class: "tip" });
@@ -700,6 +700,7 @@
       var kids = pages[name](parts[1]);
       main.replaceChildren.apply(main, kids.filter(Boolean));
       if (!/^item/.test(name)) window.scrollTo(0, 0);
+      if (window.MintMotion) window.MintMotion.page(main, name);
     }).catch(function () {
       main.replaceChildren(el("div", { class: "wrap section" }, [emptyBox(t("load_failed"), t("load_failed_text"))]));
     });
