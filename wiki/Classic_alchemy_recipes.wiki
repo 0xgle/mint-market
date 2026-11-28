@@ -1,0 +1,598 @@
+{{Alchemy}}{{Alchemy recipes}}
+'''Classic alchemy recipes''' can only be learned if the player is [[train]]ed in both the [[Alchemy]] [[profession]] and the Classic Alchemy proficiency. [[Classic proficiency|Classic Alchemy proficiency]] can be learned at or above [[level]] 5 and permits progression up to 300 [[skill]] in Classic Alchemy. Classic Alchemy can be learned from many different trainers, all of which can be found [[Alchemy trainers|here]].
+
+==List of recipes==
+<small>{{Note}}This is a list compiled by a bot. To edit an item on this list, go to its individual page.</small>
+<onlyinclude>
+{{ProfessionTable|profession=Alchemy|expansion=Classic Alchemy|category=Classic alchemy recipes}}
+</onlyinclude>
+
+==Classic Era recipes==
+{{Classic only-section}}
+===Apprentice recipes (1 - 75)===
+<onlyinclude>
+{| class="darktable sortable zebra"
+|- align="center"
+! rowspan="2" | Item !! rowspan="2" | Category !! class="unsortable" rowspan="2" | [[Crafting reagent|Materials]] !! colspan="4" | Skill !! rowspan="2" | Source
+|-
+! <span class="skill-orange">Orange</span> !! <span class="skill-yellow">Yellow</span> !! <span class="skill-green">Green</span> !! <span class="skill-gray">Gray</span>
+|-
+| [[Elixir of Minor Defense]] || Elixir || 2x [[Silverleaf]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|1|55|77|95}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Elixir of Lion's Strength]] || Elixir || 1x [[Earthroot]]<br>1x [[Silverleaf]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|1|55|77|95}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Minor Healing Potion]] || Potion || 1x [[Peacebloom]]<br>1x [[Silverleaf]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|1|55|77|95}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Weak Troll's Blood Elixir]] || Elixir || 1x [[Peacebloom]]<br>2x [[Earthroot]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|15|60|85|100}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Minor Mana Potion]] || Potion || 1x [[Mageroyal]]<br>1x [[Silverleaf]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|25|65|90|105}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Minor Rejuvenation Potion]] || Potion || 2x [[Mageroyal]]<br>1x [[Peacebloom]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|40|70|95|110}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Discolored Healing Potion]] || Potion || 1x [[Discolored Worg Heart]]<br>1x [[Peacebloom]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|50|80|100|120}} || style="text-align:center" | [[Recipe: Discolored Healing Potion]]
+|-
+| [[Elixir of Minor Agility]] || Elixir || 1x [[Swiftthistle]]<br>1x [[Silverleaf]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|50|80|100|120}} || style="text-align:center" | [[Recipe: Elixir of Minor Agility]]
+|-
+| [[Elixir of Minor Fortitude]] || Elixir || 2x [[Earthroot]]<br>1x [[Peacebloom]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|50|80|100|120}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Lesser Healing Potion]] || Potion || 1x [[Minor Healing Potion]]<br>1x [[Briarthorn]] || {{RecipeTable/Difficulty|55|85|105|125}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Swiftness Potion]] || Potion || 1x [[Swiftthistle]]<br>1x [[Briarthorn]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|60|90|110|130}} || style="text-align:center" | [[Recipe: Swiftness Potion]]
+|-
+| [[Rage Potion]] || Potion || 2x [[Sharp Claw]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|60|90|110|130}} || style="text-align:center" | [[Recipe: Rage Potion]]
+|}
+===Journeyman recipes (75 - 150)===
+{| class="darktable sortable zebra"
+|- align="center"
+! rowspan="2" | Item !! rowspan="2" | Category !! class="unsortable" rowspan="2" | [[Crafting reagent|Materials]] !! colspan="4" | Skill !! rowspan="2" | Source
+|-
+! <span class="skill-orange">Orange</span> !! <span class="skill-yellow">Yellow</span> !! <span class="skill-green">Green</span> !! <span class="skill-gray">Gray</span>
+|-
+| [[Blackmouth Oil]] || Crafting reagent || 2x [[Oily Blackmouth]] || {{RecipeTable/Difficulty|80|80|90|100}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|- 
+| [[Elixir of Giant Growth]] || Elixir || 1x [[Deviate Fish]]<br> 1x [[Earthroot]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|90|120|140|160}} || style="text-align:center" | [[Recipe: Elixir of Giant Growth]]
+|-
+| [[Elixir of Water Breathing]] || Elixir || 1x [[Stranglekelp]]<br>2x [[Blackmouth Oil]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|90|120|140|160}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Elixir of Wisdom]] || Elixir || 1x [[Mageroyal]]<br>2x [[Briarthorn]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|90|120|140|160}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Holy Protection Potion]] || Potion || 1x [[Bruiseweed]]<br>1x [[Swiftthistle]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|100|130|150|170}} || style="text-align:center" | [[Recipe: Holy Protection Potion]]
+|-
+| [[Swim Speed Potion]] || Potion || 1x [[Swiftthistle]]<br>1x [[Blackmouth Oil]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|100|130|150|170}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Healing Potion]] || Potion || 1x [[Bruiseweed]]<br>1x [[Briarthorn]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|110|135|155|175}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Minor Magic Resistance Potion]] || Potion || 3x [[Mageroyal]]<br>1x [[Wild Steelbloom]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|110|135|155|175}} || style="text-align:center" | [[Recipe: Minor Magic Resistance Potion]]
+|-
+| [[Lesser Mana Potion]] || Potion || 1x [[Mageroyal]]<br>1x [[Stranglekelp]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|120|145|165|185}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Potion of Curing]] || Potion || 1x [[Large Venom Sac]]<br>1x [[Bruiseweed]]<br> 1x [[Crystal Vial]] || {{RecipeTable/Difficulty|120|145|165|185}} || style="text-align:center" | [[Recipe: Potion of Curing]]
+|- 
+| [[Strong Troll's Blood Elixir]] || Elixir || 2x [[Bruiseweed]]<br>2x [[Briarthorn]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|125|150|170|190}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Fire Oil]] || Crafting reagent || 2x [[Firefin Snapper]] || {{RecipeTable/Difficulty|130|150|160|170}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Elixir of Defense]] || Elixir || 1x [[Wild Steelbloom]]<br>1x [[Stranglekelp]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|130|155|175|195}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Elixir of Minor Accuracy]] || Elixir || 1x [[Fire Oil]]<br>2x [[Bruiseweed]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|135|150|180|200}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Shadow Protection Potion]] || Potion || 1x [[Grave Moss]]<br>1x [[Kingsblood]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|135|160|185|200}} || style="text-align:center" | [[Recipe: Shadow Protection Potion]]
+|-
+| [[Elixir of Firepower]] || Elixir || 2x [[Fire Oil]]<br>1x [[Kingsblood]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|140|165|190|205}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Elixir of Lesser Agility]] || Elixir || 1x [[Wild Steelbloom]]<br>1x [[Swiftthistle]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|140|165|190|205}} || style="text-align:center" | [[Recipe: Elixir of Lesser Agility]]
+|}
+===Expert recipes (150 - 225)===
+{| class="darktable sortable zebra"
+|- align="center"
+! rowspan="2" | Item !! rowspan="2" | Category !! class="unsortable" rowspan="2" | [[Crafting reagent|Materials]] !! colspan="4" | Skill !! rowspan="2" | Source
+|-
+! <span class="skill-orange">Orange</span> !! <span class="skill-yellow">Yellow</span> !! <span class="skill-green">Green</span> !! <span class="skill-gray">Gray</span>
+|- 
+| [[Elixir of Ogre's Strength]] || Elixir || 1x [[Earthroot]]<br>1x [[Kingsblood]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|150|175|200|215}} || style="text-align:center" | [[Recipe: Elixir of Ogre's Strength]]
+|-
+| [[Free Action Potion]] || Potion || 2x [[Blackmouth Oil]]<br>1x [[Stranglekelp]]<br>1x [[Crystal Vial]] || {{RecipeTable/Difficulty|150|175|200|215}} || style="text-align:center" | [[Recipe: Free Action Potion]]
+|-
+| [[Mana Potion]] || Potion || 1x [[Stranglekelp]]<br />1x [[Kingsblood]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|160|180|205|220}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Fire Protection Potion]] || Potion || 1x [[Small Flame Sac]]<br />1x [[Fire Oil]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|165|185|210|225}} || style="text-align:center" | [[Recipe: Fire Protection Potion]]
+|- 
+| [[Lesser Invisibility Potion]] || Potion || 1x [[Fadeleaf]]<br />1x [[Wild Steelbloom]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|165|185|210|225}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Shadow Oil]] || Item enhancement || 4x [[Fadeleaf]]<br />4x [[Grave Moss]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|165|185|210|225}} || style="text-align:center" | [[Recipe: Shadow Oil]]
+|-
+| [[Elixir of Fortitude]] || Elixir || 1x [[Wild Steelbloom]]<br />1x [[Goldthorn]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|175|195|220|235}} || style="text-align:center" | [[Recipe: Elixir of Fortitude]]
+|- 
+| [[Great Rage Potion]] || Potion || 1x [[Large Fang]]<br />1x [[Kingsblood]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|175|195|220|235}} || style="text-align:center" | [[Recipe: Great Rage Potion]]
+|-
+| [[Mighty Troll's Blood Elixir]] || Potion || 1x [[Liferoot]]<br />1x [[Bruiseweed]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|180|200|225|240}} || style="text-align:center" | [[Recipe: Mighty Troll's Blood Elixir]]
+|- 
+| [[Elixir of Agility]] || Elixir || 1x [[Stranglekelp]]<br />1x [[Goldthorn]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|185|205|230|245}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Elixir of Frost Power]] || Elixir || 2x [[Dragon's Teeth]]<br />1x [[Khadgar's Whisker]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|190|210|235|250}} || style="text-align:center" | [[Recipe: Elixir of Frost Power]]
+|-
+| [[Frost Protection Potion]] || Potion || 1x [[Dragon's Teeth]]<br />1x [[Goldthorn]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|190|210|235|250}} || style="text-align:center" | [[Recipe: Frost Protection Potion]]
+|-
+| [[Nature Protection Potion]] || Potion || 1x [[Liferoot]]<br />1x [[Stranglekelp]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|190|210|235|250}} || style="text-align:center" | [[Recipe: Nature Protection Potion]]
+|-
+| [[Elixir of Detect Lesser Invisibility]] || Elixir || 1x [[Khadgar's Whisker]]<br />1x [[Fadeleaf]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|195|215|240|255}} || style="text-align:center" | [[Recipe: Elixir of Detect Lesser Invisibility]]
+|-
+| [[Elixir of Greater Defense]] || Elixir || 1x [[Wild Steelbloom]]<br />1x [[Goldthorn]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|195|215|240|255}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Catseye Elixir]] || Elixir || 1x [[Goldthorn]]<br />1x [[Fadeleaf]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|200|220|245|260}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Frost Oil]] || Item enhancement || 1x [[Dragon's Teeth]]<br />1x [[Khadgar's Whisker]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|200|220|245|260}} || style="text-align:center" | [[Recipe: Frost Oil]]
+|-
+| [[Greater Mana Potion]] || Potion || 1x [[Khadgar's Whisker]]<br />1x [[Goldthorn]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|205|220|245|260}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Oil of Immolation]] || Item enhancement || 1x [[Goldthorn]]<br />1x [[Firebloom]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|205|220|245|260}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Goblin Rocket Fuel]] || Crafting material || 1x [[Firebloom]]<br />1x [[Volatile Rum]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|210|225|250|265}} || style="text-align:center" | [[Recipe: Goblin Rocket Fuel]]
+|-
+| [[Magic Resistance Potion]] || Potion || 1x [[Purple Lotus]]<br />1x [[Khadgar's Whisker]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|210|225|250|265}} || style="text-align:center" | [[Recipe: Magic Resistance Potion]]
+|-
+| [[Elixir of Greater Water Breathing]] || Elixir || 1x [[Ichor of Undeath]]<br />2x [[Purple Lotus]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|215|230|255|270}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|-
+| [[Lesser Stoneshield Potion]] || Potion || 1x [[Mithril Ore]]<br />1x [[Goldthorn]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|215|230|255|270}} || style="text-align:center" | [[Recipe: Lesser Stoneshield Potion]]
+|-
+| [[Restorative Potion]] || Potion || 1x [[Elemental Earth]]<br />1x [[Goldthorn]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|215|230|255|270}} || style="text-align:center" | [[Badlands Reagent Run II]]
+|-
+| [[Superior Healing Potion]] || Potion || 1x [[Sungrass]]<br />1x [[Khadgar's Whisker]]<br />1x [[Crystal Vial]] || {{RecipeTable/Difficulty|215|230|255|270}} || style="text-align:center" | [[Alchemy trainers|Trainer]]
+|}
+
+===Artisan recipes (225 - 300)===
+The Artisan Alchemy recipes are listed by their source.
+====Trainers====
+{| class="darktable sortable zebra"
+! rowspan=2 | Recipe !! rowspan=2 | Creates !! rowspan=2 | [[Crafting reagent|Materials]] !! colspan=4 | Skill Color !! rowspan=2 | Gold to Learn
+|-
+! {{RecipeTable/DifficultyHeader}}
+|-
+|Elixir of Detect Undead
+|1x [[Elixir of Detect Undead]]
+|1x [[Arthas' Tears]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|230|245|270|285}}
+|align="center"|{{cost||40}}
+|-
+|Dreamless Sleep Potion
+|1x [[Dreamless Sleep Potion]]
+|3x [[Purple Lotus]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|230|245|270|285}}
+|align="center"|{{cost||80}}
+|-
+|Arcane Elixir
+|1x [[Arcane Elixir]]
+|1x [[Blindweed]]<br>1x [[Goldthorn]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|235|250|270|290}}
+|align="center"|{{cost||96}}
+|-
+|Elixir of Greater Intellect
+|1x [[Elixir of Greater Intellect]]
+|1x [[Blindweed]]<br>1x [[Khadgar's Whisker]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|235|250|270|290}}
+|align="center"|{{cost||96}}
+|-
+|Elixir of Greater Agility
+|1x [[Elixir of Greater Agility]]
+|1x [[Sungrass]]<br>1x [[Goldthorn]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|240|255|275|295}}
+|align="center"|{{cost|1|20}}
+|-
+|Stonescale Oil
+| [[Stonescale Oil]]
+|1x [[Stonescale Eel]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|250|250|255|260}}
+|align="center"|{{cost|1|12}}
+|-
+|Elixir of Detect Demon
+|1x [[Elixir of Detect Demon]]
+|2x [[Gromsblood]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|250|265|290|305}}
+|align="center"|{{cost|1|20}}
+|-
+|Superior Mana Potion
+|1x [[Superior Mana Potion]]
+|2x [[Sungrass]]<br>2x [[Blindweed]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|260|275|300|315}}
+|align="center"|{{cost|1|60}}
+|- 
+|Major Healing Potion
+|1x [[Major Healing Potion]]
+|2x [[Golden Sansam]]<br>1x [[Mountain Silversage]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|275|290|315|330}}
+|align="center"|{{cost|1|60}}
+|-
+|Purification Potion
+|1x [[Purification Potion]]
+|2x [[Icecap]]<br>2x [[Sorrowmoss]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|285|300|325|340}}
+|align="center"|{{cost|1|60}}
+|- 
+|Adept's Elixir{{bc-inline}}
+|1x [[Adept's Elixir]]
+|1x [[Dreamfoil]]<br>1x [[Felweed]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|315|320|330}}
+|align="center"|{{cost|2}}
+|-
+|Onslaught Elixir{{bc-inline}}
+|1x [[Onslaught Elixir]]
+|1x [[Mountain Silversage]]<br>1x [[Felweed]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|315|320|330}}
+|align="center"|{{cost|2}}
+|- 
+|Volatile Healing Potion{{bc-inline}}
+|1x [[Volatile Healing Potion]]
+|1x [[Golden Sansam]]<br>1x [[Felweed]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|315|320|330}}
+|align="center"|{{cost|2}}
+|}
+====Vendors====
+{| class="darktable sortable zebra"
+! rowspan=2 | Recipe !! rowspan=2 | Creates !! rowspan=2 | [[Crafting reagent|Materials]] !! colspan=4 | Skill Color !! rowspan=2 | Gold to Buy !! rowspan=2 | Sold By 
+|-
+! {{RecipeTable/DifficultyHeader}}
+|-
+|[[Recipe: Philosopher's Stone]]
+|[[Philosopher's Stone]]
+|4x [[Iron Bar]]<br />1x [[Black Vitriol]]<br />4x [[Purple Lotus]]<br />4x [[Firebloom]]
+|{{RecipeTable/Difficulty|225|240|265|280}}
+|align="center"|{{cost||80}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Neutral||Alchemist Pestlezugg|Alchemy Supplies}} in [[Gadgetzan]]</span>
+|-
+|[[Recipe: Transmute Iron to Gold]]
+|[[Gold Bar]]
+|1x [[Iron Bar]]<br />Req.: Philosopher's Stone<br />Cooldown: 20 hours
+|{{RecipeTable/Difficulty|225|240|265|280}}
+|align="center"|{{cost||80}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Neutral||Alchemist Pestlezugg|Alchemy Supplies}} in [[Gadgetzan]]</span>
+|-
+|[[Recipe: Transmute Mithril to Truesilver]]
+|[[Truesilver Bar]]
+|1x [[Mithril Bar]]<br />Req.: Philosopher's Stone<br />Cooldown: 20 hours
+|{{RecipeTable/Difficulty|225|240|265|280}}
+|align="center"|{{cost||80}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Neutral||Alchemist Pestlezugg|Alchemy Supplies}} in [[Gadgetzan]]</span>
+|-
+|[[Recipe: Ghost Dye]]
+|1x [[Ghost Dye]]
+|2x [[Ghost Mushroom]]<br>1x [[Purple Dye]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|245|260|285|300}}
+|align="center"|{{cost||90}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Alliance||Logannas|Alchemy Supplies}} in [[Feathermoon Stronghold]]<br />
+{{npclong|Horde||Bronk|}} in [[Camp Mojache]]</span>
+|-
+|[[Recipe: Elixir of Shadow Power]]
+|1x [[Elixir of Shadow Power]]
+|3x [[Ghost Mushroom]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|250|265|290|305}}
+|align="center"|{{cost|1}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Alliance||Maria Lumere|Alchemy Supplies}} in [[Stormwind]]<br />
+{{npclong|Horde||Algernon|Alchemy Supplies}} in [[Undercity]]</span>
+|-
+|[[Recipe: Elixir of Demonslaying]]
+|1x [[Elixir of Demonslaying]]
+|1x [[Gromsblood]]<br>1x [[Ghost Mushroom]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|250|265|290|305}}
+|align="center"|{{cost|1}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Alliance||Nina Lightbrew|}} in [[Nethergarde Keep]]<br />
+{{npclong|Horde||Rartar|}} in [[Stonard]]</span>
+|-
+|[[Recipe: Elixir of Superior Defense]]
+|1x [[Elixir of Superior Defense]]
+|2x [[Stonescale Oil]]<br>1x [[Sungrass]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|265|280|305|320}}
+|align="center"|{{cost|1|30}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Alliance||Soolie Berryfizz|Alchemy Supplies}} in [[Ironforge]]<br />
+{{npclong|Horde||Kor'geld|Alchemy Supplies}} in [[Orgrimmar]]</span>
+|-
+|[[Recipe: Transmute Arcanite]]
+|1x [[Arcanite Bar]]
+|1x [[Thorium Bar]]<br>1x [[Arcane Crystal]]<br>Req.: Philosopher's Stone<br>
+|{{RecipeTable/Difficulty|275|275|280|290}}
+|align="center"|{{cost|5}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Neutral||Alchemist Pestlezugg|Alchemy Supplies}} in [[Gadgetzan]]</span>
+|-
+|[[Recipe: Transmute Fire to Earth]]
+|1x [[Essence of Earth]]
+|1x [[Essence of Fire]]<br>Req.: Philosopher's Stone<br>Cooldown: 24 hours
+|{{RecipeTable/Difficulty|275|275|285|290}}
+|align="center"|{{cost|1|50}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Neutral||Plugger Spazzring|}} in [[Blackrock Depths]]</span>
+|-
+|[[Recipe: Transmute Water to Air]]
+|1x [[Essence of Air]]
+|1x [[Essence of Water]]<br>Req.: Philosopher's Stone<br>Cooldown: 24 hours
+|{{RecipeTable/Difficulty|275|275|285|290}}
+|align="center"|{{cost|1|50}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Neutral||Magnus Frostwake|}} in [[Caer Darrow]]</span>
+|-
+|[[Recipe: Major Mana Potion]]
+|1x [[Major Mana Potion]]
+|3x [[Dreamfoil]]<br>2x [[Icecap]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|295|310|335|350}}
+|align="center"|{{cost|3}}
+|align="center"|<span style="font-size:90%; line-height:80%">{{npclong|Neutral||Magnus Frostwake|}} in [[Caer Darrow]]</span><br />
+Also a Drop From:<span style="font-size:90%; line-height:80%"><br />
+{{npc||Darkmaster Gandling|}}</span>
+|}
+====Faction Reputation====
+{| class="darktable sortable zebra"
+! rowspan=2 | Recipe !! rowspan=2 | Creates !! rowspan=2 | [[Crafting reagent|Materials]] !! colspan=4 | Skill Color !! rowspan=2 | Faction
+|-
+! {{RecipeTable/DifficultyHeader}}
+|-
+|[[Recipe: Transmute Air to Fire]]
+|1x [[Essence of Fire]]
+|1x [[Essence of Air]]<br>Req.: Philosopher's Stone<br>Cooldown: 24 hours
+|{{RecipeTable/Difficulty|275|275|285|290}}
+|align="center"|[[Argent Dawn]] (''{{reputation|Honored}}'')
+|-
+|[[Recipe: Transmute Earth to Water]]
+|1x [[Essence of Water]]
+|1x [[Essence of Earth]]<br>Req.: Philosopher's Stone<br>Cooldown: 24 hours
+|{{RecipeTable/Difficulty|275|275|285|290}}
+|align="center"|[[Timbermaw Hold (faction)|Timbermaw Hold]] (''{{reputation|Friendly}}'')
+|-
+|[[Recipe: Greater Dreamless Sleep Potion]]
+|1x [[Greater Dreamless Sleep Potion]]
+|2x [[Dreamfoil]]<br>1x [[Golden Sansam]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|275|290|315|330}}
+|align="center"|[[Zandalar Tribe]] (''{{reputation|Friendly}}'')
+|-
+|[[Recipe: Mageblood Elixir]]
+|1x [[Mageblood Elixir]]
+|1x [[Dreamfoil]]<br>2x [[Sorrowmoss]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|275|290|315|330}}
+|align="center"|[[Zandalar Tribe]] (''{{reputation|Revered}}'')
+|-
+|[[Recipe: Living Action Potion]]
+|1x [[Living Action Potion]]
+|2x [[Icecap]]<br>2x [[Mountain Silversage]]<br>2x [[Heart of the Wild (crafting reagent)]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|285|300|325|340}}
+|align="center"|[[Zandalar Tribe]] (''{{reputation|Exalted}}'')
+|-
+|[[Recipe: Major Troll's Blood Potion]]
+|1x [[Major Troll's Blood Elixir]]
+|1x [[Gromsblood]]<br>2x [[Sorrowmoss]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|290|305|330|345}}
+|align="center"|[[Zandalar Tribe]] (''{{reputation|Honored}}'')
+|-
+|[[Recipe: Transmute Elemental Fire]]
+|3x [[Elemental Fire]]
+|1x [[Heart of Fire]]<br>Req.: Philosopher's Stone<br>Cooldown: 10 minutes
+|{{RecipeTable/Difficulty|300|301|305|310}}
+|align="center"|[[Thorium Brotherhood]] (''{{reputation|Friendly}}'')
+|-
+|[[Recipe: Flask of the Titans]]
+|1x [[Flask of the Titans]]
+|7x [[Gromsblood]]<br>3x [[Stonescale Oil]]<br>1x [[Black Lotus]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|315|320|330}}
+|align="center"|{{bc-inline}}[[Sha'tar]] (''{{reputation|Exalted}}'')
+|- 
+|[[Recipe: Flask of Distilled Wisdom]]
+|1x [[Flask of Distilled Wisdom]]
+|7x [[Dreamfoil]]<br>3x [[Icecap]]<br>1x [[Black Lotus]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|315|320|330}}
+|align="center"|{{bc-inline}}[[Cenarion Expedition]] (''{{reputation|Exalted}}'')
+|-
+|[[Recipe: Flask of Supreme Power]]
+|1x [[Flask of Supreme Power]]
+|7x [[Dreamfoil]]<br>3x [[Mountain Silversage]]<br>1x [[Black Lotus]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|315|320|330}}
+|align="center"|{{bc-inline}}[[Keepers of Time]] (''{{reputation|Exalted}}'')<br />
+Also a Drop From:<span style="font-size:90%; line-height:80%"><br />
+{{npc||Ras Frostwhisper|}}
+|- 
+|[[Recipe: Flask of Chromatic Resistance]]
+|1x [[Flask of Chromatic Resistance]] 
+|7x [[Icecap]]<br>3x [[Mountain Silversage]]<br>1x [[Black Lotus]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|315|320|330}}
+|align="center"|{{bc-inline}}[[Lower City]] (''{{reputation|Exalted}}'')
+|}
+====Drops====
+{| class="darktable sortable zebra"
+! rowspan=2 | Recipe !! rowspan=2 | Creates !! rowspan=2 | [[Crafting reagent|Materials]] !! colspan=4 | Skill Color !! rowspan=2 | Source
+|-
+! {{RecipeTable/DifficultyHeader}}
+|-
+|[[Recipe: Wildvine Potion]]
+|[[Wildvine Potion]]
+|1x [[Wildvine]]<br />1x [[Purple Lotus]]<br />1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|225|240|265|280}} || style="text-align:center" | [[Troll]]s in the [[Hinterlands]] and [[Cape of Stranglethorn]]
+|-
+|[[Recipe: Invisibility Potion]]
+|[[Invisibility Potion]]
+|1x [[Ghost Mushroom]]<br>1x [[Sungrass]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|235|250|275|290}}
+|align="center"|?
+|-
+|[[Recipe: Gift of Arthas]]
+|[[Gift of Arthas]]
+|1x [[Arthas' Tears]]<br>1x [[Blindweed]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|240|255|280|295}}
+|align="center"|?
+|-
+|[[Recipe: Elixir of Dream Vision]]
+|[[Elixir of Dream Vision]]
+|3x [[Purple Lotus]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|240|255|280|295}}
+|align="center"|?
+|-
+|[[Recipe: Elixir of Giants]]
+|[[Elixir of Giants]]
+|1x [[Sungrass]]<br> 1 [[Gromsblood]]<br> 1 [[Crystal Vial]]
+|{{RecipeTable/Difficulty|245|260|285|300}}
+|align="center"|?
+|-
+|[[Recipe: Elixir of Greater Firepower]]
+|[[Elixir of Greater Firepower]]
+|3x [[Fire Oil]]<br> 3 [[Firebloom]]<br> 1 [[Crystal Vial]]
+|{{RecipeTable/Difficulty|250|265|290|305}}
+|align="center"|?
+|-
+|[[Recipe: Limited Invulnerability Potion]]
+|[[Limited Invulnerability Potion]]
+|2x [[Blindweed]]<br>1x [[Ghost Mushroom]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|250|265|290|305}}
+|align="center"|?
+|-
+|[[Recipe: Mighty Rage Potion]]
+|[[Mighty Rage Potion]]
+|3x [[Gromsblood]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|255|270|295|310}}
+|align="center"|?
+|- 
+|[[Recipe: Elixir of the Sages]]
+|[[Elixir of the Sages]]
+|1x [[Dreamfoil]]<br>2x [[Sorrowmoss]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|270|285|310|325}}
+|align="center"|?
+|-
+|[[Recipe: Transmute Undeath to Water]]
+|[[Essence of Water]]
+|1x [[Essence of Undeath]]<br>Req.: Philosopher's Stone<br>Cooldown: 24 hours
+|{{RecipeTable/Difficulty|275|275|285|290}}
+|align="center"|?
+|-
+|[[Recipe: Transmute Water to Undeath]]
+|[[Essence of Undeath]]
+|1x [[Essence of Water]]<br>Req.: Philosopher's Stone<br>Cooldown: 24 hours
+|{{RecipeTable/Difficulty|275|275|285|290}}
+|align="center"|?
+|- 
+|[[Recipe: Transmute Life to Earth]]
+|[[Essence of Earth]]
+|1x [[Living Essence]]<br>Req.: Philosopher's Stone<br>Cooldown: 24 hours
+|{{RecipeTable/Difficulty|275|275|285|290}}
+|align="center"|?
+|-
+|[[Recipe: Transmute Earth to Life]]
+|[[Living Essence]]
+|1x [[Essence of Earth]]<br>Req.: Philosopher's Stone<br>Cooldown: 24 hours
+|{{RecipeTable/Difficulty|275|275|285|290}}
+|align="center"|?
+|-
+|[[Recipe: Elixir of Brute Force]]
+|[[Elixir of Brute Force]]
+|2x [[Gromsblood]]<br>2x [[Sorrowmoss]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|275|290|315|330}}
+|align="center"|?
+|-
+|[[Recipe: Greater Stoneshield Potion]]
+|[[Greater Stoneshield Potion]]
+|3x [[Stonescale Oil]]<br>1x [[Thorium Ore]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|280|295|320|335}}
+|align="center"|?
+|-
+|[[Recipe: Elixir of the Mongoose]]
+|[[Elixir of the Mongoose]]
+|2x [[Mountain Silversage]]<br>2x [[Sorrowmoss]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|280|295|320|335}}
+|align="center"|?
+|-
+|[[Recipe: Greater Arcane Elixir]]
+|[[Greater Arcane Elixir]]
+|3x [[Dreamfoil]]<br>1x [[Mountain Silversage]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|285|300|325|340}}
+|align="center"|?
+|-
+|[[Recipe: Greater Fire Protection Potion]]
+|[[Greater Fire Protection Potion]]
+|1x [[Elemental Fire]]<br>1x [[Dreamfoil]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|290|305|330|345}}
+|align="center"|?
+|-
+|[[Recipe: Greater Frost Protection Potion]]
+|[[Greater Frost Protection Potion]]
+|1x [[Elemental Water]]<br>1x [[Dreamfoil]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|290|305|330|345}}
+|align="center"|?
+|-
+|[[Recipe: Greater Nature Protection Potion]]
+|[[Greater Nature Protection Potion]]
+|1x [[Elemental Earth]]<br>1x [[Dreamfoil]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|290|305|330|345}}
+|align="center"|?
+|-
+|[[Recipe: Greater Arcane Protection Potion]]
+|[[Greater Arcane Protection Potion]]
+|1x [[Dream Dust]]<br>1x [[Dreamfoil]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|290|305|330|345}}
+|align="center"|?
+|-
+|[[Recipe: Greater Shadow Protection Potion]]
+|[[Greater Shadow Protection Potion]]
+|1x [[Shadow Oil]] <br>1x [[Dreamfoil]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|290|305|330|345}}
+|align="center"|?
+|-
+|[[Recipe: Major Rejuvenation Potion]]
+|[[Major Rejuvenation Potion]]
+|1x [[Heart of the Wild (crafting reagent)]]<br>4x [[Golden Sansam]]<br>4x [[Dreamfoil]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|310|320|330}}
+|align="center"|?
+|- 
+|[[Recipe: Potion of Petrification]]
+|[[Potion of Petrification]]
+|7x [[Stonescale Oil]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|315|320|330}}
+|align="center"|?
+|}
+====[[Alchemy discoveries|Discovered]]====
+{| class="darktable sortable zebra"
+! rowspan=2 | Recipe !! rowspan=2 | Creates !! rowspan=2 | [[Crafting reagent|Materials]] !! colspan=4 | Skill Color !! rowspan=2 | Learn While Crafting
+|-
+! {{RecipeTable/DifficultyHeader}}
+|-
+|Flask of Blinding Light{{bc-inline}}
+|[[Flask of Blinding Light]]
+|1x [[Fel Lotus]]<br>3x [[Mana Thistle]]<br>7x [[Netherbloom]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|--|--|--}}
+|align="center"|Any Burning Crusade Recipe
+|-
+|Flask of Fortification{{bc-inline}}
+|[[Flask of Fortification]]
+|1x [[Fel Lotus]]<br>3x [[Mana Thistle]]<br>7x [[Ancient Lichen]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|--|--|--}}
+|align="center"|Any Burning Crusade Recipe
+|-
+|Flask of Mighty Restoration{{bc-inline}}
+|[[Flask of Mighty Restoration]]
+|1x [[Fel Lotus]]<br>3x [[Mana Thistle]]<br>7x [[Dreaming Glory]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|--|--|--}}
+|align="center"|Any Burning Crusade Recipe
+|-
+|Flask of Relentless Assault{{bc-inline}}
+|[[Flask of Relentless Assault]]
+|1x [[Fel Lotus]]<br>3x [[Mana Thistle]]<br>7x [[Terocone]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|--|--|--}}
+|align="center"|Any Burning Crusade Recipe
+|-
+|Flask of Pure Death{{bc-inline}}
+|[[Flask of Pure Death]]
+|1x [[Fel Lotus]]<br>3x [[Mana Thistle]]<br>7x [[Nightmare Vine]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|--|--|--}}
+|align="center"|Any Burning Crusade Recipe
+|-
+|Super Rejuvenation Potion{{bc-inline}}
+|[[Super Rejuvenation Potion]]
+|2x [[Mana Thistle]]<br>1x [[Dreaming Glory]]<br>1x [[Netherbloom]]<br>1x [[Crystal Vial]]
+|{{RecipeTable/Difficulty|300|--|--|--}}
+|align="center"|Any Burning Crusade Recipe
+|}
+====Other====
+{| class="darktable sortable zebra"
+! rowspan=2 | Recipe !! rowspan=2 | Creates !! rowspan=2 | [[Crafting reagent|Materials]] !! colspan=4 | Skill Color !! rowspan=2 | Source
+|-
+! {{RecipeTable/DifficultyHeader}}
+|-
+|Gurubashi Mojo Madness
+|3x [[Gurubashi Mojo Madness]]
+|1x [[Blood of Heroes]]<br>1x [[Black Lotus]]<br>1x [[Massive Mojo]]<br>6x [[Powerful Mojo]]
+|{{RecipeTable/Difficulty|300|315|320|330}}
+|Tablet in [[Zul'Gurub]]
+|}
+</onlyinclude>
+
+[[Category:Alchemy| Recipes01]]
+[[Category:Alchemy crafted items| Recipes01]]

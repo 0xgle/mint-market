@@ -1,0 +1,324 @@
+{{forever only|item}}
+{{Cooking}}
+{{Cooking recipes}}
+
+'''''Forever'' cooking recipes''' can be learned by characters who have picked up [[Cooking]] during {{g|forever}}. Characters can learn all three secondary professions, Cooking, [[Forever first aid recipes|First Aid]], and [[Forever fishing techniques|Fishing]], and these will not take up either of the primary profession slots.
+
+Cooking is useful at all levels, as it provides some significant buffs. Cooking pairs well with Fishing, as many cooking recipes require raw fish. The Well Fed buff from cooked foods also lasts 15-30 minutes, so food will always be in demand for leveling, dungeons, and raiding.
+
+==Notable changes==
+All cooked foods give +5% XP from kills. Many recipes have been rebalanced to make them useful or provide other effects like +[[Forever fishing techniques|Fishing]]. [[Cookie's Stirring Rod#Forever]] (from [[Cookie]] in the {{c|Deadmines}}) increases cooking speed by 25%.
+
+Three tradeskill [[Legacy System]] perks affect Cooking: [[Working Overtime (legacy talent)]], [[Dedicated Study]], and [[Master Chef]]. Additionally, [[Gourmand (legacy talent)]] in the resourcefulness tree increases the food buff time.
+
+First Aid provides five [[camping]] perks across four tiers:
+# [[Basic Campfire Kit]], places a fire that lasts for 60 minutes that allows for 3 additional camp features
+# [[Journeyman Campfire Kit]], 5 camp features (at skill 90) + [[Cookie's Feast]], Stamina food (at skill 140)
+# [[Expert Campfire Kit]], 10 camp features
+# [[Iron Oven]], Cooking crafting station
+
+Some recipes from {{g|sod}} have carried over to ''Forever''. They are marked as NEW in the table below.
+
+==Skilling up and trainers==
+Skilling up Cooking in ''Forever'' works much like it does in ''Classic''. Apprentice (1-75) and Journeyman (75-150) skills and recipes are on vendors. Trainers are in all starting areas and capital cities. Only a dozen or so recipes are taught directly by trainers, so find vendors all over the world, including at the [[Azeroth Commerce Authority]] and [[Durotar Supply and Logistics]].
+
+At skill 150, to learn the Expert (150-225) skill, purchase the [[Expert Cookbook]] from faction-aligned vendors: [[Shandrina]] at {{co|49.6|67.0|Ashenvale (Forever)}} northeast of [[Talondeep Path]] in {{c|Ashenvale}} for Alliance characters, and [[Wulan]] at {{co|26.2|69.8|Desolace (Forever)}} at [[Shadowprey Village]] in {{c|Desolace}} for Horde characters.
+
+At skill 225 and level 35, to learn the Artisan (225-300) skill, characters need to complete [[Clamlette Surprise (quest)]] from [[Dirge Quikcleave]] at {{co|52.6|28.0|Tanaris (Forever)}} at [[Gadgetzan]] in {{c|Tanaris}}.
+
+==Recipes==
+===Apprentice (1-75)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Apprentice cooking recipes
+|-
+! Item !! Skill !! New? !! Source
+|-
+| [[Basic Campfire Kit]] || 1 || {{text|uncommon|NEW}} || Automatic
+|-
+| [[Charred Wolf Meat]] || 1 || Old || Automatic
+|-
+| [[Roasted Boar Meat]] || 1 || Old || Automatic
+|-
+| [[Herb Baked Egg]] || 1 || Old || Automatic
+|-
+| [[Brilliant Smallfish]] || 1 || Old || Vendor
+|-
+| [[Slitherskin Mackerel]] || 1 || Old || Vendor
+|-
+| [[Crispy Bat Wing]] || 1 || Old || Vendor
+|-
+| [[Gingerbread Cookie]] || 1 || Old || Vendor
+|-
+| [[Spiced Wolf Meat]] || 10 || Old || Trainer
+|-
+| [[Kaldorei Spider Kabob]] || 10 || Old || Quest
+|-
+| [[Scorpid Surprise]] || 20 || Old || Vendor
+|-
+| [[Cooking Fire (ability)]] || 25 || Old || Trainer
+|-
+| [[Venomous Smoothie]] || 25 || {{text|uncommon|NEW}} || {{cost|mfvr=30}}
+|-
+| [[Skywall Souffle]] || 25 || {{text|uncommon|NEW}} || Quest
+|-
+| [[Peace Tea]] || 25 || {{text|uncommon|NEW}} || Drop
+|-
+| [[Tasty Raptor Bites]] || 25 || {{text|uncommon|NEW}} || Drop
+|-
+| [[Beer Basted Boar Ribs]] || 25 || Old || Quest
+|-
+| [[Pincer Bites]] || 35 || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Roasted Kodo Meat]] || 25 || Old || Vendor
+|-
+| [[Winter Veil Egg Nog#Classic]] || 35 || Old || Vendor
+|-
+| [[Smoked Bear Meat]] || 40 || Old || Vendor
+|-
+| [[Longjaw Mud Snapper]] || 50 || Old || Vendor
+|-
+| [[Rainbow Fin Albacore]] || 50 || Old || Vendor
+|-
+| [[Boiled Clams]] || 50 || Old || Trainer
+|-
+| [[Strider Stew]] || 50 || Old || Quest
+|-
+| [[Coyote Steak]] || 50 || Old || Trainer
+|-
+| [[Fillet of Frenzy]] || 50 || Old || Vendor
+|-
+| [[Loch Frenzy Delight]] || 50 || Old || Vendor
+|-
+| [[Goretusk Liver Pie]] || 50 || Old || Quest
+|-
+| [[Thistle Tea]] || 60 || Old || Quest
+|-
+| [[Blood Sausage]] || 60 || Old || Quest
+|-
+| [[Breakfast Omelette]] || 75 || {{text|uncommon|NEW}} || Drop
+|-
+| [[Twice-Spiced Raptor Slice]] || 75 || {{text|uncommon|NEW}} || Quest
+|-
+| [[Crab Cake]] || 75 || Old || Trainer
+|-
+| [[Westfall Stew]] || 75 || Old || Quest
+|}
+
+===Journeyman (76-150)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Journeyman cooking recipes
+|-
+! Item !! Skill !! New? !! Source
+|-
+| [[Critter Cookie]] || 80 || {{text|uncommon|NEW}} || ?
+|-
+| [[Smoked Sagefish]] || 80 || Old || Vendor
+|-
+| [[Dry Pork Ribs]] || 80 || Old || Trainer
+|-
+| [[Crocolisk Steak]] || 80 || Old || Quest
+|-
+| [[Savory Whimsyfin Delight]] || 85 || {{text|uncommon|NEW}} || Drop
+|-
+| [[Savory Deviate Delight]] || 85 || Old || Drop
+|-
+| [[Cooked Crab Claw]] || 85 || Old || Vendor
+|-
+| [[Journeyman Campfire Kit]] || 90 || {{text|uncommon|NEW}} || Drop
+|-
+| [[Clam Chowder]] || 90 || Old || Vendor
+|-
+| [[Murloc Fin Soup]] || 90 || Old || Quest
+|-
+| [[Dig Rat Stew]] || 90 || Old || Quest
+|-
+| [[Slimy Smoothie]] || 100 || {{text|uncommon|NEW}} ||  {{cost|mfvr=30}}
+|-
+| [[Royal Tea (Forever)]] || 100 || {{text|uncommon|NEW}} || Drop
+|-
+| [[Redridge Goulash]] || 100 || Old || Quest
+|-
+| [[Bristle Whisker Catfish]] || 100 || Old || Vendor
+|-
+| [[Seasoned Wolf Kabob]] || 100 || Old || Quest
+|-
+| [[Crispy Lizard Tail]] || 100 || Old || Vendor
+|-
+| [[Succulent Pork Ribs]] || 110 || Old || Drop
+|-
+| [[Gooey Spider Cake]] || 110 || Old || Quest
+|-
+| [[Lean Venison]] || 110 || Old || Vendor
+|-
+| [[Big Bear Steak]] || 110 || Old || Quest
+|-
+| [[Crocolisk Gumbo]] || 120 || Old || Quest
+|-
+| [[Mrrggl Smrrthle]] || 125 || {{text|uncommon|NEW}} || {{cost|mfvr=30}}
+|-
+| [[Root Tea]] || 125 || {{text|uncommon|NEW}} || Drop
+|-
+| [[Goblin Deviled Clams]] || 150 || Old || Trainer
+|-
+| [[Lean Wolf Steak]] || 125 || Old || Vendor
+|-
+| [[Hot Lion Chops]] || 125 || Old || Quest
+|-
+| [[Curiously Tasty Omelet]] || 130 || Old || Quest
+|-
+| [[Cookie's Feast]] || 140 || {{text|uncommon|NEW}} || Drop
+|-
+| [[Heavy Crocolisk Stew]] || 150 || Old || Vendor
+|-
+| [[Tasty Lion Steak]] || 150 || Old || Quest
+|}
+
+===Expert (151-225)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Expert cooking recipes
+|-
+! Item !! Skill !! New? !! Source
+|-
+|-
+| [[Rockscale Cod]] || 175 || Old || Vendor
+|-
+| [[Giant Scrambled Eggs]] || 175 || {{text|uncommon|NEW}} || ?
+|-
+| [[Bear Brisket]] || 175 || {{text|uncommon|NEW}} || Drop
+|-
+| [[Mithril Headed Trout]] || 175 || Old || Vendor
+|-
+| [[Jungle Stew]] || 175 || Old || Vendor
+|-
+| [[Sagefish Delight]] || 175 || Old || Vendor
+|-
+| [[Hot Wolf Ribs]] || 175 || Old || Vendor
+|-
+| [[Carrion Surprise]] || 175 || Old || Vendor
+|-
+| [[Barbecued Buzzard Wing]] || 175 || Old || Quest
+|-
+| [[Roast Raptor]] || 175 || Old || Vendor
+|-
+| [[Soothing Turtle Bisque]] || 175 || Old || Quest
+|-
+| [[Giant Clam Scorcho]] || 175 || Old || Vendor
+|-
+| [[Mystery Stew]] || 175 || Old || Vendor
+|-
+| [[Calcified Smoothie]] || 180 || {{text|uncommon|NEW}} || {{cost|mfvr=60}}
+|-
+| [[Triage Tea]] || 180 || {{text|uncommon|NEW}} || ?
+|-
+| [[Raging Raptor Ribs]] || 180 || {{text|uncommon|NEW}} || ?
+|-
+| [[Plain Ol' Paletusk]] || 185 || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Expert Campfire Kit]] || 200 || {{text|uncommon|NEW}} || ?
+|-
+| [[Spicy Smoothie]] || 200 || {{text|uncommon|NEW}} || {{cost|mfvr=60}}
+|-
+| [[Briny Seafood Stew]] || 200 || {{text|uncommon|NEW}} || ?
+|-
+| [[Sunny Tea]] || 200 || {{text|uncommon|NEW}} || ?
+|-
+| [[Dragonbreath Chili]] || 200 || Old || Vendor
+|-
+| [[Spider Sausage]] || 200 || Old || Trainer
+|-
+| [[Heavy Kodo Stew]] || 200 || Old || Vendor
+|-
+| [[Spinefin Halibut]] || 210 || {{text|uncommon|NEW}} || ?
+|-
+| [[Goldthorn Tea]] || 215 || Old || ?
+|-
+| [[Savory Stag Sliders]] || 225 || {{text|uncommon|NEW}} || ?
+|-
+| [[Raptor Rouladen]] || 225 || {{text|uncommon|NEW}} || ?
+|-
+| [[Plated Armorfish]] || 225 || {{text|uncommon|NEW}} || ?
+|-
+| [[Spotted Yellowtail]] || 225 || Old || Vendor
+|-
+| [[Filet of Redgill]] || 225 || Old || Vendor
+|-
+| [[Cooked Glossy Mightfish]] || 225 || Old || Vendor
+|-
+| [[Spiced Chili Crab]] || 225 || Old || Vendor
+|-
+| [[Tender Wolf Steak]] || 225 || Old || Vendor
+|-
+| [[Undermine Clam Chowder]] || 225 || Old || Vendor
+|-
+| [[Monster Omelet]] || 225 || Old || Vendor
+|}
+
+===Artisan (226-300)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Artisan cooking recipes
+|-
+! Item !! Skill !! New? !! Source
+|-
+| [[Grilled Squid]] || 240 || Old || Vendor
+|-
+| [[Hot Smoked Bass]] || 240 || Old || Vendor
+|-
+| [[Wicked Smoothie]] || 250 || {{text|uncommon|NEW}} || {{cost|mfvr=90}}
+|-
+| [[Filet o' Flank]] || 250 || Old || ?
+|-
+| [[Prowler Steak]] || 250 || Old || ?
+|-
+| [[Sunrise Omelette]] || 250 || Old || ?
+|-
+| [[Sage's Tea]] || 250 || {{text|uncommon|NEW}} || ?
+|-
+| [[Poached Sunscale Salmon]] || 250 || Old || Vendor
+|-
+| [[Nightfin Soup]] || 250 || Old || Vendor
+|-
+| [[Sweetpaw Jam]] || 275 || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Steaming Stag Steak]] || 275 || {{text|uncommon|NEW}} || ?
+|-
+| [[Bear Bruscitti]] || 275 || {{text|uncommon|NEW}} || ?
+|-
+| [[Bat Hachee]] || 275 || {{text|uncommon|NEW}} || ?
+|-
+| [[Prehistoric Pulled Raptor]] || 275 || {{text|uncommon|NEW}} || ?
+|-
+| [[Savory Turtle Stew]] || 275 || {{text|uncommon|NEW}} || ?
+|-
+| [[Swiftstrike Steak]] || 275 || {{text|uncommon|NEW}} || ?
+|-
+| [[Soaring Pamplona]] || 275 || {{text|uncommon|NEW}} || ?
+|-
+| [[Clam Linguine]] || 275 || {{text|uncommon|NEW}} || ?
+|-
+| [[Flank au Poivre]] || 275 || {{text|uncommon|NEW}} || ?
+|-
+| [[Baked Salmon]] || 275 || Old || Vendor
+|-
+| [[Mightfish Steak]] || 275 || Old || Vendor
+|-
+| [[Lobster Stew]] || 275 || Old || Vendor
+|-
+| [[Runn Tum Tuber Surprise]] || 275 || Old || Drop
+|-
+| [[Grand Lobster Banquet]] || 280 || {{text|uncommon|NEW}} || ?
+|-
+| [[Specklefin Feast]] || 280 || {{text|uncommon|NEW}} || ?
+|-
+| [[Iron Oven]] || 300 || {{text|uncommon|NEW}} || ?
+|-
+| [[Dirge's Kickin' Chimaerok Chops]] || 300 || Old || Quest
+|-
+| [[Darkclaw Bisque]] || 300 || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Smoked Redgill]] || 300 || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Smoked Desert Dumplings]] || 325 || Old || ?
+|}
+
+[[Category:Cooking| Recipes]]
+[[Category:Cooking recipe items| Recipes]]

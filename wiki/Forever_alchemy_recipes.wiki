@@ -1,0 +1,446 @@
+{{Forever only|item}}
+{{Alchemy}}{{Alchemy recipes}}
+
+'''''Forever'' alchemy recipes''' can be learned by players who have chosen [[Alchemy]] as one of their two primary professions during {{g|forever}}. There are a great number of new or updated recipes from [[Classic alchemy recipes|Classic]].
+
+Alchemy is useful at all levels and pairs well with [[Forever herbalism techniques|Herbalism]] so the alchemist can gather their own reagents, as most recipes require herbs. Alchemy is also profitable, as dungeoneers and raiders will always want the consumable elixirs, flasks, and potions that alchemists can make.
+
+==Notable changes==
+Standard healing potions ([[Minor Healing Potion]] through [[Major Healing Potion]]) are now crafted by [[Forever first aid recipes|First Aid]].
+
+There are three [[Legacy Challenges]] for raising Alchemy skill, each worth one [[Legacy Point]]:
+# [[Journeyman Alchemist]] (150)
+# [[Expert Alchemist]] (225)
+# [[Artisan Alchemist]] (300)
+
+The two standard tradeskill Legacy Perks affect Alchemy: [[Working Overtime (legacy talent)]] and [[Dedicated Study]].
+
+Alchemists can provide three [[camping]] perks:
+# [[Mana Well]] (20 skill; +[[MP5]])
+# [[Fermenter]] (140 skill; +MP5, reagent crafting)
+# [[Alchemy Laboratory (Camping)]] (300 skill; +MP5, recipe crafting)
+
+Many new recipes are sold by [[Nina Surefire]] at the [[Azeroth Commerce Authority]] or [[Apothecary Durelle]] at [[Durotar Supply and Logistics]] in exchange for [[Merchant's Favor]].
+
+At 300 skill, characters can purchase the [[Alchemy Certification]] from ACA or DS&L vendors for 1000 [[Merchant's Favor]] and gain the {{title|[[the Alchemist (title)|the Alchemist]]}} title.
+
+There are a handful of {{g|sod}} recipes in ''Forever''. They are listed as NEW in the tables below.
+
+==Skilling up and trainers==
+Skilling up Alchemy in ''Forever'' works much like it does in ''Classic''. The Apprentice, Journeyman, Expert, and Artisan skills are all available at trainers in starting areas and capital cities.
+
+Make sure to keep vials handy, as alchemy recipes will require an [[Empty Vial#Forever]], [[Leaded Vial#Forever]], [[Crystal Vial (Classic)#Forever]], or [[Imbued Vial#Forever]].
+
+==Recipes==
+===Apprentice (1-75)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Apprentice alchemy recipes
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Minor Arcane Elixir]] || 1 || Elixir || {{text|uncommon|NEW}} || Automatic
+|-
+| [[Elixir of Minor Force]] || 1 || Elixir || {{text|uncommon|NEW}} || Automatic
+|-
+| [[Elixir of Minor Defense#Forever]] || 1 || Elixir || Old || Automatic
+|-
+| [[Elixir of Minor Spirit]] || 15 || Elixir || {{text|uncommon|NEW}} || Drop
+|-
+| [[Elixir of Lion's Strength#Forever]] || 15 || Elixir || Old || Trainer
+|-
+| [[Weak Troll's Blood Elixir#Forever]] || 15 || Elixir || Old || Trainer
+|-
+| [[Mana Well]] || 20 || Camping || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Minor Mageblood Elixir]] || 25 || Elixir || {{text|uncommon|NEW}} || Drop
+|-
+| [[Minor Mana Potion#Forever]] || 25 || Potion || Old || Trainer
+|-
+| [[Minor Mender's Potion]] || 30 || Potion || {{text|uncommon|NEW}} || Drop
+|-
+| [[Minor Spellblasting Potion]] || 35 || Potion || {{text|uncommon|NEW}} || Drop
+|-
+| [[Minor Frenzy Potion]] || 40 || Potion || {{text|uncommon|NEW}} || Drop
+|-
+| [[Cerulean Dye]] || 40 || Reagent || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Sulfuric Acid]] || 40 || Reagent || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Minor Rejuvenation Potion#Forever]] || 40 || Potion || Old || Trainer
+|-
+| [[Minor Cleric's Elixir]] || 45 || Elixir || {{text|uncommon|NEW}} || Drop
+|-
+| [[Minor Discolored Healing Potion]] || 50 || Potion || {{text|uncommon|NEW}} || Quest
+|-
+| [[Elixir of Minor Fortitude#Forever]] || 50 || Elixir || Old || Trainer
+|-
+| [[Elixir of Minor Agility#Forever]] || 50 || Elixir || Old || Drop
+|-
+| [[Swiftness Potion#Forever]] || 60 || Potion || Old || Drop
+|-
+| [[Rage Potion#Forever]] || 60 || Potion || Old || Vendor
+|-
+| [[Elixir of Lesser Spirit]] || 65 || Elixir || {{text|uncommon|NEW}} || {{cost|mfvr=45}}
+|-
+| [[Lesser Mageblood Elixir]] || 75 || Elixir || {{text|uncommon|NEW}} || {{cost|mfvr=45}}
+|}
+
+===Journeyman (76-150)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Journeyman alchemy recipes
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Blackmouth Oil]] || 80 || Reagent || Old || Trainer
+|-
+| [[Lesser Mender's Potion]] || 80 || Potion || {{text|uncommon|NEW}} || Drop
+|-
+| [[Lesser Discolored Healing Potion]] || 85 || Potion || {{text|uncommon|NEW}} || Special trainer
+|-
+| [[Lesser Spellblasting Potion]] || 85 || Potion || {{text|uncommon|NEW}} || Drop
+|-
+| [[Elixir of Coalesced Regret]] || 90 || Elixir || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Lesser Frenzy Potion]] || 90 || Potion || {{text|uncommon|NEW}} || Drop
+|-
+| [[Elixir of Wisdom]] || 90 || Elixir || Old || Trainer
+|-
+| [[Elixir of Giant Growth]] || 90 || Elixir || Old || Drop
+|-
+| [[Elixir of Water Breathing#Forever]] || 90 || Elixir || Old || Trainer
+|-
+| [[Lesser Cleric's Elixir]] || 95 || Elixir || {{text|uncommon|NEW}} || {{cost|mfvr=45}}
+|-
+| [[Elixir of Lesser Intellect]] || 95 || Elixir || {{text|uncommon|NEW}} || {{cost|mfvr=45}}
+|-
+| [[Swim Speed Potion]] || 100 || Potion || Old || Trainer
+|-
+| [[Holy Protection Potion]] || 100 || Potion || Old || Vendor
+|-
+| [[Minor Magic Resistance Potion]] || 110 || Potion || Old || Drop
+|-
+| [[Elixir of Spirit]] || 115 || Elixir || {{text|uncommon|NEW}} || Drop
+|-
+| [[Lesser Arcane Elixir (Forever)]] || 120 || Elixir || {{text|uncommon|NEW}} || {{cost|mfvr=45}}
+|-
+| [[Magenta Dye]] || 120 || Reagent || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Lesser Mana Potion]] || 120 || Potion || Old || Trainer
+|-
+| [[Potion of Curing#Forever]] || 120 || Potion || Old || Drop
+|-
+| [[Strong Troll's Blood Elixir#Forever]] || 125 || Elixir || Old || Trainer
+|-
+| [[Mender's Potion]] || 130 || Potion || {{text|uncommon|NEW}} || {{cost|mfvr=45}}
+|-
+| [[Fire Oil]] || 130 || Reagent || Old || Trainer
+|-
+| [[Elixir of Defense#Forever]] || 130 || Potion || Old || Trainer
+|-
+| [[Discolored Healing Potion (Forever)]] || 135 || Potion || {{text|uncommon|NEW}} || Special trainer
+|-
+| [[Spellblasting Potion]] || 135 || Potion || {{text|uncommon|NEW}} || {{cost|mfvr=45}}
+|-
+| [[Elixir of Intellect]] || 135 || Elixir || {{text|uncommon|NEW}} || Drop
+|-
+| [[Shadow Protection Potion]] || 135 || Potion || Old || Vendor
+|-
+| [[Fermenter]] || 140 || Camping || {{text|uncommon|NEW}} || Drop; [[Rath'mael]]
+|-
+| [[Frenzy Potion]] || 140 || Potion || {{text|uncommon|NEW}} || {{cost|mfvr=45}}
+|-
+| [[Elixir of Firepower#Forever]] || 140 || Elixir || Old || Trainer
+|-
+| [[Elixir of Lesser Agility]] || 140 || Elixir || Old || Drop
+|-
+| [[Cleric's Elixir]] || 145 || Elixir || {{text|uncommon|NEW}} || Drop
+|-
+| [[Elixir of Strength]] || 150 || Elixir || {{text|uncommon|NEW}} || Drop
+|-
+| [[Elixir of Fortitude (Forever)]] || 150 || Elixir || {{text|uncommon|NEW}} || Drop
+|-
+| [[Free Action Potion]] || 150 || Potion || Old || Vendor
+|-
+| [[Elixir of Ogre's Strength#Forever]] || 150 || Elixir || Old || Drop
+|}
+
+===Expert (151-225)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Expert alchemy recipes
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Mana Potion]] || 160 || Elixir || Old || Trainer
+|-
+| [[Elixir of Greater Spirit]] || 165 || Elixir || {{text|uncommon|NEW}} || {{text|friendly|Friendly}}; {{cost|mfvr=120}}
+|-
+| [[Lesser Invisibility Potion]] || 165 || Potion || Old || Trainer
+|-
+| [[Shadow Oil]] || 165 || Reagent || Old || Vendor
+|-
+| [[Fire Protection Potion]] || 165 || Potion || Old || Vendor
+|-
+| [[Greater Discolored Healing Potion]] || 175 || Potion || {{text|uncommon|NEW}} || Special trainer
+|-
+| [[Greater Mageblood Elixir]] || 175 || Elixir || {{text|uncommon|NEW}} || {{text|friendly|Friendly}}; {{cost|mfvr=120}}
+|-
+| [[Great Rage Potion]] || 175 || Potion || Old || Vendor
+|-
+| [[Elixir of Fortitude#Forever]] || 165 || Elixir || Old || Trainer
+|-
+| [[Greater Mender's Potion]] || 180 || Potion || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Major Troll's Blood Elixir#Forever]] || 180 || Elixir || Old || Drop
+|-
+| [[Greater Spellblasting Potion]] || 185 || Potion || {{text|uncommon|NEW}} || Quest
+|-
+| [[Elixir of Agility]] || 185 || Elixir || Old || Trainer
+|-
+| [[Greater Frenzy Potion]] || 190 || Potion || {{text|uncommon|NEW}} || Quest
+|-
+| [[Frost Protection Potion]] || 190 || Elixir || Old || Vendor
+|-
+| [[Lesser Arcane Elixir]] || 190 || Elixir || Old || Vendor
+|-
+| [[Nature Protection Potion]] || 190 || Potion || Old || Vendor
+|-
+| [[Elixir of Frost Power]] || 190 || Elixir || Old || Drop
+|-
+| [[Potion of Predatory Senses]] || 195 || Potion || {{text|uncommon|NEW}} || ?
+|-
+| [[Greater Cleric's Elixir]] || 195 || Elixir || {{text|uncommon|NEW}} || {{text|friendly|Friendly}}; {{cost|mfvr=120}}
+|-
+| [[Elixir of Greater Defense#Forever]] || 195 || Elixir || Old || Trainer
+|-
+| [[Elixir of Detect Lesser Invisibility#Forever]] || 195 || Elixir || Old || Drop
+|-
+| [[Insulating Gniodine]] || 200 || Reagent || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Elixir of Greater Fortitude]] || 200 || Elixir || {{text|uncommon|NEW}} || {{text|friendly|Friendly}}; {{cost|mfvr=120}}
+|-
+| [[Frost Oil]] || 200 || Consumable || Old || Vendor
+|-
+| [[Catseye Elixir#Forever]] || 200 || Elixir || Old || Trainer
+|-
+| [[Revealing Draught]] || 205 || Reagent || {{text|uncommon|NEW}} || ?
+|-
+| [[Oil of Immolation]] || 205 || Consumable || Old || Trainer
+|-
+| [[Greater Mana Potion]] || 205 || Potion || Old || Trainer
+|-
+| [[Goblin Rocket Fuel]] || 210 || Reagent || Old || Crafted
+|-
+| [[Magic Resistance Potion]] || 210 || Potion || Old || Drop
+|-
+| [[Viridian Dye]] || 215 || Reagent || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Elixir of Greater Water Breathing#Forever]] || 215 || Elixir || Old || Trainer
+|-
+| [[Lesser Stoneshield Potion]] || 215 || Potion || Old || Quest
+|-
+| [[Restorative Potion]] || 225 || Potion || Old || ?
+|-
+| [[Mildly Irradiated Rejuvenation Potion]] || 225 || Potion || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Wildvine Potion]] || 225 || Potion || Old || Drop
+|-
+| [[Philosopher's Stone (trinket)#Forever]] || 225 || Transmute || Old || Vendor
+|-
+| [[Transmute: Iron to Gold]] || 225 || Transmute || Old || Vendor
+|-
+| [[Transmute: Mithril to Truesilver]] || 225 || Transmute || Old || Vendor
+|}
+
+===Artisan (226-300)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Artisan alchemy recipes
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Superior Discolored Healing Potion]] || 230 || Potion || {{text|uncommon|NEW}} || Special trainer
+|-
+| [[Superior Mender's Potion]] || 230 || Potion || {{text|uncommon|NEW}} || ?
+|-
+| [[Elixir of Detect Undead#Forever]] || 230 || Elixir || Old || Trainer
+|-
+| [[Dreamless Sleep Potion]] || 230 || Potion || Old || Trainer
+|-
+| [[Superior Spellblasting Potion]] || 235 || Potion || {{text|uncommon|NEW}} || ?
+|-
+| [[Arcane Elixir]] || 235 || Elixir || Old || Trainer
+|-
+| [[Invisibility Potion]] || 235 || Elixir || Old || Drop
+|-
+| [[Elixir of Greater Intellect]] || 235 || Elixir || Old || Trainer
+|-
+| [[Superior Frenzy Potion]] || 240 || Potion || {{text|uncommon|NEW}} || ?
+|-
+| [[Gift of Arthas]] || 240 || Elixir || Old || Drop
+|-
+| [[Elixir of Dream Vision#Forever]] || 240 || Elixir || Old || Drop
+|-
+| [[Elixir of Greater Agility]] || 240 || Elixir || Old || Trainer
+|-
+| [[Dragonfire Potion]] || 245 || Potion || {{text|uncommon|NEW}} || {{text|friendly|Friendly}}; {{cost|mfvr=120}}
+|-
+| [[Ghost Dye]] || 245 || Reagent || Old || Vendor
+|-
+| [[Elixir of Giants#Forever]] || 245 || Elixir || Old || Drop
+|-
+| [[Jar of Nightmarish Mojo]] || 250 || ? || {{text|uncommon|NEW}} || ?
+|-
+| [[Flask of Restless Dreams]] || 250 || ? || {{text|uncommon|NEW}} || ?
+|-
+| [[Flask of Everlasting Nightmares]] || 250 || ? || {{text|uncommon|NEW}} || ?
+|-
+| [[Stonescale Oil]] || 250 || Reagent || Old || Trainer
+|-
+| [[Elixir of the Phalanx]] || 250 || Elixir || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Distilled Firewater]] || 250 || Potion || {{text|uncommon|NEW}} || ?
+|-
+| [[Elixir of Shadow Power]] || 250 || Elixir || Old || Vendor
+|-
+| [[Elixir of Holy Power]] || 250 || Elixir || Old || Drop
+|-
+| [[Elixir of Demonslaying#Forever]] || 250 || Potion || Old || Vendor
+|-
+| [[Elixir of Detect Demon#Forever]] || 250 || Elixir || Old || Trainer
+|-
+| [[Limited Invulnerability Potion]] || 250 || Potion || Old || Drop
+|-
+| [[Major Discolored Healing Potion]] || 250 || Potion || {{text|uncommon|NEW}} || Special trainer
+|-
+| [[Mighty Rage Potion]] || 255 || Potion || Old || Drop
+|-
+| [[Superior Mana Potion]] || 260 || Potion || Old || Vendor
+|-
+| [[Caustic Smog Potion]] || 265 || Potion || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Elixir of Greater Defense]] || 265 || Elixir || Old || Vendor
+|-
+| [[Elixir of the Sages]] || 270 || Elixir || Old || Vendor
+|-
+| [[Transmute: Legionite]] || 275 || Transmute || {{text|uncommon|NEW}} || Drop
+|-
+| [[Transmute: Arcanite]] || 275 || Transmute || Old || Vendor
+|-
+| [[Transmute: Undeath to Water]] || 275 || Transmute || Old || Drop
+|-
+| [[Transmute: Earth to Water]] || 275 || Transmute || Old || Vendor
+|-
+| [[Transmute: Air to Fire]] || 275 || Transmute || Old || Vendor
+|-
+| [[Transmute: Water to Undeath]] || 275 || Transmute || Old || Drop
+|-
+| [[Transmute: Earth to Life]] || 275 || Transmute || Old || Drop
+|-
+| [[Transmute: Water to Air]] || 275 || Transmute || Old || Vendor
+|-
+| [[Transmute: Fire to Earth]] || 275 || Transmute || Old || Vendor
+|-
+| [[Transmute: Life to Earth]] || 275 || Transmute || Old || Drop
+|-
+| [[Potion of Venomous Blood]] || 275 || Potion || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Elixir of the Whale]] || 275 || Elixir || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Elixir of Sages]] || 275 || Elixir || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Elixir of Ferocity]] || 275 || Elixir || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Elixir of Cunning]] || 275 || Elixir || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Mageblood Elixir]] || 275 || Elixir || Old || Vendor
+|-
+| [[Greater Dreamless Sleep Potion]] || 275 || Potion || Old || Vendor
+|-
+| [[Elixir of Brute Force]] || 275 || Elixir || Old || Drop
+|-
+| [[Elixir of the Owl]] || 280 || Elixir || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Potion of Elemental Purging]] || 280 || Potion || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Potion of Beast Slaying]] || 280 || Potion || {{text|uncommon|NEW}} || ?
+|-
+| [[Major Mender's Potion]] || 280 || Potion || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Elixir of the Mongoose]] || 280 || Elixir || Old || Drop
+|-
+| [[Greater Stoneshield Potion]] || 280 || Potion || Old || Drop
+|-
+| [[Major Spellblasting Potion]] || 285 || Potion || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Elixir of Wicked Regeneration]] || 285 || Elixir || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Elixir of Nature Power]] || 285 || Elixir || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Greater Arcane Elixir]] || 285 || Elixir || Old || Drop
+|-
+| [[Living Action Potion]] || 285 || Potion || Old || Vendor
+|-
+| [[Purification Potion]] || 285 || Potion || Old || Drop
+|-
+| [[Major Frenzy Potion]] || 290 || Potion || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=180}}
+|-
+| [[Greater Fire Protection Potion]] || 290 || Potion || Old || Drop
+|-
+| [[Major Troll's Blood Elixir]] || 290 || Potion || Old || Vendor
+|-
+| [[Greater Shadow Protection Potion]] || 290 || Potion || Old || Drop
+|-
+| [[Greater Frost Protection Potion]] || 290 || Potion || Old || Drop
+|-
+| [[Greater Nature Protection Potion]] || 290 || Potion || Old || Drop
+|-
+| [[Greater Arcane Protection Potion]] || 290 || Potion || Old || Drop
+|-
+| [[Major Mana Potion]] || 295 || Potion || Old || Drop
+|-
+| [[Alchemy Laboratory (Camping)]] || 300 || Camping || {{text|uncommon|NEW}} || ?
+|-
+| [[Transmute: Elemental Fire]] || 300 || Transmute || Old || Vendor
+|-
+| [[Elixir of the Grizzly]] || 300 || Elixir || {{text|uncommon|NEW}} || {{text|honored|Honored}}; {{cost|mfvr=240}}
+|-
+| [[Major Rejuvenation Potion]] || 300 || Potion || Old || Drop
+|-
+| [[Alchemist's Stone (Forever)]] || 300 || Transmute || Old || Vendor
+|-
+| [[Flask of the Titans]] || 300 || Flask || Old || Drop
+|-
+| [[Flask of Supreme Power]] || 300 || Flask || Old || Drop
+|-
+| [[Flask of Distilled Wisdom]] || 300 || Flask || Old || Drop
+|-
+| [[Flask of Chromatic Resistance]] || 300 || Flask || Old || Drop
+|-
+| [[Flask of Petrification]] || 300 || Flask || Old || Drop
+|-
+| [[Flask of Natural Accuracy]] || 300 || Flask || {{text|uncommon|NEW}} || ?
+|-
+| [[Flask of Natural Aggression]] || 300 || Flask || {{text|uncommon|NEW}} || ?
+|-
+| [[Flask of Natural Precision]] || 300 || Flask || {{text|uncommon|NEW}} || ?
+|-
+| [[Flask of Natural Swiftness]] || 300 || Flask || {{text|uncommon|NEW}} || ?
+|-
+| [[Gurubashi Mojo Madness]] || 315 || Consumable || Old || ?
+|-
+| [[Elixir of Alacrity]] || 315 || Elixir || {{text|uncommon|NEW}} || ?
+|-
+| [[Elixir of the Honey Badger]] || 315 || Elixir || {{text|uncommon|NEW}} || ?
+|-
+| [[Elixir of Ancient Knowledge]] || 315 || Elixir || {{text|uncommon|NEW}} || ?
+|-
+| [[Elixir of the Ironside]] || 315 || Elixir || {{text|uncommon|NEW}} || ?
+|-
+| [[Elixir of the Mage-Lord]] || 315 || Elixir || {{text|uncommon|NEW}} || ?
+|-
+| [[Flask of Unyielding Sorrow]] || 315 || Elixir || {{text|uncommon|NEW}} || ?
+|-
+| [[Flask of Madness]] || 315 || Elixir || {{text|uncommon|NEW}} || ?
+|}
+
+[[Category:Alchemy]]
+[[Category:Alchemy crafted items]]

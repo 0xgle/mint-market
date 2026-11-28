@@ -1,0 +1,544 @@
+{{Blacksmithing}}
+{{Blacksmithing recipes}}
+[[Classic proficiency|Classic]] [[Blacksmithing]] proficiency can be [[train]]ed as early as [[level]] 5, permits progression up to 300 [[skill]], and access to the following [[plans]]:
+
+<onlyinclude>
+{| class="darktable zebra sortable"
+|- style="text-align:center"
+! rowspan="2" | Item !! rowspan="2" | Category !! class="unsortable" rowspan="2" | Materials !! colspan="4" | Skill !! rowspan="2" | Source
+|-
+! <span class="skill-orange">Orange</span> !! <span class="skill-yellow">Yellow</span> !! <span class="skill-green">Green</span> !! <span class="skill-gray">Gray</span>
+|-
+| [[Copper Bracers]] || Wrist || 2x [[Copper Bar]] || {{RecipeTable/Difficulty|1|20|40|60}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Chain Pants]] ||Legs
+| 4x [[Copper Bar]] || {{RecipeTable/Difficulty|1|50|70|90}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Rough Copper Vest]] || Chest || 4x [[Copper Bar]] || {{RecipeTable/Difficulty|1|15|35|55}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Rough Sharpening Stone]] || Weapon enchantment || 1x [[Rough Stone]] || {{RecipeTable/Difficulty|1|15|35|55}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Rough Weightstone]] ||Weapon enchantment
+| 1x [[Rough Stone]]<br />1x [[Linen Cloth]] || {{RecipeTable/Difficulty|1|15|35|55}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Mace]] ||  || 6x [[Copper Bar]]<br />1x [[Weak Flux]]<br />2x [[Linen Cloth]] || {{RecipeTable/Difficulty|15|55|75|95}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Axe]] ||  || 6x [[Copper Bar]]<br />1x [[Weak Flux]]<br />2x [[Linen Cloth]] || {{RecipeTable/Difficulty|20|60|80|100}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Chain Boots]] || Legs || 8x [[Copper Bar]] || {{RecipeTable/Difficulty|20|60|80|100}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Shortsword]] ||  || 6x [[Copper Bar]]<br />1x [[Weak Flux]]<br />2x [[Linen Cloth]] || {{RecipeTable/Difficulty|25|65|86|105}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Rough Grinding Stone]] || Crafting material || 2x [[Rough Stone]] || {{RecipeTable/Difficulty|25|45|65|85}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Claymore]] ||  || 10x [[Copper Bar]]<br />2x [[Weak Flux]]<br />1x [[Rough Grinding Stone]]<br />1x [[Light Leather]] || {{RecipeTable/Difficulty|30|70|90|110}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Dagger]] ||  || 6x [[Copper Bar]]<br />1x [[Weak Flux]]<br />1x [[Rough Grinding Stone]]<br />1x [[Light Leather]] || {{RecipeTable/Difficulty|30|70|90|110}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Battle Axe]] ||  || 12x [[Copper Bar]]<br /> 2x [[Weak Flux]]<br />2x [[Malachite]]<br />2x [[Rough Grinding Stone]]<br />2x [[Light Leather]] || {{RecipeTable/Difficulty|35|75|95|115}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Chain Belt]] || Belt || 6x [[Copper Bar]] || {{RecipeTable/Difficulty|35|75|95|115}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Copper Chain Vest]] || Chest || 8x [[Copper Bar]]<br />2x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty|35|75|95|115}} || style="text-align:center" | [[Plans: Copper Chain Vest]]
+|-
+| [[Heavy Copper Longsword]] ||  || 10x [[Copper Bar]]<br />1x [[Tigerseye]]<br />2x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty|35|75|95|115}} || style="text-align:center" | [[Plans: Heavy Copper Longsword]]
+|-
+| [[Runed Copper Gauntlets]] || Hands || 8x [[Copper Bar]]<br />2x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty|40|80|100|120}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Runed Copper Pants]] || Legs || 8x [[Copper Bar]]<br />2x [[Fine Thread]]<br />3x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty|45|85|105|125}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Gemmed Copper Gauntlets]] || Hands || 8x [[Copper Bar]]<br />1x [[Tigerseye]]<br />1x [[Malachite]] || {{RecipeTable/Difficulty|60|100|120|140}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Coarse Sharpening Stone]] ||Weapon enchantment
+| 1x [[Coarse Stone]] || {{RecipeTable/Difficulty|-|65|72|80}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Coarse Weightstone]] ||Weapon enchantment
+| 1x [[Coarse Stone]]<br />1x [[Wool Cloth]] || {{RecipeTable/Difficulty|-|65|72|80}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Copper Maul]] ||  || 12x [[Copper Bar]]<br />2x [[Weak Flux]]<br />2x [[Light Leather]] || {{RecipeTable/Difficulty|65|105|125|125}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Thick War Axe]] || One-Hand || 10x [[Copper Bar]]<br />2x [[Weak Flux]]<br />2x [[Silver Bar]]<br />2x [[Rough Grinding Stone]]<br />2x [[Light Leather]] || {{RecipeTable/Difficulty|70|110|130|150}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Runed Copper Belt]] || Belt || 10x [[Copper Bar]] || {{RecipeTable/Difficulty|70|110|130|150}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Runed Copper Breastplate]] || Chest || 12x [[Copper Bar]]<br />1x [[Shadowgem]]<br />2x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty|80|120|140|160}} || style="text-align:center" | [[Plans: Runed Copper Breastplate]]
+|-
+| [[Runed Copper Bracers]] || Wrist || 10x [[Copper Bar]]<br />3x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty|90|115|127|140}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Copper Broadsword]] ||  || 14x [[Copper Bar]]<br />2x [[Weak Flux]]<br />2x [[Tigerseye]]<br />2x [[Medium Leather]] || {{RecipeTable/Difficulty|95|135|155|175}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Rough Bronze Boots]] || Feet || 6x [[Bronze Bar]]<br />6x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty|95|125|140|155}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Ironforge Breastplate]] || Chest || 16x [[Bronze Bar]]<br />2x [[Tigerseye]]<br />3x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty|100|140|160|180}} || style="text-align:center" | [[Plans: Ironforge Breastplate]]
+|-
+| [[Silver Skeleton Key]]<br />(Makes 2) ||  || 1x [[Silver Bar]]<br />1x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty|100|100|110|120}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Thick Bronze Darts]] ||  || 6x [[Bronze Bar]]<br />2x [[Rough Grinding Stone]]<br />1x [[Medium Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Silver Rod]] || Tools || 1x [[Silver Bar]]<br />2x [[Rough Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Big Bronze Knife]] ||  || 6x [[Bronze Bar]]<br />4x [[Weak Flux]]<br />2x [[Rough Grinding Stone]]<br />1x [[Tigerseye]]<br />1x [[Medium Leather]] || {{RecipeTable/Difficulty|105|135|150|165}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Rough Bronze Leggings]] || Legs || 6x [[Bronze Bar]] || {{RecipeTable/Difficulty|105|145|160|175}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Rough Bronze Cuirass]] ||Chest
+| 7x [[Bronze Bar]] || {{RecipeTable/Difficulty|104|145|160|175}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Pearl-Handled Dagger]] || One-Handed Weapon || 6x [[Bronze Bar]]<br />1x [[Strong Flux]]<br />2x [[Small Lustrous Pearl]]<br />2x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty|110|140|155|170}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Bronze Mace]] ||  || 6x [[Bronze Bar]]<br />4x [[Weak Flux]]<br />1x [[Medium Leather]] || {{RecipeTable/Difficulty|110|140|155|170}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Rough Bronze Shoulders]] ||Shoulder
+| 5x [[Bronze Bar]]<br />1x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty|110|140|155|170}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Bronze Axe]] ||  || 7x [[Bronze Bar]]<br />4x [[Weak Flux]]<br />1x [[Medium Leather]] || {{RecipeTable/Difficulty|115|145|160|175}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Patterned Bronze Bracers]] || Wrist || 5x [[Bronze Bar]]<br />2x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty|120|150|165|180}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Bronze Shortsword]] ||  || 5x [[Bronze Bar]]<br />4x [[Weak Flux]]<br />2x [[Medium Leather]] || {{RecipeTable/Difficulty|120|150|165|180}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Deadly Bronze Poniard]] ||  || 4x [[Bronze Bar]]<br />1x [[Strong Flux]]<br />1x [[Swiftness Potion]]<br />2x [[Shadowgem]]<br />2x [[Coarse Grinding Stone]]<br />2x [[Medium Leather]] || {{RecipeTable/Difficulty|125|155|170|185}} || style="text-align:center" | [[Plans: Deadly Bronze Poniard]]
+|-
+| [[Silvered Bronze Shoulders]] ||Shoulder
+| 8x [[Bronze Bar]]<br />2x [[Silver Bar]]<br />2x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty|125|155|170|185}} || style="text-align:center" | [[Plans: Silvered Bronze Shoulders]]
+|-
+| [[Bronze Warhammer]] ||  || 8x [[Bronze Bar]]<br />1x [[Strong Flux]]<br />1x [[Medium Leather]] || {{RecipeTable/Difficulty|125|155|170|185}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Grinding Stone]] || Crafting material || 3x [[Heavy Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Sharpening Stone]] ||Weapon enchantment
+| 1x [[Heavy Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Weightstone]] ||Weapon enchantment
+| 1x [[Heavy Stone]]<br />1x [[Wool Cloth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Bronze Mace]] ||  || 8x [[Bronze Bar]]<br />1x [[Strong Flux]]<br />1x [[Moss Agate]]<br />1x [[Shadowgem]]<br />2x [[Coarse Grinding Stone]]<br />2x [[Medium Leather]] || {{RecipeTable/Difficulty|130|160|175|190}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Silvered Bronze Boots]] || Feet || 6x [[Bronze Bar]]<br />1x [[Silver Bar]]<br />2x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty|130|160|175|190}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Silvered Bronze Breastplate]] ||Chest
+| 10x [[Bronze Bar]]<br />2x [[Silver Bar]]<br />2x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty|130|160|175|190}} || style="text-align:center" | [[Plans: Silvered Bronze Breastplate]]
+|-
+| [[Bronze Greatsword]] ||  || 12x [[Bronze Bar]]<br />2x [[Strong Flux]]<br />2x [[Medium Leather]] || {{RecipeTable/Difficulty|130|160|175|190}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Silvered Bronze Gauntlets]] || Hands || 8x [[Bronze Bar]]<br />1x [[Silver Bar]]<br />2x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty|135|165|180|195}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Bronze Battle Axe]] ||  || 14x [[Bronze Bar]]<br />1x [[Strong Flux]]<br />2x [[Medium Leather]] || {{RecipeTable/Difficulty|135|165|180|195}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Iridescent Hammer]] ||  || 10x [[Bronze Bar]]<br />1x [[Strong Flux]]<br />1x [[Iridescent Pearl]]<br />2x [[Coarse Grinding Stone]]<br />2x [[Medium Leather]] || {{RecipeTable/Difficulty|140|170|185|200}} || style="text-align:center" | [[Plans: Iridescent Hammer]]
+|-
+| [[Shining Silver Breastplate]] ||Chest
+| 20x [[Bronze Bar]]<br />2x [[Moss Agate]]<br />2x [[Lesser Moonstone]]<br />2x [[Iridescent Pearl]]<br />4x [[Silver Bar]] || {{RecipeTable/Difficulty|145|175|190|205}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Green Iron Boots]] || Feet || 6x [[Iron Bar]]<br />2x [[Coarse Grinding Stone]]<br />1x [[Green Dye]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Green Iron Boots]]
+|-
+| [[Mighty Iron Hammer]] ||  || 6x [[Iron Bar]]<br />2x [[Strong Flux]]<br />1x [[Elixir of Ogre's Strength]]<br />2x [[Lesser Moonstone]]<br />2x [[Coarse Grinding Stone]]<br />2x [[Medium Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Mighty Iron Hammer]]
+|-
+| [[Golden Skeleton Key]]<br />(Makes 2) ||  || 1x [[Gold Bar]]<br />1x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Green Iron Gauntlets]] || Legs || 4x [[Iron Bar]]<br />2x [[Small Lustrous Pearl]]<br />2x [[Coarse Grinding Stone]]<br />1x [[Green Dye]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Green Iron Gauntlets]]
+|-
+| [[Golden Rod]] || Tools || 1x [[Gold Bar]]<br />2x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Iron Buckle]] ||  || 1x [[Iron Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Iron Shield Spike]] || Shield enchantments || 6x [[Iron Bar]]<br />4x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Iron Shield Spike]]
+|-
+| [[Green Iron Leggings]] || Legs || 8x [[Iron Bar]]<br />1x [[Heavy Grinding Stone]]<br />1x [[Green Dye]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Silvered Bronze Leggings]] || Legs || 12x [[Bronze Bar]]<br />4x [[Silver Bar]]<br />2x [[Coarse Grinding Stone]] || {{RecipeTable/Difficulty|155|180|192|205}} || style="text-align:center" | [[Plans: Silvered Bronze Leggings]]
+|-
+| [[Solid Iron Maul]] ||  || 8x [[Iron Bar]]<br />2x [[Strong Flux]]<br />1x [[Heavy Grinding Stone]]<br /> 4x [[Silver Bar]]<br />2x [[Heavy Leather]] || {{RecipeTable/Difficulty|155|180|192|205}} || style="text-align:center" | [[Plans: Solid Iron Maul]]
+|-
+| [[Barbaric Iron Breastplate]] ||Chest
+| 20x [[Iron Bar]]<br />4x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Barbaric Iron Breastplate]]
+|-
+| [[Barbaric Iron Shoulders]] ||Shoulder
+| 8x [[Iron Bar]]<br />4x [[Sharp Claw]]<br />2x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Barbaric Iron Shoulders]]
+|-
+| [[Green Iron Shoulders]] || Shoulder || 7x [[Iron Bar]]<br />1x [[Heavy Grinding Stone]]<br />1x [[Green Dye]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Green Iron Shoulders]]
+|-
+| [[Hardened Iron Shortsword]] ||  || 6x [[Iron Bar]]<br />2x [[Strong Flux]]<br />1x [[Heavy Grinding Stone]]<br />2x [[Lesser Moonstone]]<br />3x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Hardened Iron Shortsword]]
+|-
+| [[Green Iron Bracers]] || Wrist || 6x [[Iron Bar]]<br />1x [[Green Dye]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Iron Counterweight]] || Weapon enchantments || 4x [[Iron Bar]]<br />2x [[Coarse Grinding Stone]]<br />1x [[Lesser Moonstone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Iron Counterweight]]
+|-
+| [[Golden Iron Destroyer]] ||  || 10x [[Iron Bar]]<br />4x [[Gold Bar]]<br />2x [[Lesser Moonstone]]<br />2x [[Strong Flux]]<br />2x [[Heavy Leather]]<br />2x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Golden Iron Destroyer]]
+|-
+| [[Golden Scale Leggings]] || Legs || 10x [[Iron Bar]]<br />2x [[Gold Bar]]<br />1x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Golden Scale Leggings]]
+|-
+| [[Green Iron Helm]] ||Head
+| |12x [[Iron Bar]]<br />1x [[Citrine]]<br />1x [[Green Dye]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Barbaric Iron Helm]] ||Head
+| 10x [[Iron Bar]]<br />2x [[Large Fang]]<br />2x [[Sharp Claw]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Barbaric Iron Helm]]
+|-
+| [[Golden Scale Shoulders]] || Shoulders || 6x [[Steel Bar]]<br />2x [[Gold Bar]]<br />1x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Golden Scale Shoulders]]
+|-
+| [[Jade Serpentblade]] ||  || 8x [[Iron Bar]]<br />2x [[Strong Flux]]<br />2x [[Heavy Grinding Stone]]<br />2x [[Jade]]<br />3x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Jade Serpentblade]]
+|-
+| [[Green Iron Hauberk]] ||  || 20x [[Iron Bar<br />4x [[Heavy Grinding Stone]]<br />2x [[Jade]]<br />2x [[Moss Agate]]<br /> 1x [[Green Leather Armor]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Barbaric Iron Boots]] || Feet || 12x [[Iron Bar]]<br />4x [[Large Fang]]<br />2x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Barbaric Iron Boots]]
+|-
+| [[Glinting Steel Dagger]] || One-Handed Weapon || 10x [[Steel Bar]]<br />2x [[Strong Flux]]<br />1x [[Moss Agate]]<br />1x [[Elemental Earth]]<br />1x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Moonsteel Broadsword]] ||  || 8x [[Steel Bar]]<br />2x [[Strong Flux]]<br />2x [[Heavy Grinding Stone]]<br />3x [[Lesser Moonstone]]<br />3x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Moonsteel Broadsword]]
+|-
+| [[Barbaric Iron Gloves]] || Hands || 14x [[Iron Bar]]<br />3x [[Heavy Grinding Stone]]<br />2x [[Large Fang]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Barbaric Iron Gloves]]
+|-
+| [[Massive Iron Axe]] ||  || 14x [[Iron Bar]]<br />2x [[Strong Flux]]<br />2x [[Heavy Grinding Stone]]<br />4x [[Gold Bar]]<br />2x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Massive Iron Axe]]
+|-
+| [[Polished Steel Boots]] || Feet || 8x [[Steel Bar]]<br />1x [[Citrine]]<br />1x [[Lesser Moonstone]]<br />2x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Polished Steel Boots]]
+|-
+| [[Golden Scale Bracers]] || Wrist || 5x [[Steel Bar]]<br />2x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Edge of Winter]] ||  || 10x [[Steel Bar]]<br />1x [[Frost Oil]]<br />2x [[Elemental Water]]<br />2x [[Elemental Air]]<br />2x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Edge of Winter]]
+|-
+| [[Golden Scale Coif]] ||  || 8x [[Steel Bar]]<br />2x [[Gold Bar]]<br />2x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Golden Scale Coif]]
+|-
+| [[Searing Golden Blade]] ||  || 10x [[Steel Bar]]<br />4x [[Gold Bar]]<br />2x [[Elemental Fire]]<br />2x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Searing Golden Blade]]
+|-
+| [[Steel Weapon Chain]] || Weapon enchantments || 8x [[Steel Bar]]<br />2x [[Heavy Grinding Stone]]<br />4x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Steel Weapon Chain]]
+|-
+| [[Golden Scale Cuirass]] || Chest || 12x [[Steel Bar]]<br />2x [[Gold Bar]]<br />4x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Golden Scale Cuirass]]
+|-
+| [[Frost Tiger Blade]] ||  || 8x [[Steel Bar]]<br />2x [[Strong Flux]]<br />2x [[Heavy Grinding Stone]]<br />2x [[Jade]]<br />1x [[Frost Oil]]<br />4x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Frost Tiger Blade]]
+|-
+| [[Golden Scale Boots]] || Feet || 10x [[Steel Bar]]<br />4x [[Gold Bar]]<br />4x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Golden Scale Boots]]
+|-
+| [[Shadow Crescent Axe]] ||  || 10x [[Steel Bar]]<br />2x [[Strong Flux]]<br />3x [[Heavy Grinding Stone]]<br />2x [[Citrine]]<br />1x [[Shadow Oil]]<br />3x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Shadow Crescent Axe]]
+|-
+| [[Steel Breastplate]] ||Chest
+| 16x [[Steel Bar]]<br />3x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Truesilver Skeleton Key]]<br />(Makes 2) ||  || 1x [[Truesilver Bar]]<br />1x [[Solid Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Whirling Steel Axes]] ||  || 5x [[Steel Bar]]<br />2x [[Elemental Air]]<br />2x [[Heavy Grinding Stone]]<br />1x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Inlaid Mithril Cylinder]] ||  || 5x [[Mithril Bar]]<br />1x [[Gold Bar]]<br />1x [[Truesilver Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Inlaid Mithril Cylinder]]
+|-
+| [[Solid Grinding Stone]] ||Crafting material
+| 4x [[Solid Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Solid Sharpening Stone]] ||Weapon enchantment
+| 1x [[Solid Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Solid Weightstone]] ||Weapon enchantment
+| 1x [[Solid Stone]]<br />1x[[Silk Cloth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Truesilver Rod]] || Tools || 1x [[Truesilver Bar]]<br />1x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Golden Scale Gauntlets]] || Hands || 10x [[Steel Bar]]<br />4x [[Gold Bar]]<br />4x [[Heavy Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Golden Scale Gauntlets]]
+|-
+| [[Heavy Mithril Gauntlet]] || Hands || 6x [[Mithril Bar]]<br />4x [[Mageweave Cloth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Mithril Shoulder]] ||Shoulder
+| 8x [[Mithril Bar]]<br />6x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Mithril Axe]] ||  || 12x [[Mithril Bar]]<br />2x [[Citrine]]<br />1x [[Solid Grinding Stone]]<br />4x [[Heavy Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Mithril Pants]] || Legs || 10x [[Mithril Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Heavy Mithril Pants]]
+|-
+| [[Mithril Scale Pants]] || Legs || 12x [[Mithril Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Mithril Scale Bracers]] || Wrists || 8x [[Mithril Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Mithril Scale Bracers]]
+|-
+| [[Mithril Shield Spike]] || Shield enchantments || 4x [[Mithril Bar]]<br />2x [[Truesilver Bar]]<br />4x [[Solid Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Mithril Shield Spike]]
+|-
+| [[Steel Plate Helm]] ||Head
+| 14x [[Steel Bar]]<br />1x [[Citrine]]<br />1x [[Solid Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Blue Glittering Axe]] ||  || 16x [[Mithril Bar]]<br />2x [[Aquamarine]]<br />1x [[Solid Grinding Stone]]<br />4x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Blue Glittering Axe]]
+|-
+| [[Ornate Mithril Gloves]] || Hands || 10x [[Mithril Bar]]<br />6x [[Mageweave Cloth]]<br />1x [[Solid Grinding Stone]]<br />1x [[Truesilver Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | Removed
+|-
+| [[Ornate Mithril Pants]] || Legs || 12x [[Mithril Bar]]<br />1x [[Solid Grinding Stone]]<br />1x [[Truesilver Bar]] || {{RecipeTable/Difficulty|220|240|250|260}} || style="text-align:center" | Removed
+|-
+| [[Truesilver Gauntlets]] || Hands || 10x [[Mithril Bar]]<br />8x [[Truesilver Bar]]<br />3x [[Aquamarine]]<br />3x [[Citrine]]<br />1x [[Guardian Gloves]]<br />2x [[Solid Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Ornate Mithril Shoulder]] || Shoulder || 12x [[Mithril Bar]]<br />6x [[Thick Leather]]<br />1x [[Truesilver Bar]] || {{RecipeTable/Difficulty|225|245|255|265}} || style="text-align:center" | Removed
+|-
+| [[Wicked Mithril Blade]] ||  || 14x [[Mithril Bar]]<br />4x [[Truesilver Bar]]<br />1x [[Solid Grinding Stone]]<br />2x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Wicked Mithril Blade]]
+|-
+| [[Big Black Mace]] ||  || 16x [[Mithril Bar]]<br />1x [[Black Pearl]]<br />4x [[Shadowgem]]<br />1x [[Solid Grinding Stone]]<br />2x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Mithril Breastplate]] ||Chest
+| 16x [[Mithril Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Orcish War Leggings]] || Legs || 12x [[Mithril Bar]]<br />1x [[Elemental Earth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Orcish War Leggings]]
+|-
+| [[Ornate Mithril Breastplate]] || Chest || 16x [[Mithril Bar]]<br />6x [[Truesilver Bar]]<br />1x [[Heart of Fire]]<br />1x [[Solid Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | Removed
+|-
+| [[Mithril Coif]] ||  || 10x [[Mithril Bar]]<br />6x [[Mageweave Cloth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Ornate Mithril Boots]] || Feet || 14x [[Mithril Bar]]<br />2x [[Truesilver Bar]]<br />5x [[Citrine]]<br />5x [[Aquamarine]]<br />1x [[Solid Grinding Stone]]<br />4x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | Removed
+|-
+| [[The Shatterer]] ||  || 24x [[Mithril Bar]]<br />4x [[Core of Earth]]<br />6x [[Truesilver Bar]]<br />5x [[Citrine]]<br />5x [[Jade]]<br />4x [[Solid Grinding Stone]]<br />4x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Mithril Boots]] || Feet || 14x [[Mithril Bar]]<br />4x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Mithril Scale Shoulders]] || Shoulders || 14x [[Mithril Bar]]<br />4x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Mithril Scale Shoulders]]
+|-
+| [[Mithril Spurs]] || Feet enchantments || 4x [[Mithril Bar]]<br />3x [[Solid Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Mithril Spurs]]
+|-
+| [[Dazzling Mithril Rapier]] ||  || 14x [[Mithril Bar]]<br />1x [[Aquamarine]]<br />2x [[Lesser Moonstone]]<br />2x [[Moss Agate]]<br />1x [[Solid Grinding Stone]]<br />2x [[Mageweave Cloth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dazzling Mithril Rapier]]
+|-
+| [[Phantom Blade]] ||  || 28x [[Mithril Bar]]<br />6x [[Breath of Wind]]<br />8x [[Truesilver Bar]]<br />2x [[Lesser Invisibility Potion]]<br />6x [[Aquamarine]]<br />4x [[Solid Grinding Stone]]<br />2x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Truesilver Breastplate]] ||Chest
+| 12x [[Mithril Bar]]<br />12x [[Truesilver Bar]]<br />2x [[Star Ruby]]<br />2x [[Black Pearl]]<br />2x [[Solid Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Heavy Mithril Helm]] ||Head
+| 14x [[Mithril Bar]]<br />1x [[Aquamarine]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Heavy Mithril Helm]]
+|-
+| [[Ornate Mithril Helm]] || Head || 16x [[Mithril Bar]]<br />2x [[Truesilver Bar]]<br />1x [[Solid Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | Removed
+|-
+| [[Runed Mithril Hammer]] ||  || 18x [[Mithril Bar]]<br />2x [[Core of Earth]]<br />1x [[Solid Grinding Stone]]<br />4x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Runed Mithril Hammer]]
+|-
+| [[Blight (polearm)]] || Two-Handed Weapon || 28x [[Mithril Bar]]<br />10x [[Ichor of Undeath]]<br />10x [[Truesilver Bar]]<br />6x [[Solid Grinding Stone]]<br />6x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Thorium Armor]] ||Chest
+| 16x [[Thorium Bar]]<br />1x [[Blue Sapphire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Thorium Armor]]
+|-
+| [[Thorium Belt]] ||  || 8x [[Thorium Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Thorium Belt]]
+|-
+| [[Dense Grinding Stone]] ||  || 4x [[Dense Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Dense Sharpening Stone]] ||  || 1x [[Dense Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Dense Weightstone]] ||  || 1x [[Dense Stone]]<br />1x [[Runecloth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Ebon Shiv]] ||  || 12x [[Mithril Bar]]<br />6x [[Truesilver Bar]]<br />2x [[Star Ruby]]<br />1x [[Solid Grinding Stone]]<br />2x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Ebon Shiv]]
+|-
+| [[Thorium Bracers]] ||  || 8x [[Thorium Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Thorium Bracers]]
+|-
+| [[Earthforged Leggings]] ||  || 16x [[Mithril Bar]]<br />2x [[Core of Earth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Light Earthforged Blade]] ||  || 12x [[Mithril Bar]]<br />4x [[Core of Earth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Light Emberforged Hammer]] ||  || 12x [[Mithril Bar]]<br />4x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Light Skyforged Axe]] ||  || 12x [[Mithril Bar]]<br />4x [[Breath of Wind]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Truesilver Champion]] ||  || 30x [[Mithril Bar]]<br />16x [[Truesilver Bar]]<br />6x [[Star Ruby]]<br />4x [[Breath of Wind]]<br />8x [[Solid Grinding Stone]]<br />6x [[Thick Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Windforged Leggings]] ||  || 16x [[Mithril Bar]]<br />2x [[Breath of Wind]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Radiant Belt]] ||  || 10x [[Thorium Bar]]<br />2x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Radiant Belt]]
+|-
+| [[Dark Iron Pulverizer]] ||  || 18x [[Dark Iron Bar]]<br />4x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Pulverizer]]
+|-
+| [[Imperial Plate Belt]] ||  || 10x [[Thorium Bar]]<br />6x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Imperial Plate Belt]]
+|-
+| [[Imperial Plate Shoulders]] ||  || 12x [[Thorium Bar]]<br />6x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Imperial Plate Shoulders]]
+|-
+| [[Wildthorn Mail]] ||  || 40x [[Thorium Bar]]<br />2x [[Enchanted Thorium Bar]]<br />4x [[Living Essence]]<br />4x [[Wildvine]]<br />1x [[Huge Emerald]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Wildthorn Mail]]
+|-
+| [[Dark Iron Mail]] ||  || 10x [[Dark Iron Bar]]<br />2x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Mail]]
+|-
+| [[Imperial Plate Bracers]] ||  || 12x [[Thorium Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Imperial Plate Bracers]]
+|-
+| [[Radiant Breastplate]] ||  || 18x [[Thorium Bar]]<br />2x [[Heart of Fire]]<br />1x [[Star Ruby]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Radiant Breastplate]]
+|-
+| [[Dark Iron Sunderer]] ||  || 26x [[Dark Iron Bar]]<br />4x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Sunderer]]
+|-
+| [[Dawn's Edge]] ||  || 30x [[Thorium Bar]]<br />4x [[Enchanted Thorium Bar]]<br />4x [[Star Ruby]]<br />4x [[Blue Sapphire]]<br />2x [[Dense Grinding Stone]]<br />4x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dawn's Edge]]
+|-
+| [[Arcanite Skeleton Key]]<br />(Makes 2) ||  || 1x [[Arcanite Bar]]<br />1x [[Dense Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Ornate Thorium Handaxe]] ||  || 20x [[Thorium Bar]]<br />2x [[Large Opal]]<br />2x [[Dense Grinding Stone]]<br />4x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Ornate Thorium Handaxe]]
+|-
+| [[Thorium Shield Spike]] ||  || 4x [[Thorium Bar]]<br />4x [[Dense Grinding Stone]]<br />2x [[Essence of Earth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Thorium Shield Spike]]
+|-
+| [[Arcanite Rod]] ||  || 3x [[Arcanite Bar]]<br />1x [[Dense Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Blazing Rapier]] ||  || 10x [[Enchanted Thorium Bar]]<br />4x [[Essence of Fire]]<br />2x [[Heart of Fire]]<br />2x [[Azerothian Diamond]]<br />2x [[Dense Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Blazing Rapier]]<br/>[[Plans: Blazing Rapier (Classic)]]
+|-
+| [[Enchanted Battlehammer]] ||  || 20x [[Thorium Bar]]<br />6x [[Enchanted Thorium Bar]]<br />2x [[Huge Emerald]]<br />4x [[Powerful Mojo]]<br />4x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Enchanted Battlehammer]]
+|-
+| [[Dark Iron Shoulders]] ||  || 6x [[Dark Iron Bar]]<br />1x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Shoulders]]
+|-
+| [[Huge Thorium Battleaxe]] ||  || 40x [[Thorium Bar]]<br />6x [[Dense Grinding Stone]]<br />6x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Huge Thorium Battleaxe]]
+|-
+| [[Thorium Boots]] ||  || 12x [[Thorium Bar]]<br />8x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Thorium Boots]]
+|-
+| [[Thorium Helm]] ||  || 24x [[Thorium Bar]]<br />1x [[Star Ruby]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Thorium Helm]]
+|-
+| [[Dark Iron Plate]] ||  || 20x [[Dark Iron Bar]]<br />8x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Plate]]
+|-
+| [[Demon Forged Breastplate]] ||  || 40x [[Thorium Bar]]<br />10x [[Demonic Rune]]<br />4x [[Blue Sapphire]]<br />4x [[Star Ruby]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Demon Forged Breastplate]]
+|-
+| [[Serenity (mace)]] ||  || 6x [[Enchanted Thorium Bar]]<br />2x [[Arcanite Bar]]<br />4x [[Powerful Mojo]]<br />2x [[Large Opal]]<br />2x [[Blue Sapphire]]<br />1x [[Huge Emerald]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Serenity]]
+|-
+| [[Radiant Gloves]] ||  || 18x [[Thorium Bar]]<br />4x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Radiant Gloves]]
+|-
+| [[Corruption (sword)]] ||  || 40x [[Thorium Bar]]<br />2x [[Arcanite Bar]]<br />16x [[Demonic Rune]]<br />8x [[Essence of Undeath]]<br />2x [[Blue Sapphire]]<br />2x [[Dense Grinding Stone]]<br />4x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Corruption]]
+|-
+| [[Dawnbringer Shoulders]] ||  || 20x [[Thorium Bar]]<br />4x [[Arcanite Bar]]<br />2x [[Huge Emerald]]<br />2x [[Essence of Water]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dawnbringer Shoulders]]
+|-
+| [[Fiery Plate Gauntlets]] ||  || 20x [[Thorium Bar]]<br />6x [[Enchanted Thorium Bar]]<br />2x [[Essence of Fire]]<br />4x [[Star Ruby]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Fiery Plate Gauntlets]]
+|-
+| [[Girdle of the Dawn]] ||  || 8x [[Thorium Bar]]<br />6x [[Truesilver Bar]]<br />1x [[Righteous Orb]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Girdle of the Dawn]]
+|-
+| [[Heavy Timbermaw Belt]] ||  || 12x [[Thorium Bar]]<br />3x [[Essence of Earth]]<br />3x [[Living Essence]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Heavy Timbermaw Belt]]
+|-
+| [[Radiant Boots]] ||  || 14x [[Thorium Bar]]<br />4x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Radiant Boots]]
+|-
+| [[Volcanic Hammer]] ||  || 30x [[Thorium Bar]]<br />4x [[Heart of Fire]]<br />4x [[Star Ruby]]<br />4x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Volcanic Hammer]]
+|-
+| [[Dark Iron Bracers]] ||  || 4x [[Dark Iron Bar]]<br />2x [[Fiery Core]]<br />2x [[Lava Core]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Bracers]]
+|-
+| [[Fiery Chain Girdle]] ||  || 6x [[Dark Iron Bar]]<br />3x [[Fiery Core]]<br />3x [[Lava Core]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Fiery Chain Girdle]]
+|-
+| [[Storm Gauntlets]] ||  || 20x [[Thorium Bar]]<br />4x [[Enchanted Thorium Bar]]<br />4x [[Essence of Water]]<br />4x [[Blue Sapphire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Storm Gauntlets]]
+|-
+| [[Imperial Plate Boots]] ||  || 18x [[Thorium Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Imperial Plate Boots]]
+|-
+| [[Imperial Plate Helm]] ||  || 18x [[Thorium Bar]]<br />1x [[Star Ruby]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Imperial Plate Helm]]
+|-
+| [[Radiant Circlet]] ||  || 18x [[Thorium Bar]]<br />4x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Radiant Circlet]]
+|-
+| [[Black Amnesty]] ||  || 3x [[Lava Core]]<br />6x [[Fiery Core]]<br />12x [[Arcanite Bar]]<br />1x [[Blood of the Mountain]]<br />4x [[Dark Iron Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Black Amnesty]]
+|-
+| [[Black Grasp of the Destroyer]] ||  || 8x [[Large Obsidian Shard]]<br />24x [[Small Obsidian Shard]]<br />8x [[Enchanted Leather]]<br />1x [[Flask of Supreme Power]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Black Grasp of the Destroyer]]
+|-
+| [[Blackfury]] ||  || 5x [[Lava Core]]<br />2x [[Fiery Core]]<br />16x [[Arcanite Bar]]<br />6x [[Dark Iron Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Blackfury]]
+|-
+| [[Blackguard]] ||  || 6x [[Lava Core]]<br />6x [[Fiery Core]]<br />10x [[Arcanite Bar]]<br />6x [[Dark Iron Bar]]<br />12x [[Guardian Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Blackguard]]
+|-
+| [[Dark Iron Boots]] ||  || 3x [[Lava Core]]<br />3x [[Fiery Core]]<br />4x [[Core Leather]]<br />6x [[Dark Iron Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Boots]]
+|-
+| [[Dark Iron Gauntlets]] ||  || 3x [[Lava Core]]<br />5x [[Fiery Core]]<br />4x [[Core Leather]]<br />4x [[Dark Iron Bar]]<br />2x [[Blood of the Mountain]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Gauntlets]]
+|-
+| [[Dark Iron Helm]] ||  || 4x [[Lava Core]]<br />2x [[Fiery Core]]<br />4x [[Dark Iron Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Helm]]
+|-
+| [[Dark Iron Leggings]] ||  || 6x [[Lava Core]]<br />4x [[Fiery Core]]<br />16x [[Dark Iron Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Leggings]]
+|-
+| [[Ebon Hand]] ||  || 4x [[Lava Core]]<br />7x [[Fiery Core]]<br />12x [[Arcanite Bar]]<br />8x [[Dark Iron Bar]]<br />4x [[Azerothian Diamond]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Ebon Hand]]
+|-
+| [[Fiery Chain Shoulders]] ||  || 5x [[Lava Core]]<br />4x [[Fiery Core]]<br />16x [[Dark Iron Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Fiery Chain Shoulders]]
+|-
+| [[Icebane Bracers]] ||  || 4x [[Frozen Rune]]<br />12x [[Thorium Bar]]<br />2x [[Arcanite Bar]]<br />2x [[Essence of Water]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | Removed
+|-
+| [[Icebane Breastplate]] ||  || 7x [[Frozen Rune]]<br />16x [[Thorium Bar]]<br />2x [[Arcanite Bar]]<br />4x [[Essence of Water]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | Removed
+|-
+| [[Icebane Gauntlets]] ||  || 5x [[Frozen Rune]]<br />12x [[Thorium Bar]]<br />2x [[Arcanite Bar]]<br />2x [[Essence of Water]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | Removed
+|-
+| [[Invulnerable Mail]] ||  || 30x [[Arcanite Bar]]<br />30x [[Enchanted Thorium Bar]]<br />6x [[Huge Emerald]]<br />6x [[Azerothian Diamond]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Invulnerable Mail]]
+|-
+| [[Jagged Obsidian Shield]] ||  || 8x [[Large Obsidian Shard]]<br />24x [[Small Obsidian Shard]]<br />8x [[Enchanted Thorium Bar]]<br />4x [[Essence of Earth || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Jagged Obsidian Shield]]
+|-
+| [[Lionheart Helm]] ||  || 80x [[Thorium Bar]]<br />12x [[Arcanite Bar]]<br />40x [[Wicked Claw]]<br />10x [[Blue Sapphire]]<br />4x [[Azerothian Diamond]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Lionheart Helm]]
+|-
+| [[Nightfall (axe)]] ||  || 8x [[Lava Core]]<br />5x [[Fiery Core]]<br />10x [[Arcanite Bar]]<br />12x [[Dark Iron Bar]]<br />4x [[Huge Emerald]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Nightfall]]
+|-
+| [[Obsidian Mail Tunic]] ||  || 15x [[Large Obsidian Shard]]<br />36x [[Small Obsidian Shard]]<br />12x [[Enchanted Leather]]<br />10x [[Guardian Stone]]<br />4x [[Azerothian Diamond]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Obsidian Mail Tunic]]
+|-
+| [[Persuader]] ||  || 15x [[Arcanite Bar]]<br />10x [[Dark Iron Bar]]<br />20x [[Essence of Undeath]]<br />20x [[Dark Rune]]<br />10x [[Devilsaur Leather]]<br />2x [[Skin of Shadow]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Persuader]]
+|-
+| [[Sageblade]] ||  || 12x [[Arcanite Bar]]<br />2x [[Nexus Crystal]]<br />2x [[Flask of Supreme Power]]<br />4x [[Enchanted Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Sageblade]]
+|-
+| [[Stronghold Gauntlets]] ||  || 15x [[Arcanite Bar]]<br />20x [[Enchanted Thorium Bar]]<br />10x [[Essence of Earth]]<br />4x [[Blue Sapphire]]<br />4x [[Large Opal]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Stronghold Gauntlets]]
+|-
+| [[Sulfuron Hammer]] ||  || 8x [[Sulfuron Ingot]]<br />20x [[Dark Iron Bar]]<br />50x [[Arcanite Bar]]<br />25x [[Essence of Fire]]<br />10x [[Blood of the Mountain]]<br />10x [[Lava Core]]<br />10x [[Fiery Core]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Sulfuron Hammer]]
+|-
+| [[Thick Obsidian Breastplate]] ||  || 18x [[Large Obsidian Shard]]<br />40x [[Small Obsidian Shard]]<br />12x [[Enchanted Thorium Bar]]<br />10x [[Essence of Earth]]<br />4x [[Huge Emerald]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Thick Obsidian Breastplate]]
+|-
+| [[Titanic Leggings]] ||  || 12x [[Arcanite Bar]]<br />20x [[Enchanted Thorium Bar]]<br />10x [[Essence of Earth]]<br />2x [[Flask of the Titans]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Titanic Leggings]]
+|-
+| [[Annihilator]] ||  || 40x [[Thorium Bar]]<br />12x [[Arcanite Bar]]<br />10x [[Essence of Undeath]]<br />8x [[Huge Emerald]]<br />2x [[Dense Grinding Stone]]<br />4x [[Enchanted Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Annihilator]]
+|-
+| [[Arcanite Champion]] ||  || 15x [[Arcanite Bar]]<br />8x [[Azerothian Diamond]]<br />1x [[Righteous Orb]]<br />4x [[Large Opal]]<br />8x [[Enchanted Leather]]<br />2x [[Dense Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Arcanite Champion]]
+|-
+| [[Arcanite Reaper]] ||  || 20x [[Arcanite Bar]]<br />6x [[Enchanted Leather]]<br />2x [[Dense Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Arcanite Reaper]]
+|-
+| [[Bloodsoul Breastplate]] ||  || 20x [[Thorium Bar]]<br />10x [[Souldarite]]<br />2x [[Bloodvine]]<br />2x [[Star Ruby]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Bloodsoul Breastplate]]
+|-
+| [[Bloodsoul Gauntlets]] ||  || 12x [[Thorium Bar]]<br />6x [[Souldarite]]<br />2x [[Bloodvine]]<br />4x [[Enchanted Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Bloodsoul Gauntlets]]
+|-
+| [[Bloodsoul Shoulders]] ||  || 16x [[Thorium Bar]]<br />8x [[Souldarite]]<br />2x [[Bloodvine]]<br />1x [[Star Ruby]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Bloodsoul Shoulders]]
+|-
+| [[Dark Iron Destroyer]] ||  || 18x [[Dark Iron Bar]]<br />12x [[Lava Core]]<br />2x [[Blood of the Mountain]]<br />2x [[Enchanted Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Destroyer]]
+|-
+| [[Dark Iron Reaver]] ||  || 16x [[Dark Iron Bar]]<br />12x [[Fiery Core]]<br />2x [[Blood of the Mountain]]<br />2x [[Enchanted Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Dark Iron Destroyer]]
+|-
+| [[Darkrune Breastplate]] ||  || 20x [[Thorium Bar]]<br />10x [[Truesilver Bar]]<br />10x [[Dark Rune]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Darkrune Breastplate]]
+|-
+| [[Darkrune Gauntlets]] ||  || 12x [[Thorium Bar]]<br />6x [[Truesilver Bar]]<br />6x [[Dark Rune]]<br />2x [[Enchanted Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Darkrune Gauntlets]]
+|-
+| [[Darkrune Helm]] ||  || 16x [[Thorium Bar]]<br />8x [[Truesilver Bar]]<br />8x [[Dark Rune]]<br />1x [[Black Diamond]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Darkrune Helm]]
+|-
+| [[Darksoul Breastplate]] ||  || 20x [[Thorium Bar]]<br />14x [[Souldarite]]<br />2x [[Large Opal]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Darksoul Breastplate]]
+|-
+| [[Darksoul Leggings]] ||  || 18x [[Thorium Bar]]<br />12x [[Souldarite]]<br />2x [[Large Opal]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Darksoul Leggings]]
+|-
+| [[Darksoul Shoulders]] ||  || 16x [[Thorium Bar]]<br />10x [[Souldarite]]<br />1x [[Large Opal]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Darksoul Shoulders]]
+|-
+| [[Enchanted Thorium Breastplate]] ||  || 8x [[Arcanite Bar]]<br />24x [[Enchanted Thorium Bar]]<br />4x [[Essence of Earth]]<br />4x [[Essence of Water]]<br />2x [[Huge Emerald]]<br />2x [[Azerothian Diamond]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Enchanted Thorium Breastplate]]
+|-
+| [[Enchanted Thorium Helm]] ||  || 6x [[Arcanite Bar]]<br />16x [[Enchanted Thorium Bar]]<br />6x [[Essence of Earth]]<br />2x [[Large Opal]]<br />1x [[Azerothian Diamond]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Enchanted Thorium Helm]]
+|-
+| [[Enchanted Thorium Leggings]] ||  || 10x [[Arcanite Bar]]<br />20x [[Enchanted Thorium Bar]]<br />6x [[Essence of Water]]<br />2x [[Blue Sapphire]]<br />1x [[Huge Emerald]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Enchanted Thorium Leggings]]
+|-
+| [[Frostguard]] ||  || 18x [[Arcanite Bar]]<br />8x [[Blue Sapphire]]<br />8x [[Azerothian Diamond]]<br />4x [[Essence of Water]]<br />2x [[Dense Grinding Stone]]<br />4x [[Enchanted Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Frostguard]]
+|-
+| [[Gloves of the Dawn]] ||  || 2x [[Arcanite Bar]]<br />10x [[Truesilver Bar]]<br />1x [[Righteous Orb]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Gloves of the Dawn]]
+|-
+| [[Hammer of the Titans]] ||  || 50x [[Thorium Bar]]<br />15x [[Arcanite Bar]]<br />4x [[Guardian Stone]]<br />6x [[Enchanted Leather]]<br />10x [[Essence of Earth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Hammer of the Titans]]
+|-
+| [[Heartseeker]] ||  || 10x [[Arcanite Bar]]<br />10x [[Enchanted Thorium Bar]]<br />2x [[Enchanted Leather]]<br />6x [[Star Ruby]]<br />6x [[Azerothian Diamond]]<br />6x [[Large Opal]]<br />4x [[Dense Grinding Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Heartseeker]]
+|-
+| [[Heavy Obsidian Belt]] ||  || 14x [[Small Obsidian Shard]]<br />4x [[Enchanted Thorium Bar]]<br />2x [[Essence of Earth]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Heavy Obsidian Belt]]
+|-
+| [[Heavy Timbermaw Boots]] ||  || 4x [[Arcanite Bar]]<br />6x [[Essence of Earth]]<br />6x [[Living Essence]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Heavy Timbermaw Boots]]
+|-
+| [[Helm of the Great Chief]] ||  || 40x [[Arcanite Bar]]<br />4x [[Enchanted Thorium Bar]]<br />60x [[Jet Black Feather]]<br />6x [[Large Opal]]<br />2x [[Huge Emerald]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Helm of the Great Chief]]
+|-
+| [[Ironvine Belt]] ||  || 6x [[Enchanted Thorium Bar]]<br />2x [[Living Essence]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Ironvine Belt]]
+|-
+| [[Ironvine Breastplate]] ||  || 12x [[Enchanted Thorium Bar]]<br />2x [[Bloodvine]]<br />2x [[Arcanite Bar]]<br />2x [[Living Essence]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Ironvine Breastplate]]
+|-
+| [[Ironvine Gloves]] ||  || 8x [[Enchanted Thorium Bar]]<br />1x [[Bloodvine]]<br />2x [[Living Essence]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Ironvine Gloves]]
+|-
+| [[Light Obsidian Belt]] ||  || 14x [[Small Obsidian Shard]]<br />4x [[Enchanted Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Light Obsidian Belt]]
+|-
+| [[Masterwork Stormhammer]] ||  || 20x [[Enchanted Thorium Bar]]<br />8x [[Huge Emerald]]<br />8x [[Large Opal]]<br />6x [[Essence of Earth]]<br />4x [[Enchanted Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Masterwork Stormhammer]]
+|-
+| [[Whitesoul Helm]] ||  || 20x [[Thorium Bar]]<br />4x [[Enchanted Thorium Bar]]<br />6x [[Truesilver Bar]]<br />6x [[Gold Bar]]<br />2x [[Azerothian Diamond]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Whitesoul Helm]]
+|-
+| [[Elemental Sharpening Stone]] ||  || 2x [[Elemental Earth]]<br />3x [[Dense Stone]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Elemental Sharpening Stone]]
+|-
+| [[Enchanted Thorium Blades]] ||  || 6x [[Thorium Bar]]<br />2x [[Enchanted Thorium Bar]]<br />1x [[Rugged Leather]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Fel Iron Chain Coif]] ||  || 4x [[Fel Iron Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Fel Iron Plate Gloves]] ||  || 4x [[Fel Iron Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Blacksmithing trainers|Trainer]]
+|-
+| [[Imperial Plate Chest]] ||  || 20x [[Thorium Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Imperial Plate Chest]]]
+|-
+| [[Imperial Plate Leggings]] ||  || 24x [[Thorium Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Imperial Plate Leggings]]]
+|-
+| [[Radiant Leggings]] ||  || 20x [[Thorium Bar]]<br />4x [[Heart of Fire]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Radiant Leggings]]
+|-
+| [[Runic Breastplate]] ||  || 40x [[Thorium Bar]]<br />2x [[Arcanite Bar]]<br />1x [[Star Ruby]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Runic Breastplate]]
+|-
+| [[Runic Plate Boots]] ||  || 20x [[Thorium Bar]]<br />2x [[Arcanite Bar]]<br />10x [[Silver Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Runic Plate Boots]]
+|-
+| [[Runic Plate Helm]] ||  || 30x [[Thorium Bar]]<br />2x [[Arcanite Bar]]<br />2x [[Truesilver Bar]]<br />1x [[Huge Emerald]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Runic Plate Helm]]
+|-
+| [[Runic Plate Leggings]] ||  || 40x [[Thorium Bar]]<br />2x [[Arcanite Bar]]<br />1x [[Star Ruby]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Runic Plate Leggings]]
+|-
+| [[Runic Plate Shoulders]] ||  || 20x [[Thorium Bar]]<br />2x [[Arcanite Bar]]<br />6x [[Gold Bar]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Runic Plate Shoulders]]
+|-
+| [[Thorium Leggings]] ||  || 26x [[Thorium Bar]]<br />4x [[Red Power Crystal]] || {{RecipeTable/Difficulty||||}} || style="text-align:center" | [[Plans: Thorium Leggings]]
+|}
+</onlyinclude>
+
+==Bot==
+<onlyinclude>
+{{ProfessionTable|profession=Blacksmithing|expansion=Classic Blacksmithing|category=Classic blacksmithing plans}}
+</onlyinclude>
+
+[[Category:Blacksmithing plan items| Plans01]]

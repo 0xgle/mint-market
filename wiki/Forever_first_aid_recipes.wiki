@@ -1,0 +1,97 @@
+{{Forever only|item}}
+{{First Aid}}
+
+'''''Forever'' first aid recipes''' can be learned by players who have picked up [[First Aid]] during {{g|forever}}. Characters can learn all three secondary professions, [[Forever cooking recipes|Cooking]], First Aid, and [[Forever fishing techniques|Fishing]], and these will not take up either of the primary profession slots. There are a great number of new or updated recipes from [[First Aid recipes|Classic]].
+
+First Aid is useful at all levels, even for healers. 
+
+==Notable changes==
+Standard healing potions ([[Minor Healing Potion]] through [[Major Healing Potion]]) are now crafted by First Aid instead of [[Forever alchemy recipes|Alchemy]]. They are marked as NEW in the table below.
+
+First Aid can also cleanse bleeds and diseases in addition to poison.
+
+The two standard tradeskill [[Legacy System]] perks affect First Aid: [[Working Overtime (legacy talent)]] and [[Dedicated Study]].
+
+First Aid provides three [[camping]] perks:
+# [[First Aid Kit]], +Stamina (exclusive with [[Power Word: Fortitude#Forever]])
+# [[Toxin Study]], contains healing potion and anti-venom
+# [[Plague Doctor's Laboratory]], contains healing potions and poultices
+
+==Skilling up and trainers==
+Skilling up First Aid in ''Forever'' works much like it does in ''Classic''. Apprentice and Journeyman skills are available on trainers up to 150 skill and [[Silk Bandage]].
+
+At skill 150, to learn the Expert skill, characters need to purchase [[Expert First Aid - Under Wraps]], [[Manual: Heavy Silk Bandage]], and [[Manual: Mageweave Bandage]] from faction-aligned vendors: [[Deneb Walker]] at {{co|27.0|58.8|Arathi Highlands (Forever)}} in [[Stromgarde Keep]], {{c|Arathi Highlands}} for Alliance characters, and [[Balai Lok'Wein]] at {{co|36.4|30.4|Dustwallow Marsh (Forever)}} at [[Brackenwall Village]], {{c|Dustwallow Marsh}} for Horde characters.
+
+At skill 225 and level 35, to learn the Artisan skill, characters need to complete [[Triage]] from the usual quest givers: [[Doctor Gustaf VanHowzen]] at {{co|67.6|48.8|Dustwallow Marsh (Forever)}} on [[Theramore Isle]], {{c|Dustwallow Marsh}}, and [[Doctor Gregory Victor]] at {{co|73.4|36.8|Arathi Highlands (Forever)}} in [[Hammerfall]], {{c|Arathi Highlands}}. The quest givers will teach [[Heavy Mageweave Bandage]], [[Runecloth Bandage]], and [[Heavy Runecloth Bandage]].
+
+==Recipes==
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ First Aid recipes
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Linen Bandage]] || 1 || Bandages || Old || Automatic
+|-
+| [[Minor Healing Potion]] || 1 || Potions || {{text|uncommon|NEW}} || Trainer
+|-
+| [[First Aid Kit]] || 20 || Camping || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Heavy Linen Bandage]] || 40 || Bandages || Old || Trainer
+|-
+| [[Lesser Healing Potion]] || 55 || Potions || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Anti-Venom]] || 80 || Anti-Venom || Old || Trainer
+|-
+| [[Wool Bandage]] || 80 || Bandages || Old || Trainer
+|-
+| [[Simple Poultice]] || 90 || Anti-Disease|| {{text|uncommon|NEW}} || Trainer
+|-
+| [[Healing Potion]] || 110 || Potions || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Heavy Wool Bandage]] || 115 || Bandages || Old || Trainer
+|-
+| [[Woolen Tourniquet]] || 120 || Anti-Bleed || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Strong Anti-Venom]] || 130 || Anti-Venom || Old || Drop
+|-
+| [[Toxin Study]] || 140 || Camping || {{text|uncommon|NEW}} || Drop
+|-
+| [[Silk Bandage]] || 150 || Bandages || Old || Trainer
+|-
+| [[Clever Poultice]] || 160 || Anti-Disease|| {{text|uncommon|NEW}} || Drop
+|-
+| [[Greater Healing Potion]] || 175 || Potions || {{text|uncommon|NEW}} || Drop
+|-
+| [[Heavy Silk Bandage]] || 180 || Bandages || Old || Vendor
+|-
+| [[Mageweave Bandage]] || 210 || Bandages || Old || Vendor
+|-
+| [[Leather Tourniquet]] || 220 || Anti-Bleed || {{text|uncommon|NEW}} || ?
+|-
+| [[Superior Poultice]] || 225 || Anti-Disease|| {{text|uncommon|NEW}} || ?
+|-
+| [[Superior Healing Potion]] || 230 || Potions || {{text|uncommon|NEW}} || ?
+|-
+| [[Potent Anti-Venom]] || 230 || Anti-Venom || {{text|uncommon|NEW}} || Drop
+|-
+| [[Heavy Mageweave Bandage]] || 240 || Bandages || Old || Trainer
+|-
+| [[Runecloth Bandage]] || 260 || Bandages || Old || Trainer
+|-
+| [[Surgical Tourniquet]] || 280 || Anti-Bleed || {{text|uncommon|NEW}} || ?
+|-
+| [[Major Healing Potion]] || 290 || Potions || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Heavy Runecloth Bandage]] || 290 || Bandages || Old || Trainer
+|-
+| [[Powerful Poultice]] || 295 || Anti-Disease|| {{text|uncommon|NEW}} || ?
+|-
+| [[Plague Doctor's Laboratory]] || 300 || Camping || {{text|uncommon|NEW}} || ?
+|-
+| [[Powerful Anti-Venom]] || 300 || Anti-Venom || Old || Vendor
+|-
+| [[Dense Runecloth Bandage]] || 300 || Bandages || {{text|uncommon|NEW}} || Vendor
+|}
+
+[[Category:First Aid]]
+[[Category:First aid crafted items]]

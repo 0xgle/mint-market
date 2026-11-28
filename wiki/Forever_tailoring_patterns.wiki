@@ -1,0 +1,959 @@
+{{Forever only|item}}
+{{Tailoring}}{{Tailoring recipes}}
+
+'''''Forever'' tailoring patterns''' can be learned by players who have chosen [[Tailoring]] as one of their two primary professions during {{g|forever}}. There are a great number of new or updated recipes from [[Classic tailoring patterns|Classic]].
+
+==Recipes==
+===Apprentice (1-75)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Apprentice tailoring patterns
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[White Linen Shirt]] || 1 ||  || Old || Trainer
+|-
+| [[Linen Bag]] || 5 ||  || Old || Trainer
+|-
+| [[Linen Reagent Bag]] || 5 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Brown Linen Vest]] || 10 ||  || Old || Trainer
+|-
+| [[Linen Belt]] || 15 ||  || Old || Trainer
+|-
+| [[Faction Banner]] || 20 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Simple Linen Boots]] || 20 ||  || Old || Trainer
+|-
+| [[Bolt of Linen Cloth]] || 25 ||  || Old || ?
+|-
+| [[Blue Linen Shirt]] || 25 ||  || Old || Trainer
+|-
+| [[Brown Linen Pants]] || 25 ||  || Old || Trainer
+|-
+| [[Brown Linen Robe]] || 25 ||  || Old || Trainer
+|-
+| [[Heavy Linen Gloves]] || 25 ||  || Old || Trainer
+|-
+| [[Red Linen Robe]] || 25 ||  || Old || Drop
+|-
+| [[Red Linen Shirt]] || 25 ||  || Old || Trainer
+|-
+| [[Simple Dress]] || 25 ||  || Old || Trainer
+|-
+| [[White Linen Robe]] || 25 ||  || Old || Trainer
+|-
+| [[Brown Linen Shirt]] || 35 ||  || Old || ?
+|-
+| [[Linen Cloak]] || 35 ||  || Old || ?
+|-
+| [[Novice Arcanist's Sash]] || 35 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Novice Ardent's Sash]] || 35 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Blue Linen Vest]] || 35 ||  || Old || Vendor
+|-
+| [[Green Linen Bracers]] || 35 ||  || Old || Trainer
+|-
+| [[Red Linen Vest]] || 35 ||  || Old || Drop
+|-
+| [[Reinforced Linen Cape]] || 35 ||  || Old || Trainer
+|-
+| [[Simple Linen Pants]] || 40 ||  || Old || ?
+|-
+| [[Barbaric Linen Vest]] || 40 ||  || Old || Trainer
+|-
+| [[Green Linen Shirt]] || 40 ||  || Old || Trainer
+|-
+| [[Linen Boots]] || 40 ||  || Old || Trainer
+|-
+| [[Blue Linen Robe]] || 45 ||  || Old || Vendor
+|-
+| [[Handstitched Linen Britches]] || 45 ||  || Old || Trainer
+|-
+| [[Azure Stormsewn Cord]] || 50 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Azure Stormsewn Cuffs]] || 50 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Stormsewn Cord]] || 50 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Stormsewn Cuffs]] || 50 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Red Linen Bag]] || 50 ||  || Old || Drop
+|-
+| [[Simple Kilt]] || 50 ||  || Old || Trainer
+|-
+| [[Woolen Bag]] || 50 ||  || Old || Trainer
+|-
+| [[Azure Stormsewn Handwraps]] || 55 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Azure Stormsewn Shoes]] || 55 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Stormsewn Handwraps]] || 55 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Stormsewn Shoes]] || 55 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Bolt of Woolen Cloth]] || 55 ||  || Old || Trainer
+|-
+| [[Soft-soled Linen Boots]] || 55 ||  || Old || Trainer
+|-
+| [[Woolen Cape]] || 55 ||  || Old || Trainer
+|-
+| [[Azure Stormsewn Leggings]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Azure Stormsewn Vest]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Stormsewn Leggings]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Stormsewn Vest]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Flame Boots]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Green Woolen Vest]] || 60 ||  || Old || Trainer
+|-
+| [[Heavy Woolen Gloves]] || 60 ||  || Old || Trainer
+|-
+| [[Pearly Boots]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pristine Boots]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shadow Boots]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shining Boots]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Silky Boots]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Woolen Reagent Bag]] || 70 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Colorful Kilt]] || 70 ||  || Old || Drop
+|-
+| [[Pearl-clasped Cloak]] || 70 ||  || Old || Trainer
+|-
+| [[Woolen Boots]] || 70 ||  || Old || Trainer
+|-
+| [[Filigreed Flame Gown]] || 75 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Pearly Gown]] || 75 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Pristine Gown]] || 75 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Shadow Gown]] || 75 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Shining Gown]] || 75 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Silky Gown]] || 75 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Red Woolen Boots]] || 75 ||  || Old || Drop
+|-
+| [[Blue Overalls]] || 75 ||  || Old || Vendor
+|-
+| [[Flame Gloves]] || 75 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Green Woolen Bag]] || 75 ||  || Old || Drop
+|-
+| [[Pearly Gloves]] || 75 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pristine Gloves]] || 75 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shadow Gloves]] || 75 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shining Gloves]] || 75 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Silky Gloves]] || 75 ||  || {{text|uncommon|NEW}} || Vendor
+|}
+
+===Journeyman (76-150)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Journeyman tailoring patterns
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Gray Woolen Shirt]] || 80 ||  || Old || Trainer
+|-
+| [[Gray Woolen Robe]] || 80 ||  || Old || Drop
+|-
+| [[Heavy Woolen Cloak]] || 80 ||  || Old || Drop
+|-
+| [[Double-stitched Woolen Shoulders]] || 85 ||  || Old || Trainer
+|-
+| [[Flame Sash]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Heavy Woolen Pants]] || 85 ||  || Old || Trainer
+|-
+| [[Pearly Sash]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pristine Sash]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shadow Sash]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shining Sash]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Silky Sash]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Stylish Red Shirt]] || 85 ||  || Old || Trainer
+|-
+| [[White Woolen Dress]] || 85 ||  || Old || Trainer
+|-
+| [[Greater Adept's Robe]] || 90 ||  || Old || Vendor
+|-
+| [[Red Woolen Bag]] || 90 ||  || Old || Drop
+|-
+| [[Reinforced Woolen Shoulders]] || 95 ||  || Old || Drop
+|-
+| [[Stylish Blue Shirt]] || 95 ||  || Old || Drop
+|-
+| [[Stylish Green Shirt]] || 95 ||  || Old || Drop
+|-
+| [[Filigreed Flame Leggings]] || 100 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Pearly Leggings]] || 100 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Pristine Leggings]] || 100 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Shadow Leggings]] || 100 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Shining Leggings]] || 100 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Silky Leggings]] || 100 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Bolt of Silk Cloth]] || 100 ||  || Old || Trainer
+|-
+| [[Flame Circlet]] || 100 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pearly Circlet]] || 100 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Phoenix Gloves]] || 100 ||  || Old || Drop
+|-
+| [[Phoenix Pants]] || 100 ||  || Old || Drop
+|-
+| [[Pristine Circlet]] || 100 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shadow Circlet]] || 100 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shining Circlet]] || 100 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Silky Circlet]] || 100 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Spidersilk Boots]] || 100 ||  || Old || Trainer
+|-
+| [[Gloves of Meditation]] || 105 ||  || Old || Trainer
+|-
+| [[Bright Yellow Shirt]] || 110 ||  || Old || Vendor
+|-
+| [[Flame Gown]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Lesser Wizard's Robe]] || 110 ||  || Old || Trainer
+|-
+| [[Pearly Gown]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pristine Gown]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shadow Gown]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shining Gown]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Silky Gown]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Spider Silk Slippers]] || 115 ||  || Old || Drop
+|-
+| [[Azure Silk Pants]] || 115 ||  || Old || Trainer
+|-
+| [[Azure Silk Hood]] || 120 ||  || Old || Trainer
+|-
+| [[Dark Silk Shirt]] || 120 ||  || Old || Vendor
+|-
+| [[Azure Silk Gloves]] || 120 ||  || Old || Vendor
+|-
+| [[Hands of Darkness]] || 120 ||  || Old || Drop
+|-
+| [[Phoenix Bindings]] || 125 ||  || Old || Vendor
+|-
+| [[Filigreed Flame Circlet]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Pearly Circlet]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Pristine Circlet]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Shadow Circlet]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Shining Circlet]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Filigreed Silky Circlet]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Silk Reagent Bag]] || 125 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Silk Headband]] || 125 ||  || Old || Trainer
+|-
+| [[White Swashbuckler's Shirt]] || 125 ||  || Old || Trainer
+|-
+| [[Azure Silk Vest]] || 125 ||  || Old || Trainer
+|-
+| [[Flame Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pearly Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pristine Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Robes of Arcana]] || 125 ||  || Old || Drop
+|-
+| [[Shadow Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shining Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Silky Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Small Silk Pack]] || 125 ||  || Old || Trainer
+|-
+| [[Truefaith Gloves]] || 125 ||  || Old || Drop
+|-
+| [[Enchanter's Cowl]] || 130 ||  || Old || Vendor
+|-
+| [[Green Silk Armor]] || 130 ||  || Old || Drop
+|-
+| [[Formal White Shirt]] || 135 ||  || Old || Trainer
+|-
+| [[Earthen Vest]] || 135 ||  || Old || Trainer
+|-
+| [[Shadow Hood]] || 135 ||  || Old || Drop
+|-
+| [[Spinning Wheel]] || 140 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Bolt of Mageweave]] || 140 ||  || Old || Trainer
+|-
+| [[White Wedding Dress]] || 140 ||  || Old || Vendor
+|-
+| [[Red Swashbuckler's Shirt]] || 140 ||  || Old || Trainer
+|-
+| [[Tuxedo Jacket]] || 140 ||  || Old || Vendor
+|-
+| [[Azure Silk Belt]] || 140 ||  || Old || Trainer
+|-
+| [[Azure Silk Cloak]] || 140 ||  || Old || Vendor
+|-
+| [[Boots of the Enchanter]] || 140 ||  || Old || Drop
+|-
+| [[Crimson Silk Belt]] || 140 ||  || Old || Trainer
+|-
+| [[Earthen Leggings]] || 140 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Green Silk Pack]] || 140 ||  || Old || Drop
+|-
+| [[Tuxedo Pants]] || 140 ||  || Old || Vendor
+|-
+| [[Crimson Silk Cloak]] || 145 ||  || Old || Vendor
+|-
+| [[Earthen Silk Slippers]] || 145 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Green Silken Shoulders]] || 145 ||  || Old || Trainer
+|-
+| [[Spider Belt]] || 145 ||  || Old || Drop
+|-
+| [[Black Slippers]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Fiery Slippers]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Frothing Slippers]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Gilded Slippers]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Golden Slippers]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Radiant Slippers]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Extraplanar Spidersilk Boots]] || 150 ||  || Old || ?
+|-
+| [[Rich Purple Silk Shirt]] || 150 ||  || Old || Drop
+|-
+| [[Crimson Silk Vest]] || 150 ||  || Old || Trainer
+|-
+| [[Black Silk Pack]] || 150 ||  || Old || Drop
+|-
+| [[Earthen Silk Hood]] || 150 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Invoker's Cord]] || 150 ||  || Old || Drop
+|-
+| [[Invoker's Mantle]] || 150 ||  || Old || Drop
+|-
+| [[Long Silken Cloak]] || 150 ||  || Old || Trainer
+|}
+
+===Expert (151-225)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Expert tailoring patterns
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Green Holiday Shirt]] || 155 ||  || Old || Drop
+|-
+| [[Azure Shoulders]] || 155 ||  || Old || Drop
+|-
+| [[Crimson Silk Shoulders]] || 155 ||  || Old || Drop
+|-
+| [[Robe of Power]] || 155 ||  || Old || Trainer
+|-
+| [[Crimson Silk Pantaloons]] || 160 ||  || Old || Trainer
+|-
+| [[Earthen Silk Belt]] || 160 ||  || Old || Drop
+|-
+| [[Earthen Silk Gloves]] || 160 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Black Swashbuckler's Shirt]] || 165 ||  || Old || Vendor
+|-
+| [[Black Handwraps]] || 165 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Earthen Silk Cuffs]] || 165 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Enchanter's Cowl]] || 165 ||  || Old || Vendor
+|-
+| [[Fiery Handwraps]] || 165 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Frothing Handwraps]] || 165 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Gilded Handwraps]] || 165 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Golden Handwraps]] || 165 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Icy Cloak]] || 165 ||  || Old || Vendor
+|-
+| [[Radiant Handwraps]] || 165 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Star Belt]] || 165 ||  || Old || Drop
+|-
+| [[Black Mageweave Leggings]] || 170 ||  || Old || Trainer
+|-
+| [[Black Mageweave Vest]] || 170 ||  || Old || Trainer
+|-
+| [[Crimson Silk Robe]] || 170 ||  || Old || Vendor
+|-
+| [[Earthen Silk Shoulders]] || 170 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Earthen Vest]] || 170 ||  || Old || Trainer
+|-
+| [[Azure Stormsewn Cowl]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Azure Stormsewn Epaulets]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Stormsewn Cowl]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Stormsewn Epaulets]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Black Mageweave Robe]] || 175 ||  || Old || Trainer
+|-
+| [[Crimson Silk Gloves]] || 175 ||  || Old || Trainer
+|-
+| [[Shadoweave Pants]] || 175 ||  || Old || Trainer
+|-
+| [[Boots of the Enchanter]] || 175 ||  || Old || Drop
+|-
+| [[Crimson Silk Belt]] || 175 ||  || Old || Trainer
+|-
+| [[Orange Mageweave Shirt]] || 180 ||  || Old || Trainer
+|-
+| [[White Bandit Mask]] || 180 ||  || Old || Drop
+|-
+| [[Black Mageweave Gloves]] || 180 ||  || Old || Trainer
+|-
+| [[Red Mageweave Pants]] || 180 ||  || Old || Drop
+|-
+| [[Red Mageweave Vest]] || 180 ||  || Old || Drop
+|-
+| [[Shadoweave Robe]] || 180 ||  || Old || Trainer
+|-
+| [[Orange Martial Shirt]] || 185 ||  || Old || Vendor
+|-
+| [[Long Silken Cloak]] || 185 ||  || Old || Trainer
+|-
+| [[Black Cord]] || 190 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Fiery Cord]] || 190 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Frothing Cord]] || 190 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Gilded Cord]] || 190 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Golden Cord]] || 190 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Radiant Cord]] || 190 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Lavender Mageweave Shirt]] || 190 ||  || Old || Vendor
+|-
+| [[Mageweave Reagent Bag]] || 190 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Black Mageweave Boots]] || 190 ||  || Old || Trainer
+|-
+| [[Black Mageweave Headband]] || 190 ||  || Old || Trainer
+|-
+| [[Black Mageweave Shoulders]] || 190 ||  || Old || Trainer
+|-
+| [[Cindercloth Robe]] || 190 ||  || Old || Trainer
+|-
+| [[Dreamweave Gloves]] || 190 ||  || Old || Trainer
+|-
+| [[Dreamweave Vest]] || 190 ||  || Old || Trainer
+|-
+| [[Enchanted Mageweave Pouch]] || 190 ||  || Old || Vendor
+|-
+| [[Mageweave Bag]] || 190 ||  || Old || Trainer
+|-
+| [[Red Mageweave Gloves]] || 190 ||  || Old || Drop
+|-
+| [[Shadoweave Gloves]] || 190 ||  || Old || Trainer
+|-
+| [[Crimson Silk Shoulders]] || 190 ||  || Old || Drop
+|-
+| [[Pink Mageweave Shirt]] || 195 ||  || Old || Vendor
+|-
+| [[Simple Black Dress]] || 195 ||  || Old || Trainer
+|-
+| [[Netherflame Shoulders]] || 195 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Netherfroth Shoulders]] || 195 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Nethergeld Shoulders]] || 195 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Netherlight Shoulders]] || 195 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Netherpearl Shoulders]] || 195 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Nethershine Shoulders]] || 195 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Red Mageweave Bag]] || 195 ||  || Old || Trainer
+|-
+| [[Red Mageweave Shoulders]] || 195 ||  || Old || Drop
+|-
+| [[Shadoweave Shoulders]] || 195 ||  || Old || Trainer
+|-
+| [[Earthen Silk Belt]] || 195 ||  || Old || Drop
+|-
+| [[Hyperconductive Arcano-Filament]] || 200 ||  || Old || Vendor
+|-
+| [[Tuxedo Shirt]] || 200 ||  || Old || Vendor
+|-
+| [[Cindercloth Boots]] || 200 ||  || Old || Trainer
+|-
+| [[Red Mageweave Headband]] || 200 ||  || Old || Drop
+|-
+| [[Shadoweave Boots]] || 200 ||  || Old || Trainer
+|-
+| [[Bolt of Runecloth]] || 205 ||  || Old || Trainer
+|-
+| [[Black Mageweave Leggings]] || 205 ||  || Old || Trainer
+|-
+| [[Black Mageweave Vest]] || 205 ||  || Old || Trainer
+|-
+| [[Crimson Silk Robe]] || 205 ||  || Old || Vendor
+|-
+| [[Dreamweave Circlet]] || 205 ||  || Old || Trainer
+|-
+| [[Netherflame Cuffs]] || 205 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Netherfroth Cuffs]] || 205 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Nethergeld Cuffs]] || 205 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Netherlight Cuffs]] || 205 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Netherpearl Cuffs]] || 205 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Nethershine Cuffs]] || 205 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Frostweave Robe]] || 210 ||  || Old || Drop
+|-
+| [[Frostweave Tunic]] || 210 ||  || Old || Drop
+|-
+| [[Runecloth Belt]] || 210 ||  || Old || Trainer
+|-
+| [[Black Waistcord]] || 215 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cindercloth Vest]] || 215 ||  || Old || Drop
+|-
+| [[Earthenweave Cord]] || 215 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Earthenweave Gloves]] || 215 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Fiery Waistcord]] || 215 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Frostweave Gloves]] || 215 ||  || Old || Drop
+|-
+| [[Frothing Waistcord]] || 215 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Ghostweave Cord]] || 215 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Gilded Waistcord]] || 215 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Golden Waistcord]] || 215 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Radiant Waistcord]] || 215 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Runecloth Bag]] || 215 ||  || Old || Vendor
+|-
+| [[Runecloth Reagent Bag]] || 215 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Runecloth Robe]] || 215 ||  || Old || Vendor
+|-
+| [[Runecloth Tunic]] || 215 ||  || Old || Drop
+|-
+| [[Soul Pouch]] || 215 ||  || Old || Vendor
+|-
+| [[Ghostweave Belt]] || 220 ||  || Old || Drop
+|-
+| [[Runecloth Cloak]] || 220 ||  || Old || Vendor
+|-
+| [[Gneuro-Linked Arcano-Filament Monocle]] || 225 ||  || Old || Vendor
+|-
+| [[Brightcloth Gloves]] || 225 ||  || Old || Drop
+|-
+| [[Brightcloth Robe]] || 225 ||  || Old || Drop
+|-
+| [[Cindercloth Gloves]] || 225 ||  || Old || Drop
+|-
+| [[Earthenweave Boots]] || 225 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Ghostweave Gloves]] || 225 ||  || Old || Drop
+|-
+| [[Ghostweave Vest]] || 225 ||  || Old || Drop
+|}
+
+===Artisan (226-300)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Artisan tailoring patterns
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Brightcloth Cloak]] || 230 ||  || Old || Drop
+|-
+| [[Cenarion Herb Bag]] || 230 ||  || Old || Vendor
+|-
+| [[Cindercloth Cloak]] || 230 ||  || Old || Drop
+|-
+| [[Enchanted Runecloth Bag]] || 230 ||  || Old || Vendor
+|-
+| [[Felcloth Pants]] || 230 ||  || Old || Vendor
+|-
+| [[Runecloth Gloves]] || 230 ||  || Old || Vendor
+|-
+| [[Wizardweave Leggings]] || 230 ||  || Old || Drop
+|-
+| [[Mooncloth]] || 230 ||  || Old || Vendor
+|-
+| [[Black Gloves]] || 235 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Fiery Gloves]] || 235 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Frothing Gloves]] || 235 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Gilded Gloves]] || 235 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Golden Gloves]] || 235 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Radiant Gloves]] || 235 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Black Sandals]] || 235 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cindercloth Pants]] || 235 ||  || Old || Drop
+|-
+| [[Fiery Sandals]] || 235 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Frostweave Pants]] || 235 ||  || Old || Drop
+|-
+| [[Frothing Sandals]] || 235 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Gilded Sandals]] || 235 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Golden Sandals]] || 235 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Radiant Sandals]] || 235 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Runecloth Boots]] || 235 ||  || Old || Vendor
+|-
+| [[Admiral's Hat]] || 240 ||  || Old || Vendor
+|-
+| [[Earthenweave Mantle]] || 240 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Felcloth Boots]] || 240 ||  || Old || Drop
+|-
+| [[Runecloth Pants]] || 240 ||  || Old || Drop
+|-
+| [[Shadoweave Mask]] || 245 ||  || Old || Quest
+|-
+| [[Brightcloth Pants]] || 245 ||  || Old || Drop
+|-
+| [[Earthenweave Leggings]] || 245 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Felcloth Hood]] || 245 ||  || Old || Drop
+|-
+| [[Ghostweave Pants]] || 245 ||  || Old || Drop
+|-
+| [[Robe of Winter Night]] || 245 ||  || Old || Drop
+|-
+| [[Mooncloth Leggings]] || 245 ||  || Old || Drop
+|-
+| [[Festival Dress]] || 250 ||  || Old || Quest
+|-
+| [[Festival Suit]] || 250 ||  || Old || Quest
+|-
+| [[Fractured Mind Pauldrons]] || 250 ||  || Old || ?
+|-
+| [[Mantle of Insanity]] || 250 ||  || Old || ?
+|-
+| [[Shoulderpads of the Deranged]] || 250 ||  || Old || ?
+|-
+| [[Green Winter Clothes]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Red Winter Clothes]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Crusader's Knapsack]] || 250 ||  || Old || ?
+|-
+| [[Scarlet Augur's Cuffs]] || 250 ||  || Old || Drop
+|-
+| [[Scarlet Augur's Strap]] || 250 ||  || Old || Drop
+|-
+| [[Earthenweave Vest]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Ghostweave Mantle]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Runecloth Cuffs]] || 250 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Runecloth Headband]] || 250 ||  || Old || Drop
+|-
+| [[Ghostweave Boots]] || 255 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Big Bag of Enchantment]] || 255 ||  || Old || Drop
+|-
+| [[Earthenweave Cuffs]] || 255 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Mooncloth Bag]] || 255 ||  || Old || Drop
+|-
+| [[Mooncloth Reagent Bag]] || 255 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Satchel of Cenarius]] || 255 ||  || Old || Vendor
+|-
+| [[Wisdom of the Timbermaw]] || 255 ||  || Old || Vendor
+|-
+| [[Wizardweave Robe]] || 255 ||  || Old || Drop
+|-
+| [[Scarlet Augur's Mitts]] || 260 ||  || Old || Drop
+|-
+| [[Scarlet Augur's Soles]] || 260 ||  || Old || Drop
+|-
+| [[Earthenweave Crown]] || 260 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Felcloth Robe]] || 260 ||  || Old || Drop
+|-
+| [[Ghostweave Hood]] || 260 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Runecloth Shoulders]] || 260 ||  || Old || Drop
+|-
+| [[Wizardweave Turban]] || 260 ||  || Old || Drop
+|-
+| [[Felcloth Shoulders]] || 265 ||  || Old || Drop
+|-
+| [[Scarlet Augur's Leggings]] || 270 ||  || Old || Drop
+|-
+| [[Mooncloth Vest]] || 270 ||  || Old || Drop
+|-
+| [[Cloak of Fire]] || 275 ||  || Old || Drop
+|-
+| [[Mooncloth Robe]] || 275 ||  || Old || Vendor
+|-
+| [[Mooncloth Shoulders]] || 275 ||  || Old || Drop
+|-
+| [[Scarlet Augur's Hood]] || 280 ||  || Old || Drop
+|-
+| [[Scarlet Augur's Mantle]] || 280 ||  || Old || Drop
+|-
+| [[Scarlet Augur's Vestments]] || 280 ||  || Old || Drop
+|-
+| [[Cloak of Warding]] || 280 ||  || Old || Drop
+|-
+| [[Felcloth Gloves]] || 280 ||  || Old || Drop
+|-
+| [[Inferno Gloves]] || 280 ||  || Old || Drop
+|-
+| [[Mooncloth Circlet]] || 280 ||  || Old || Drop
+|-
+| [[Mooncloth Gloves]] || 280 ||  || Old || Drop
+|-
+| [[Felcloth Bag]] || 285 ||  || Old || ?
+|-
+| [[Gordok Ogre Suit]] || 285 ||  || Old || ?
+|-
+| [[Synthetic Gordok Ogre Suit]] || 285 ||  || Old || ?
+|-
+| [[Mooncloth Boots]] || 285 ||  || Old || Quest
+|-
+| [[Swarmtender's Gloves]] || 285 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Venomspew Gloves]] || 285 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Runed Stygian Belt]] || 285 ||  || Old || Drop
+|-
+| [[Runed Stygian Boots]] || 285 ||  || Old || Drop
+|-
+| [[Runed Stygian Leggings]] || 285 ||  || Old || Drop
+|-
+| [[Argent Boots]] || 290 ||  || Old || Vendor
+|-
+| [[Swarmtender's Cord]] || 290 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Venomspew Cord]] || 290 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Crimson Dawnwoven Bag]] || 290 ||  || Old || ?
+|-
+| [[Mantle of the Timbermaw]] || 290 ||  || Old || Vendor
+|-
+| [[Incandescent Mooncloth Leggings]] || 290 ||  || Old || Drop
+|-
+| [[Swarmtender's Footpads]] || 295 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Venomspew Footpads]] || 295 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Belt of the Archmage]] || 295 ||  || Old || Drop
+|-
+| [[Gloves of Spell Mastery]] || 295 ||  || Old || Drop
+|-
+| [[Robe of the Archmage]] || 295 ||  || Old || Drop
+|-
+| [[Robe of the Void]] || 295 ||  || Old || Drop
+|-
+| [[Truefaith Vestments]] || 295 ||  || Old || Drop
+|-
+| [[Loom (Camping)]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Argent Shoulders]] || 300 ||  || Old || Vendor
+|-
+| [[Cloak of Earth and Sky]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Fel Cape]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Felblood Soul Bag]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Mana-infused Cord]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Rime-encrusted Boots]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Robes of Fiery Devastation]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Bloodvine Boots]] || 300 ||  || Old || Vendor
+|-
+| [[Bloodvine Leggings]] || 300 ||  || Old || Vendor
+|-
+| [[Bloodvine Vest]] || 300 ||  || Old || Vendor
+|-
+| [[Bottomless Bag]] || 300 ||  || Old || Drop
+|-
+| [[Bottomless Bag]] || 300 ||  || Old || Drop
+|-
+| [[Bottomless Reagent Bag]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Core Felcloth Bag]] || 300 ||  || Old || Drop
+|-
+| [[Embroidered Belt of the Archmage]] || 300 ||  || Old || Drop
+|-
+| [[Flarecore Gloves]] || 300 ||  || Old || Vendor
+|-
+| [[Flarecore Leggings]] || 300 ||  || Old || Vendor
+|-
+| [[Flarecore Mantle]] || 300 ||  || Old || Vendor
+|-
+| [[Flarecore Robe]] || 300 ||  || Old || Vendor
+|-
+| [[Gaea's Embrace]] || 300 ||  || Old || Vendor
+|-
+| [[Glacial Cloak]] || 300 ||  || Old || ?
+|-
+| [[Glacial Gloves]] || 300 ||  || Old || ?
+|-
+| [[Glacial Vest]] || 300 ||  || Old || ?
+|-
+| [[Glacial Wrists]] || 300 ||  || Old || ?
+|-
+| [[Incandescent Mooncloth Circlet]] || 300 ||  || Old || Drop
+|-
+| [[Incandescent Mooncloth Robe]] || 300 ||  || Old || Vendor
+|-
+| [[Incandescent Mooncloth Vest]] || 300 ||  || Old || Drop
+|-
+| [[Leather-Reinforced Runecloth Bag]] || 300 ||  || Old || Vendor
+|-
+| [[Sylvan Crown]] || 300 ||  || Old || Vendor
+|-
+| [[Sylvan Shoulders]] || 300 ||  || Old || Vendor
+|-
+| [[Sylvan Vest]] || 300 ||  || Old || Vendor
+|-
+| [[Boots of Conviction]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Demonheart Boots]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Demonheart Gloves]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Demonheart Leggings]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Demonheart Spaulders]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Gloves of Conviction]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Handguards of Conviction]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Leggings of Conviction]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Manaflare Boots]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Manaflare Gloves]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Manaflare Mantle]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Manaflare Pants]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Mantle of Conviction]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pants of Conviction]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pauldrons of Conviction]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Treads of Conviction]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Flarecore Wraps]] || 300 ||  || Old || Drop
+|-
+| [[Bolt of Qiraji Silk]] || 315 ||  || Old || ?
+|-
+| [[Frosty Gloves]] || 315 ||  || Old || ?
+|-
+| [[Frosty Vest]] || 315 ||  || Old || ?
+|-
+| [[Frosty Wrists]] || 315 ||  || Old || ?
+|-
+| [[Glacial Cloak]] || 315 ||  || Old || ?
+|-
+| [[Glacial Gloves]] || 315 ||  || Old || ?
+|-
+| [[Glacial Vest]] || 315 ||  || Old || ?
+|-
+| [[Glacial Wrists]] || 315 ||  || Old || ?
+|-
+| [[Sylvan Crown]] || 315 ||  || Old || ?
+|-
+| [[Sylvan Shoulders]] || 315 ||  || Old || ?
+|-
+| [[Sylvan Vest]] || 315 ||  || Old || ?
+|-
+| [[Vampiric Cowl]] || 315 ||  || Old || ?
+|-
+| [[Vampiric Robe]] || 315 ||  || Old || ?
+|-
+| [[Vampiric Shawl]] || 315 ||  || Old || ?
+|-
+| [[Dreamscale Bracers]] || 320 ||  || Old || ?
+|-
+| [[Dreamscale Mitts]] || 320 ||  || Old || ?
+|-
+| [[Qiraji Silk Cape]] || 320 ||  || Old || ?
+|-
+| [[Qiraji Silk Cloak]] || 320 ||  || Old || ?
+|-
+| [[Qiraji Silk Drape]] || 320 ||  || Old || ?
+|-
+| [[Qiraji Silk Scarf]] || 320 ||  || Old || ?
+|}
+
+[[Category:Tailoring crafted items]]

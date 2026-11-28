@@ -1,0 +1,513 @@
+{{Tailoring}}
+{{Tailoring recipes}}
+{{Tailored}}
+[[Classic proficiency|Classic]] [[Tailoring]] can be [[train]]ed as early as [[level]] 5, permits progression up to 300 [[skill]], and allows access to the following [[pattern]]s:
+
+{{Note|Skill levels shown have not been updated to include the [[Battle for Azeroth]] profession destacking.}}
+
+<onlyinclude>
+{| class="darktable zebra sortable"
+|- style="text-align:center"
+! rowspan="2" | Item !! rowspan="2" | Category !! class="unsortable" rowspan="2" | Materials !! colspan="4" | Skill !! rowspan="2" | Source
+|-
+! <span class="skill-orange">Orange</span> !! <span class="skill-yellow">Yellow</span> !! <span class="skill-green">Green</span> !! <span class="skill-gray">Gray</span>
+|-
+| [[Bolt of Linen Cloth]] || Crafting material || 2x [[Linen Cloth]] || {{RecipeTable/Difficulty|1|25|37|50}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Brown Linen Shirt]] || Shirt || 1x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]] || {{RecipeTable/Difficulty|1|35|47|60}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Linen Cloak]] || Cloak || 1x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]] || {{RecipeTable/Difficulty|1|35|47|60}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Simple Linen Pants]] || Cloth || 1x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]] || {{RecipeTable/Difficulty|1|35|47|60}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[White Linen Shirt]] || Shirt || 1x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]]<br />1x [[Bleach]] || {{RecipeTable/Difficulty|1|35|47|60}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Brown Linen Vest]] || Cloth || 1x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]] || {{RecipeTable/Difficulty|10|45|57|70}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Linen Belt]] || Cloth || 1x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]] || {{RecipeTable/Difficulty|15|50|67|85}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Simple Linen Boots]] || Cloth || 2x [[Bolt of Linen Cloth]]<br />1x [[Light Leather]]<br />1x [[Coarse Thread]] || {{RecipeTable/Difficulty|20|50|67|85}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Brown Linen Pants]] || Cloth || 2x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]] || {{RecipeTable/Difficulty|30|55|72|90}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Brown Linen Robe]] || Cloth || 3x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]] || {{RecipeTable/Difficulty|30|55|72|90}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[White Linen Robe]] || Cloth || 3x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]]<br />1x [[Bleach]] || {{RecipeTable/Difficulty|30|55|72|90}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Heavy Linen Gloves]] || Cloth || 2x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]] || {{RecipeTable/Difficulty|35|60|77|95}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Linen Robe]] || Cloth || 3x [[Bolt of Linen Cloth]]<br />2x [[Coarse Thread]]<br />2x [[Red Dye]] || {{RecipeTable/Difficulty|40|65|82|100}} || style="text-align:center" | [[Pattern: Red Linen Robe]]
+|-
+| [[Red Linen Shirt]] || Shirt || 2x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]]<br />1x [[Red Dye]] || {{RecipeTable/Difficulty|40|65|82|100}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Blue Linen Shirt]] || Shirt || 2x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]]<br />1x [[Blue Dye]] || {{RecipeTable/Difficulty|40|65|82|100}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Simple Dress]] || Cloth || 2x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]]<br />1x [[Blue Dye]]<br />1x [[Bleach]] || {{RecipeTable/Difficulty|40|65|82|100}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Linen Bag]] || Bag || 3x [[Bolt of Linen Cloth]]<br />3x [[Coarse Thread]] || {{RecipeTable/Difficulty|45|70|87|105}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Linen Vest]] || Cloth || 3x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]]<br />1x [[Red Dye]] || {{RecipeTable/Difficulty|55|80|97|115}} || style="text-align:center" | [[Pattern: Red Linen Vest]]
+|-
+| [[Blue Linen Vest]] || Cloth || 3x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]]<br />1x [[Blue Dye]] || {{RecipeTable/Difficulty|55|80|97|115}} || style="text-align:center" | [[Pattern: Blue Linen Vest]]
+|-
+| [[Reinforced Linen Cape]] || Cloak || 2x [[Bolt of Linen Cloth]]<br />3x [[Coarse Thread]] || {{RecipeTable/Difficulty|60|85|102|120}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Green Linen Bracers]] || Cloth || 3x [[Bolt of Linen Cloth]]<br />2x [[Coarse Thread]]<br />1x [[Green Dye]] || {{RecipeTable/Difficulty|60|85|102|120}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Linen Boots]] || Cloth || 3x [[Bolt of Linen Cloth]]<br />1x [[Coarse Thread]]<br />1x [[Light Leather]] || {{RecipeTable/Difficulty|65|90|107|125}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Linen Bag]] || Bag || 4x [[Bolt of Linen Cloth]]<br />1x [[Fine Thread]]<br />1x [[Red Dye]] || {{RecipeTable/Difficulty|70|95|112|130}} || style="text-align:center" | [[Pattern: Red Linen Bag]]
+|-
+| [[Blue Linen Robe]] || Cloth || 4x [[Bolt of Linen Cloth]]<br />2x [[Coarse Thread]]<br />2x [[Blue Dye]] || {{RecipeTable/Difficulty|70|95|112|130}} || style="text-align:center" | [[Pattern: Blue Linen Robe]]
+|-
+| [[Simple Kilt]] || Cloth || 4x [[Bolt of Linen Cloth]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|75|100|117|135}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Bolt of Woolen Cloth]] || Crafting material || 2x [[Wool Cloth]] || {{RecipeTable/Difficulty|75|90|97|105}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Woolen Cape]] || Cloak || 1x [[Bolt of Woolen Cloth]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|75|100|117|135}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Woolen Bag]] || Bag || 3x [[Bolt of Woolen Cloth]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|80|105|122|140}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Soft-Soled Linen Boots]] || Cloth || 5x [[Bolt of Linen Cloth]]<br />2x [[Light Leather]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|80|105|122|140}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Green Woolen Vest]] || Cloth || 2x [[Bolt of Woolen Cloth]]<br />2x [[Fine Thread]]<br />1x [[Green Dye]] || {{RecipeTable/Difficulty|85|110|127|145}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Heavy Woolen Gloves]] || Cloth || 3x [[Bolt of Woolen Cloth]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|85|110|127|145}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Pearl-clasped Cloak]] || Cloak || 3x [[Bolt of Woolen Cloth]]<br />2x [[Fine Thread]]<br />1x [[Small Lustrous Pearl]] || {{RecipeTable/Difficulty|90|115|132|150}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Woolen Boots]] || Cloth || 4x [[Bolt of Woolen Cloth]]<br />2x [[Fine Thread]]<br />2x [[Light Leather]] || {{RecipeTable/Difficulty|95|120|137|155}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Green Woolen Bag]] || Bag || 4x [[Bolt of Woolen Cloth]]<br />1x [[Green Dye]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|95|120|137|155}} || style="text-align:center" | [[Pattern: Green Woolen Bag]]
+|-
+| [[Red Woolen Boots]] || Cloth || 4x [[Bolt of Woolen Cloth]]<br />2x [[Light Leather]]<br />2x [[Fine Thread]]<br />2x [[Red Dye]] || {{RecipeTable/Difficulty|95|120|137|155}} || style="text-align:center" | [[Pattern: Red Woolen Boots]]
+|-
+| [[Gray Woolen Shirt]] || Shirt || 2x [[Bolt of Woolen Cloth]]<br />1x [[Fine Thread]]<br />1x [[Gray Dye]] || {{RecipeTable/Difficulty|100|110|120|130}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Heavy Woolen Cloak]] || Cloak || 3x [[Bolt of Woolen Cloth]]<br />2x [[Fine Thread]]<br />2x [[Small Lustrous Pearl]] || {{RecipeTable/Difficulty|100|125|142|160}} || style="text-align:center" | [[Pattern: Heavy Woolen Cloak]]
+|-
+| [[Blue Overalls]] || Cloth || 4x [[Bolt of Woolen Cloth]]<br />2x [[Fine Thread]]<br />2x [[Blue Dye]] || {{RecipeTable/Difficulty|100|125|142|160}} || style="text-align:center" | [[Pattern: Blue Overalls]]
+|-
+| [[Gray Woolen Robe]] || Cloth || 4x [[Bolt of Woolen Cloth]]<br />3x [[Fine Thread]]<br />1x [[Gray Dye]] || {{RecipeTable/Difficulty|105|137|147|165}} || style="text-align:center" | [[Pattern: Gray Woolen Robe]]
+|-
+| [[Double-Stitched Woolen Shoulders]] || Cloth || 3x [[Bolt of Woolen Cloth]]<br />2x [[Fine Thread]] || {{RecipeTable/Difficulty|110|135|152|170}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Heavy Woolen Pants]] || Cloth || 5x [[Bolt of Woolen Cloth]]<br />4x [[Fine Thread]] || {{RecipeTable/Difficulty|110|135|152|170}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Stylish Red Shirt]] || Shirt || 3x [[Bolt of Woolen Cloth]]<br />2x [[Red Dye]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|110|135|152|170}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[White Woolen Dress]] || Cloth || 3x [[Bolt of Woolen Cloth]]<br />4x [[Bleach]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|110|135|152|170}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Woolen Bag]] || Bag || 4x [[Bolt of Woolen Cloth]]<br />1x [[Red Dye]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|115|140|157|175}} || style="text-align:center" | [[Pattern: Red Woolen Bag]]
+|-
+| [[Greater Adept's Robe]] || Cloth || 5x [[Bolt of Woolen Cloth]]<br />3x [[Fine Thread]]<br />3x [[Red Dye]] || {{RecipeTable/Difficulty|115|140|157|175}} || style="text-align:center" | [[Pattern: Greater Adept's Robe]]
+|-
+| [[Reinforced Woolen Shoulders]] || Cloth || 6x [[Bolt of Woolen Cloth]]<br />2x [[Medium Leather]]<br />2x [[Fine Thread]] || {{RecipeTable/Difficulty|120|145|162|180}} || style="text-align:center" | [[Pattern: Reinforced Woolen Shoulders]]
+|-
+| [[Stylish Blue Shirt]] || Shirt || 4x [[Bolt of Woolen Cloth]]<br />2x [[Blue Dye]]<br />1x [[Gray Dye]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|120|145|162|180}} || style="text-align:center" | [[Pattern: Stylish Blue Shirt]]
+|-
+| [[Stylish Green Shirt]] || Shirt || 4x [[Bolt of Woolen Cloth]]<br />2x [[Green Dye]]<br />1x [[Gray Dye]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|120|145|162|180}} || style="text-align:center" | [[Pattern: Stylish Green Shirt]]
+|-
+| [[Colorful Kilt]] || Cloth || 5x [[Bolt of Woolen Cloth]]<br />3x [[Red Dye]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|120|145|162|180}} || style="text-align:center" | [[Pattern: Colorful Kilt]]
+|-
+| [[Bolt of Silk Cloth]] || Crafting material || 4x [[Silk Cloth]] || {{RecipeTable/Difficulty|125|135|140|145}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Phoenix Pants]] || Cloth || 6x [[Bolt of Woolen Cloth]]<br />3x [[Iridescent Pearl]]<br />3x [[Fine Thread]] || {{RecipeTable/Difficulty|125|150|167|185}} || style="text-align:center" | [[Pattern: Phoenix Pants]]
+|-
+| [[Spidersilk Boots]] || Cloth || 2x [[Bolt of Silk Cloth]]<br />4x [[Medium Leather]]<br />4x [[Spider's Silk]]<br />2x [[Iridescent Pearl]] || {{RecipeTable/Difficulty|125|150|167|185}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Spidersilk Drape]] || Cloak || 3x [[Bolt of Silk Cloth]]<br />6x [[Spider's Silk]]<br />2x [[Fine Thread]] || {{RecipeTable/Difficulty|125|150|167|185}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Phoenix Gloves]] || Cloth || 4x [[Bolt of Woolen Cloth]]<br />4x [[Iridescent Pearl]]<br />4x [[Fine Thread]]<br />2x [[Bleach]] || {{RecipeTable/Difficulty|125|150|167|185}} || style="text-align:center" | [[Pattern: Phoenix Gloves]]
+|-
+| [[Gloves of Meditation]] || Cloth || 4x [[Bolt of Woolen Cloth]]<br />3x [[Fine Thread]]<br />1x [[Elixir of Wisdom]] || {{RecipeTable/Difficulty|130|150|165|180}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Bright Yellow Shirt]] || Shirt || 1x [[Bolt of Silk Cloth]]<br />1x [[Yellow Dye]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|135|145|150|155}} || style="text-align:center" | [[Pattern: Bright Yellow Shirt]]
+|-
+| [[Lesser Wizard's Robe]] || Cloth || 2x [[Bolt of Silk Cloth]]<br />2x [[Fine Thread]]<br />2x [[Spider's Silk]] || {{RecipeTable/Difficulty|135|155|170|185}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Spider Silk Slippers]] || Cloth || 3x [[Bolt of Silk Cloth]]<br />2x [[Spider's Silk]]<br />2x [[Fine Thread]] || {{RecipeTable/Difficulty|140|160|175|190}} || style="text-align:center" | [[Pattern: Spider Silk Slippers]]
+|-
+| [[Azure Silk Pants]] || Cloth || 4x [[Bolt of Silk Cloth]]<br />2x [[Blue Dye]]<br />3x [[Fine Thread]] || {{RecipeTable/Difficulty|140|160|175|190}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Azure Silk Hood]] || Cloth || 2x [[Bolt of Silk Cloth]]<br />2x [[Blue Dye]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|145|155|160|165}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Azure Silk Gloves]] || Cloth || 3x [[Bolt of Silk Cloth]]<br />2x [[Heavy Leather]]<br />2x [[Blue Dye]]<br />2x [[Fine Thread]] || {{RecipeTable/Difficulty|145|165|180|195}} || style="text-align:center" | [[Pattern: Azure Silk Gloves]]
+|-
+| [[Hands of Darkness]] || Cloth || 3x [[Bolt of Silk Cloth]]<br />2x [[Heavy Leather]]<br />2x [[Shadow Protection Potion]]<br />2x [[Fine Thread]] || {{RecipeTable/Difficulty|145|165|180|195}} || style="text-align:center" | [[Pattern: Hands of Darkness]]
+|-
+| [[Small Silk Pack]] || Bag || 3x [[Bolt of Silk Cloth]]<br />2x [[Heavy Leather]]<br />3x [[Fine Thread]] || {{RecipeTable/Difficulty|150|170|185|200}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Azure Silk Vest]] || Cloth || 5x [[Bolt of Silk Cloth]]<br />4x [[Blue Dye]] || {{RecipeTable/Difficulty|150|170|185|200}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Robes of Arcana]] || Cloth || 4x [[Bolt of Silk Cloth]]<br />2x [[Fine Thread]]<br />2x [[Spider's Silk]] || {{RecipeTable/Difficulty|150|170|185|200}} || style="text-align:center" | [[Pattern: Robes of Arcana (old)]]
+|-
+| [[Truefaith Gloves]] || Cloth || 3x [[Bolt of Silk Cloth]]<br />2x [[Heavy Leather]]<br />4x [[Healing Potion]]<br />1x [[Fine Thread]] || {{RecipeTable/Difficulty|150|170|185|200}} || style="text-align:center" | [[Pattern: Truefaith Gloves]]
+|-
+| [[Dark Silk Shirt]] || Shirt || 2x [[Bolt of Silk Cloth]] <br/>2x [[Gray Dye]] <br/>1x [[Fine Thread]] || {{RecipeTable/Difficulty|155|165|170|175}} || style="text-align:center" | [[Pattern: Dark Silk Shirt]]
+|-
+| [[White Swashbuckler's Shirt]] || Shirt || 3x [[Bolt of Silk Cloth]] <br/>2x [[Bleach]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|160|170|175|180}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Silk Headband]] || Cloth || 3x [[Bolt of Silk Cloth]] <br/>2x [[Fine Thread]] || {{RecipeTable/Difficulty|160|170|175|180}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Enchanter's Cowl]] || Cloth || 3x [[Bolt of Silk Cloth]] <br/>2x [[Fine Thread]] <br/>2x [[Thick Spider's Silk]] || {{RecipeTable/Difficulty|165|185|200|215}} || style="text-align:center" | [[Pattern: Enchanter's Cowl]]
+|-
+| [[Green Silk Armor]] || Cloth || 5x [[Bolt of Silk Cloth]] <br/>2x [[Green Dye]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|165|185|200|215}} || style="text-align:center" | [[Pattern: Green Silk Armor]]
+|-
+| [[Formal White Shirt]] || Shirt || 3x [[Bolt of Silk Cloth]] <br/>2x [[Bleach]] <br/>1x [[Fine Thread]] || {{RecipeTable/Difficulty|170|180|185|190}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Shadow Hood]] || Cloth || 4x [[Bolt of Silk Cloth]] <br/>1x [[Silken Thread]] <br/>1x [[Shadow Oil]] || {{RecipeTable/Difficulty|170|190|205|220}} || style="text-align:center" | [[Pattern: Shadow Hood]]
+|-
+| [[Earthen Vest]] || Cloth || 3x [[Bolt of Silk Cloth]] <br/>2x [[Elemental Earth]] <br/>2x [[Fine Thread]] || {{RecipeTable/Difficulty|170|190|205|220}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Bolt of Mageweave]] || Crafting material || 5x [[Mageweave Cloth]] || {{RecipeTable/Difficulty|175|180|182|185}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Swashbuckler's Shirt]] || Shirt || 3x [[Bolt of Silk Cloth]] <br/>2x [[Red Dye]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|175|185|190|195}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Boots of the Enchanter]] || Cloth || 4x [[Bolt of Silk Cloth]] <br/>2x [[Silken Thread]] <br/>2x [[Thick Spider's Silk]] || {{RecipeTable/Difficulty|175|195|210|225}} || style="text-align:center" | [[Pattern: Boots of the Enchanter]]
+|-
+| [[Green Silk Pack]] || Bag || 4x [[Bolt of Silk Cloth]] <br/>3x [[heavy Leather]] <br/>3x [[Fine Thread]] <br/>1x [[Green Dye]] || {{RecipeTable/Difficulty|175|195|210|225}} || style="text-align:center" | [[Pattern: Green Silk Pack]]
+|-
+| [[Azure Silk Belt]] || Cloth || 4x [[Bolt of Silk Cloth]] <br/>2x [[Elemental Water]] <br/>2x [[Blue Dye]] <br/>2x [[Fine Thread]] <br/>1x [[Iron Buckle]] || {{RecipeTable/Difficulty|175|195|210|225}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Crimson Silk Belt]] || Cloth || 4x [[Bolt of Silk Cloth]] <br/>2x [[Iron Buckle]] <br/>2x [[Red Dye]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|175|195|210|225}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Azure Silk Cloak]] || Cloak || 3x [[Bolt of Silk Cloth]] <br/>2x [[Blue Dye]] <br/>2x [[Fine Thread]] || {{RecipeTable/Difficulty|175|195|210|225}} || style="text-align:center" | [[Pattern: Azure Silk Cloak (old)]]
+|-
+| [[Spider Belt]] || Cloth || 4x [[Bolt of Silk Cloth]] <br/>2x [[Thick Spider's Silk]] <br/>1x [[Iron Buckle]] || {{RecipeTable/Difficulty|180|200|215|230}} || style="text-align:center" | [[Pattern: Spider Belt]]
+|-
+| [[Green Silken Shoulders]] || Cloth || 5x [[Bolt of Silk Cloth]] <br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|180|200|215|230}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Crimson Silk Cloak]] || Cloak || 5x [[Bolt of Silk Cloth]] <br/>2x [[Red Dye]] <br/>2x [[Fire Oil]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|180|200|215|230}} || style="text-align:center" | [[Pattern: Crimson Silk Cloak]]
+|-
+| [[Rich Purple Silk Shirt]] || Shirt || 4x [[Bolt of Silk Cloth]] <br/>1x [[Purple Dye]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|185|195|200|205}} || style="text-align:center" | [[Pattern: Rich Purple Silk Shirt]]
+|-
+| [[Long Silken Cloak]] || Cloak || 4x [[Bolt of Silk Cloth]] <br/>1x [[Mana Potion]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|185|205|220|235}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Black Silk Pack]] || Bag || 5x [[Bolt of Silk Cloth]] <br/>4x [[Black Dye]] <br/>4x [[Fine Thread]] || {{RecipeTable/Difficulty|185|205|220|235}} || style="text-align:center" | [[Pattern: Black Silk Pack]]
+|-
+| [[Crimson Silk Vest]] || Cloth || 4x [[Bolt of Silk Cloth]] <br/>2x [[Red Dye]] <br/>2x [[Fine Thread]] || {{RecipeTable/Difficulty|185|205|215|225}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Green Holiday Shirt]] || Shirt || 5x [[Bolt of Silk Cloth]] <br/>4x [[Green Dye]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|190|200|205|210}} || style="text-align:center" | [[Pattern: Green Holiday Shirt]]
+|-
+| [[Robe of Power]] || Cloth || 2x [[Bolt of Mageweave]] <br/>2x [[Elemental Earth]] <br/>2x [[Elemental Water]] <br/>2x [[Elemental Fire]] <br/>2x [[Elemental Air]] <br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|190|210|225|240}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Crimson Silk Shoulders]] || Cloth || 5x [[Bolt of Silk Cloth]] <br/>2x [[Fire Oil]] <br/>2x [[Red Dye]] <br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|190|210|225|240}} || style="text-align:center" | [[Pattern: Crimson Silk Shoulders]]
+|-
+| [[Azure Shoulders]] || Cloth || 6x [[Bolt of Silk Cloth]] <br/>2x [[Naga Scale]] <br/>2x [[Blue Dye]] <br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|190|210|225|240}} || style="text-align:center" | [[Pattern: Azure Shoulders]]
+|-
+| [[Earthen Silk Belt]] || Cloth || 5x [[Bolt of Silk Cloth]] <br/>4x [[Elemental Earth]] <br/>4x [[heavy Leather]] <br/>2x [[Iron Buckle]] <br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|195|215|230|245}} || style="text-align:center" | [[Pattern: Earthen Silk Belt]]
+|-
+| [[Crimson Silk Pantaloons]] || Cloth || 4x [[Bolt of Silk Cloth]] <br/>2x [[Red Dye]] <br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|195|215|225|235}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Black Swashbuckler's Shirt]] || Shirt || 5x [[Bolt of Silk Cloth]] <br/>1x [[Black Dye]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|200|210|215|220}} || style="text-align:center" | [[Pattern: Black Swashbuckler's Shirt]]
+|-
+| [[Icy Cloak]] || Cloak || 3x [[Bolt of Mageweave]] <br/>2x [[Silken Thread]] <br/>2x [[Frost Oil]] <br/>2x [[Thick Spider's Silk]] || {{RecipeTable/Difficulty|200|220|235|250}} || style="text-align:center" | [[Pattern: Icy Cloak (Classic)]]
+|-
+| [[Star Belt]] || Cloth || 4x [[Bolt of Mageweave]] <br/>4x [[heavy Leather]] <br/>1x [[Citrine]] <br/>1x [[Iron Buckle]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|200|220|235|250}} || style="text-align:center" | [[Pattern: Star Belt]]
+|-
+| [[Crimson Silk Robe]] || Cloth || 8x [[Bolt of Silk Cloth]] <br/>4x [[Elemental Fire]] <br/>2x [[Mana Potion]] <br/>4x [[Red Dye]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|205|220|235|250}} || style="text-align:center" | [[Pattern: Crimson Silk Robe]]
+|-
+| [[Black Mageweave Vest]] || Cloth || 2x [[Bolt of Mageweave]] <br/>3x [[Silken Thread]] || {{RecipeTable/Difficulty|205|220|235|250}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Black Mageweave Leggings]] || Cloth || 2x [[Bolt of Mageweave]] <br/>3x [[Silken Thread]] || {{RecipeTable/Difficulty|205|220|235|250}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Crimson Silk Gloves]] || Cloth || 6x [[Bolt of Silk Cloth]] <br/>2x [[Elemental Fire]] <br/>2x [[Fire Oil]] <br/>2x [[Thick Leather]] <br/>4x [[Red Dye]] <br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|210|225|240|255}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Black Mageweave Robe]] || Cloth || 3x [[Bolt of Mageweave]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|210|225|240|255}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Shadoweave Pants]] || Cloth || 3x [[Bolt of Mageweave]] <br/>2x [[Shadow Silk]] <br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|210|225|240|255}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[White Bandit Mask]] || Cloth || 1x [[Bolt of Mageweave]] <br/>1x [[Bleach]] <br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|220|225|230}} || style="text-align:center" | [[Pattern: White Bandit Mask]]
+|-
+| [[Orange Mageweave Shirt]] || Shirt || 1x [[Bolt of Mageweave]] <br/>1x [[Orange Dye]] <br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|220|225|230}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Black Mageweave Gloves]] || Cloth || 2x [[Bolt of Mageweave]] <br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|230|245|260}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Shadoweave Robe]] || Cloth || 3x [[Bolt of Mageweave]] <br/>2x [[Shadow Silk]] <br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|230|245|260}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Mageweave Vest]] || Cloth || 3x [[Bolt of Mageweave]] <br/>2x [[Red Dye]] <br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|230|245|260}} || style="text-align:center" | [[Pattern: Red Mageweave Vest]]
+|-
+| [[Red Mageweave Pants]] || Cloth || 3x [[Bolt of Mageweave]] <br/>2x [[Red Dye]] <br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|230|245|260}} || style="text-align:center" | [[Pattern: Red Mageweave Pants]]
+|-
+| [[Orange Martial Shirt]] || Shirt || 2x [[Bolt of Mageweave]] <br/>2x [[Orange Dye]] <br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|220|225|230|235}} || style="text-align:center" | [[Pattern: Orange Martial Shirt]]
+|-
+| [[Mageweave Bag]] || Bag || 4x [[Bolt of Mageweave]] <br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Mageweave Gloves]] || Cloth || 3x [[Bolt of Mageweave]] <br/>2x [[Red Dye]] <br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|230|245|260}} || style="text-align:center" | [[Pattern: Red Mageweave Gloves]]
+|-
+| [[Dreamweave Gloves]] || Cloth || 4x [[Bolt of Mageweave]] <br/>4x [[Wildvine]] <br/>2x [[Heart of the Wild (crafting reagent)]] <br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Cindercloth Robe]] || Cloth || 5x [[Bolt of Mageweave]] <br/>2x [[Heart of Fire]] <br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Dreamweave Vest]] || Cloth || 6x [[Bolt of Mageweave]] <br/>6x [[Wildvine]] <br/>2x [[Heart of the Wild (crafting reagent)]] <br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Shadoweave Gloves]] || Cloth || 5x [[Bolt of Mageweave]] <br/>5x [[Shadow Silk]] <br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Enchanted Mageweave Pouch]] || Bag || 4x [[Bolt of Mageweave]] <br/>4x [[Vision Dust]] <br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Pattern: Enchanted Mageweave Pouch]]
+|-
+| [[Black Swashbuckler's Shirt]] || Shirt || 5x [[Bolt of Silk Cloth]]<br />1x [[Black Dye]]<br />1x [[Silken Thread]] || {{RecipeTable/Difficulty|200|210|215|220}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Icy Cloak]] || Cloak || 3x [[Bolt of Mageweave]]<br />2x [[Silken Thread]]<br />1x [[Frost Oil]]<br />2x [[Thick Spider's Silk]] || {{RecipeTable/Difficulty|200|220|235|250}} || style="text-align:center" | [[Pattern: Icy Cloak]]
+|-
+| [[Star Belt]] || Cloth || 4x [[Bolt of Mageweave]]<br />4x [[Heavy Leather]]<br />1x [[Citrine]]<br />1x [[Iron Buckle]]<br />1x [[Silken Thread]] || {{RecipeTable/Difficulty|200|220|235|250}} || style="text-align:center" | [[Pattern: Star Belt]]
+|-
+| [[Black Mageweave Leggings]] || Cloth || 2x [[Bolt of Mageweave]]<br />3x [[Silken Thread]] || {{RecipeTable/Difficulty|205|220|235|250}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Black Mageweave Vest]] || Cloth || 2x [[Bolt of Mageweave]]<br />3x [[Silken Thread]] || {{RecipeTable/Difficulty|205|220|235|250}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Crimson Silk Robe]] || Cloth || 8x [[Bolt of Silk Cloth]]<br />4x [[Elemental Fire]]<br />2x [[Mana Potion]]<br />4x [[Red Dye]]<br />1x [[Silken Thread]] || {{RecipeTable/Difficulty|205|220|235|250}} || style="text-align:center" | [[Pattern: Crimson Silk Robe]]
+|-
+| [[Black Mageweave Robe]] || Cloth || 3x [[Bolt of Mageweave]]<br />1x [[Silken Thread]] || {{RecipeTable/Difficulty|210|225|240|255}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Crimson Silk Gloves]] || Cloth || 6x [[Bolt of Silk Cloth]]<br />2x [[Elemental Fire]]<br />2x [[Fire Oil]]<br />2x [[Thick Leather]]<br />4x [[Red Dye]]<br />2x [[Silken Thread]] || {{RecipeTable/Difficulty|210|225|240|255}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Shadoweave Pants]] || Cloth || 3x [[Bolt of Mageweave]]<br />2x [[Shadow Silk]]<br />1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|210|225|240|255}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[White Bandit Mask]] || Cloth || 1x [[Bolt of Mageweave]]<br />1x [[Bleach]]<br />1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|220|225|230}} || style="text-align:center" | [[Pattern: White Bandit Mask]]
+|-
+| [[Orange Mageweave Shirt]] || Shirt || 1x [[Bolt of Mageweave]]<br />1x [[Orange Dye]]<br />1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|220|225|230}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Black Mageweave Gloves]] || Cloth || 2x [[Bolt of Mageweave]]<br />2x [[Silken Thread]] || {{RecipeTable/Difficulty|215|230|245|260}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Mageweave Pants]] || Cloth || 3x [[Bolt of Mageweave]]<br />2x [[Red Dye]]<br />1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|230|245|260}} || style="text-align:center" | [[Pattern: Red Mageweave Pants]]
+|-
+| [[Red Mageweave Vest]] || Cloth || 3x [[Bolt of Mageweave]]<br />2x [[Red Dye]]<br />1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|230|245|260}} || style="text-align:center" | [[Pattern: Red Mageweave Vest]]
+|-
+| [[Shadoweave Robe]] || Cloth || 3x [[Bolt of Mageweave]]<br />2x [[Shadow Silk]]<br />1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|230|245|260}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Orange Martial Shirt]] || Shirt || 2x [[Bolt of Mageweave]]<br />2x [[Orange Dye]]<br />1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|220|225|230|235}} || style="text-align:center" | [[Pattern: Orange Martial Shirt]]
+|-
+| [[Dreamweave Gloves]] || Cloth || 4x [[Bolt of Mageweave]]<br />4x [[Wildvine]]<br />2x [[Heart of the Wild (crafting reagent)]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Dreamweave Vest]] || Cloth || 6x [[Bolt of Mageweave]]<br />6x [[Wildvine]]<br />2x [[Heart of the Wild (crafting reagent)]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Cindercloth Robe]] || Cloth || 5x [[Bolt of Mageweave]]<br />2x [[Heart of Fire]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Enchanted Mageweave Pouch]] || Bag || 4x [[Bolt of Mageweave]]<br />4x [[Vision Dust]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Pattern: Enchanted Mageweave Pouch]]
+|-
+| [[Red Mageweave Gloves]] || Cloth || 3x [[Bolt of Mageweave]]<br />2x [[Red Dye]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Pattern: Red Mageweave Gloves]]
+|-
+| [[Shadoweave Gloves]] || Cloth || 5x [[Bolt of Mageweave]]<br />5x [[Shadow Silk]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Mageweave Bag]] || Bag || 4x [[Bolt of Mageweave]]<br />2x [[Silken Thread]] || {{RecipeTable/Difficulty|225|240|255|270}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Lavender Mageweave Shirt]] || Shirt || 2x [[Bolt of Mageweave]]<br />2x [[Purple Dye]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|230|235|240|245}} || style="text-align:center" | [[Pattern: Lavender Mageweave Shirt]]
+|-
+| [[Black Mageweave Boots]] || Cloth || 3x [[Bolt of Mageweave]]<br />2x [[Heavy Silken Thread]]<br />2x [[Thick Leather]] || {{RecipeTable/Difficulty|230|245|260|275}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Black Mageweave Headband]] || Cloth || 3x [[Bolt of Mageweave]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|230|245|260|275}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Black Mageweave Shoulders]] || Cloth || 3x [[Bolt of Mageweave]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|230|245|260|275}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Pink Mageweave Shirt]] || Shirt || 3x [[Bolt of Mageweave]]<br />1x [[Pink Dye]]<br />1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|235|240|245|250}} || style="text-align:center" | [[Pattern: Pink Mageweave Shirt]]
+|-
+| [[Simple Black Dress]] || Cloth || 3x [[Bolt of Mageweave]]<br />1x [[Black Dye]]<br />1x [[Heavy Silken Thread]]<br />1x [[Bleach]] || {{RecipeTable/Difficulty|235|240|245|250}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Mageweave Shoulders]] || Cloth || 4x [[Bolt of Mageweave]]<br />2x [[Red Dye]]<br />3x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|235|250|265|280}} || style="text-align:center" | [[Pattern: Red Mageweave Shoulders]]
+|-
+| [[Shadoweave Shoulders]] || Cloth || 5x [[Bolt of Mageweave]]<br />4x [[Shadow Silk]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|235|250|265|280}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Red Mageweave Bag]] || Bag || 4x [[Bolt of Mageweave]]<br />2x [[Red Dye]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|235|250|265|280}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Tuxedo Shirt]] || Shirt || 4x [[Bolt of Mageweave]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|240|245|250|255}} || style="text-align:center" | [[Pattern: Tuxedo Shirt]]
+|-
+| [[Admiral's Hat]] || Cloth || 5x [[Bolt of Mageweave]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|240|255|270|285}} || style="text-align:center" | [[Pattern: Admiral's Hat]]
+|-
+| [[Red Mageweave Headband]] || Cloth || 4x [[Bolt of Mageweave]]<br />2x [[Red Dye]]<br />2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|240|255|270|285}} || style="text-align:center" | [[Pattern: Red Mageweave Headband]]
+|-
+| [[Shadoweave Boots]] || Cloth || 6x [[Bolt of Mageweave]]<br />6x [[Shadow Silk]]<br />3x [[Heavy Silken Thread]]<br />2x [[Thick Leather]] || {{RecipeTable/Difficulty|240|255|270|285}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Haliscan Pantaloons]] || Cloth || 4x [[Bolt of Mageweave]]<br />3x [[Heavy Silken Thread]]<br />3x [[Black Dye]] || {{RecipeTable/Difficulty|245|250|255|260}} || style="text-align:center" | [[Pattern: Haliscan Pantaloons]]
+|-
+| [[Tuxedo Pants]] || Cloth || 4x [[Bolt of Mageweave]]<br />3x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|245|250|255|260}} || style="text-align:center" | [[Pattern: Tuxedo Pants]]
+|-
+| [[Cindercloth Boots]] || Cloth || 5x [[Bolt of Mageweave]]<br />3x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|245|260|275|290}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Green Winter Clothes]] || Cosmetic || 4x [[Bolt of Runecloth]]<br />1x [[Bolt of Woolen Cloth]]<br />2x [[Green Dye]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|250|250|250|250}} || style="text-align:center" | [[Pattern: Green Winter Clothes]]
+|-
+| [[Red Winter Clothes]] || Cosmetic || 4x [[Bolt of Runecloth]]<br />1x [[Bolt of Woolen Cloth]]<br />2x [[Red Dye]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|250|250|250|250}} || style="text-align:center" | [[Pattern: Red Winter Clothes]]
+|-
+| [[Bolt of Runecloth]] || Crafting material || 4x [[Runecloth]] || {{RecipeTable/Difficulty|250|255|257|260}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[White Wedding Dress]] || Cloth || 5x [[Bolt of Mageweave]]<br />3x [[Heavy Silken Thread]]<br />1x [[Bleach]] || {{RecipeTable/Difficulty|250|255|260|265}} || style="text-align:center" | [[Pattern: White Wedding Dress]]
+|-
+| [[Dress Shoes]] || Cloth || 4x [[Bolt of Mageweave]]<br />2x [[Thick Leather]] || {{RecipeTable/Difficulty|250|255|270|285}} || style="text-align:center" | [[Pattern: Dress Shoes]]
+|-
+| [[Dreamweave Circlet]] || Cloth || 8x [[Bolt of Mageweave]]<br />4x [[Wildvine]]<br />2x [[Heart of the Wild (crafting reagent)]]<br />3x [[Heavy Silken Thread]]<br />1x [[Truesilver Bar]]<br />1x [[Jade]] || {{RecipeTable/Difficulty|250|265|280|295}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Festival Dress]] || Cloth || 4x [[Bolt of Runecloth]]<br />2x [[Firebloom]]<br />2x [[Red Dye]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|250|265|280|295}} || style="text-align:center" | [[Pattern: Festival Dress]]
+|-
+| [[Festival Suit]] || Cloth || 4x [[Bolt of Runecloth]]<br />2x [[Firebloom]]<br />2x [[Red Dye]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|250|265|280|295}} || style="text-align:center" | [[Pattern: Festival Suit]]
+|-
+| [[Haliscan Jacket]] || Cloth || 5x [[Bolt of Mageweave]]<br />2x [[Black Dye]]<br />1x [[Red Dye]]<br />3x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|250|265|280|295}} || style="text-align:center" | [[Pattern: Haliscan Jacket]]
+|-
+| [[Tuxedo Jacket]] || Cloth || 5x [[Bolt of Mageweave]]<br />3x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|250|265|280|295}} || style="text-align:center" | [[Pattern: Tuxedo Jacket]]
+|-
+| [[Mooncloth]] || Crafting material || 2x [[Felcloth]] || {{RecipeTable/Difficulty|250|290|305|320}} || style="text-align:center" | [[Pattern: Mooncloth]]
+|-
+| [[Frostweave Robe]] || Cloth || 5x [[Bolt of Runecloth]]<br />2x [[Globe of Water]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|255|270|285|300}} || style="text-align:center" | [[Pattern: Frostweave Robe]]
+|-
+| [[Frostweave Tunic]] || Cloth || 5x [[Bolt of Runecloth]]<br />2x [[Blue Dye]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|255|270|285|300}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Runecloth Belt]] || Cloth || 3x [[Bolt of Runecloth]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|255|270|285|300}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Cindercloth Vest]] || Cloth || 5x [[Bolt of Runecloth]]<br />2x [[Heart of Fire]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|260|275|290|305}} || style="text-align:center" | [[Pattern: Cindercloth Vest (old)]]
+|-
+| [[Runecloth Robe]] || Cloth || 5x [[Bolt of Runecloth]]<br />1x [[Ironweb Spider Silk]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|260|275|290|305}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Runecloth Tunic]] || Cloth || 5x [[Bolt of Runecloth]]<br />1x [[Ironweb Spider Silk]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|260|275|290|305}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Soul Pouch]] || Bag || 6x [[Bolt of Runecloth]]<br />4x [[Rugged Leather]]<br />2x [[Ichor of Undeath]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|260|275|290|305}} || style="text-align:center" | [[Pattern: Soul Pouch]]
+|-
+| [[Runecloth Bag]] || Bag || 5x [[Bolt of Runecloth]]<br />2x [[Rugged Leather]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|260|275|290|305}} || style="text-align:center" | [[Pattern: Runecloth Bag]]
+|-
+| [[Frostweave Gloves]] || Cloth || 5x [[Bolt of Runecloth]]<br />2x [[Blue Dye]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|265|280|295|310}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Ghostweave Belt]] || Cloth || 2x [[Bolt of Runecloth]]<br />1x [[Ghost Dye]] || {{RecipeTable/Difficulty|265|280|295|310}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Runecloth Cloak]] || Cloak || 4x [[Bolt of Runecloth]]<br />1x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|265|280|295|310}} || style="text-align:center" | [[Pattern: Runecloth Cloak]]
+|-
+| [[Brightcloth Gloves]] || Cloth || 4x [[Bolt of Runecloth]]<br />2x [[Gold Bar]] || {{RecipeTable/Difficulty|270|285|300|315}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Brightcloth Robe]] || Cloth || 4x [[Bolt of Runecloth]]<br />2x [[Gold Bar]] || {{RecipeTable/Difficulty|270|285|300|315}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Cindercloth Gloves]] || Cloth || 4x [[Bolt of Runecloth]]<br />2x [[Heart of Fire]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|270|285|300|315}} || style="text-align:center" | [[Pattern: Cindercloth Gloves (old)]]
+|-
+| [[Ghostweave Gloves]] || Cloth || 2x [[Bolt of Runecloth]]<br />2x [[Ghost Dye]] || {{RecipeTable/Difficulty|270|285|300|315}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Gordok Ogre Suit]] || Other || 2x [[Bolt of Runecloth]]<br />4x [[Rugged Leather]]<br />1x [[Ogre Tannin]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|285|290|295}} || style="text-align:center" | [[The Gordok Ogre Suit]]
+|-
+| [[Cloak of Fire]] || Cloak || 6x [[Bolt of Runecloth]]<br />4x [[Essence of Fire]]<br />4x [[Heart of Fire]]<br />4x [[Elemental Fire]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|290|305|320}} || style="text-align:center" | [[Pattern: Cloak of Fire]]
+|-
+| [[Brightcloth Cloak]] || Cloak || 4x [[Bolt of Runecloth]]<br />2x [[Gold Bar]] || {{RecipeTable/Difficulty|275|290|305|320}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Cenarion Herb Bag]] || Bag || 5x [[Bolt of Runecloth]]<br />10x [[Purple Lotus]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|275|290|305|320}} || style="text-align:center" | [[Pattern: Cenarion Herb Bag]]
+|-
+| [[Cindercloth Cloak]] || Cloak || 5x [[Bolt of Runecloth]]<br />1x [[Essence of Fire]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|290|305|320}} || style="text-align:center" | [[Pattern: Cindercloth Cloak]]
+|-
+| [[Enchanted Runecloth Bag]] || Bag || 5x [[Bolt of Runecloth]]<br />2x [[Greater Eternal Essence]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|290|305|320}} || style="text-align:center" | [[Pattern: Enchanted Runecloth Bag]]
+|-
+| [[Felcloth Pants]] || Cloth || 5x [[Bolt of Runecloth]]<br />2x [[Felcloth]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|290|305|320}} || style="text-align:center" | [[Pattern: Felcloth Pants]]
+|-
+| [[Ghostweave Vest]] || Cloth || 2x [[Bolt of Runecloth]]<br />3x [[Ghost Dye]] || {{RecipeTable/Difficulty|275|290|305|320}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Runecloth Gloves]] || Cloth || 5x [[Bolt of Runecloth]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|275|290|305|320}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Wizardweave Leggings]] || Cloth || 4x [[Bolt of Runecloth]]<br />1x [[Dream Dust]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|290|305|320}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Cindercloth Pants]] || Cloth || 6x [[Bolt of Runecloth]]<br />1x [[Essence of Fire]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|280|295|310|325}} || style="text-align:center" | [[Pattern: Cindercloth Pants]]
+|-
+| [[Frostweave Pants]] || Cloth || 6x [[Bolt of Runecloth]]<br />2x [[Blue Dye]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|280|295|310|325}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Runecloth Boots]] || Cloth || 4x [[Bolt of Runecloth]]<br />2x [[Rugged Leather]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|280|295|310|325}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Robe of Winter Night]] || Cloth || 10x [[Bolt of Runecloth]]<br />12x [[Felcloth]]<br />4x [[Essence of Undeath]]<br />4x [[Essence of Water]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|285|300|315|330}} || style="text-align:center" | [[Pattern: Robe of Winter Night]]
+|-
+| [[Felcloth Boots]] || Cloth || 2x [[Bolt of Runecloth]]<br />2x [[Felcloth]]<br />2x [[Rugged Leather]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|285|300|315|330}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Runecloth Pants]] || Cloth || 5x [[Bolt of Runecloth]]<br />2x [[Ironweb Spider Silk]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|285|300|315|330}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Mooncloth Boots]] || Cloth || 6x [[Bolt of Runecloth]]<br />4x [[Mooncloth]]<br />2x [[Black Pearl]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|290|295|310|325}} || style="text-align:center" | [[Sacred Cloth]]
+|-
+| [[Argent Boots]] || Cloth || 6x [[Bolt of Runecloth]]<br />4x [[Enchanted Leather]]<br />2x [[Golden Pearl]]<br />2x [[Guardian Stone]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|290|305|320|335}} || style="text-align:center" | [[Pattern: Argent Boots]]
+|-
+| [[Mooncloth Leggings]] || Cloth || 6x [[Bolt of Runecloth]]<br />4x [[Mooncloth]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|290|305|320|335}} || style="text-align:center" | [[Pattern: Mooncloth Leggings]]
+|-
+| [[Wisdom of the Timbermaw]] || Cloth || 8x [[Bolt of Runecloth]]<br />3x [[Essence of Earth]]<br />3x [[Living Essence]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|290|305|320|335}} || style="text-align:center" | [[Pattern: Wisdom of the Timbermaw]]
+|-
+| [[Brightcloth Pants]] || Cloth || 6x [[Bolt of Runecloth]]<br />4x [[Gold Bar]] || {{RecipeTable/Difficulty|290|305|320|335}} || style="text-align:center" | [[Pattern: Brightcloth Pants]]
+|-
+| [[Felcloth Hood]] || Cloth || 2x [[Bolt of Runecloth]]<br />2x [[Felcloth]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|290|305|320|335}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Ghostweave Pants]] || Cloth || 3x [[Bolt of Runecloth]]<br />4x [[Ghost Dye]] || {{RecipeTable/Difficulty|290|305|320|335}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Runecloth Headband]] || Cloth || 6x [[Bolt of Runecloth]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|295|310|325|340}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Big Bag of Enchantment]] || Bag || 6x [[Bolt of Runecloth]]<br />4x [[Large Brilliant Shard]]<br />4x [[Enchanted Leather]]<br />4x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Big Bag of Enchantment]]
+|-
+| [[Felcloth Robe]] || Cloth || 8x [[Bolt of Runecloth]]<br />3x [[Felcloth]]<br />2x [[Demonic Rune]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Felcloth Robe]]
+|-
+| [[Felcloth Shoulders]] || Cloth || 7x [[Bolt of Runecloth]]<br />3x [[Felcloth]]<br />2x [[Demonic Rune]]<br />4x [[Rugged Leather]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Mooncloth Bag]] || Bag || 4x [[Bolt of Runecloth]]<br />1x [[Mooncloth]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Mooncloth Bag]]
+|-
+| [[Runecloth Shoulders]] || Cloth || 7x [[Bolt of Runecloth]]<br />2x [[Ironweb Spider Silk]]<br />4x [[Rugged Leather]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Satchel of Cenarius]] || Bag || 6x [[Bolt of Runecloth]]<br />2x [[Mooncloth]]<br />1x [[Black Lotus]]<br />4x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Satchel of Cenarius]]
+|-
+| [[Wizardweave Robe]] || Cloth || 8x [[Bolt of Runecloth]]<br />2x [[Dream Dust]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Wizardweave Turban]] || Cloth || 6x [[Bolt of Runecloth]]<br />4x [[Dream Dust]]<br />1x [[Star Ruby]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Tailoring trainers|Trainer]]
+|-
+| [[Argent Shoulders]] || Cloth || 5x [[Mooncloth]]<br />2x [[Guardian Stone]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Argent Shoulders]]
+|-
+| [[Bloodvine Boots]] || Cloth || 4x [[Mooncloth]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Bloodvine Boots]]
+|-
+| [[Bloodvine Leggings]] || Cloth || 4x [[Mooncloth]]<br />4x [[Powerful Mojo]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Bloodvine Leggings]]
+|-
+| [[Bloodvine Vest]] || Cloth || 3x [[Mooncloth]]<br />3x [[Powerful Mojo]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Bloodvine Vest]]
+|-
+| [[Bottomless Bag]] || Bag || 8x [[Bolt of Runecloth]]<br />12x [[Mooncloth]]<br />2x [[Large Brilliant Shard]]<br />2x [[Core Leather]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Bottomless Bag]]
+|-
+| [[Cloak of Warding]] || Cloak || 12x [[Bolt of Runecloth]]<br />4x [[Guardian Stone]]<br />1x [[Arcanite Bar]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Cloak of Warding]]
+|-
+| [[Felcloth Gloves]] || Cloth || 12x [[Bolt of Runecloth]]<br />20x [[Felcloth]]<br />6x [[Demonic Rune]]<br />8x [[Essence of Undeath]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Felcloth Gloves]]
+|-
+| [[Gaea's Embrace]] || Cloak || 3x [[Bolt of Runecloth]]<br />5x [[Living Essence]]<br />4x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Gaea's Embrace]]
+|-
+| [[Inferno Gloves]] || Cloth || 12x [[Bolt of Runecloth]]<br />10x [[Essence of Fire]]<br />2x [[Star Ruby]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Inferno Gloves]]
+|-
+| [[Mantle of the Timbermaw]] || Cloth || 5x [[Mooncloth]]<br />5x [[Essence of Earth]]<br />5x [[Living Essence]]<br />5x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Mantle of the Timbermaw]]
+|-
+| [[Mooncloth Circlet]] || Cloth || 4x [[Bolt of Runecloth]]<br />6x [[Mooncloth]]<br />1x [[Azerothian Diamond]]<br />2x [[Enchanted Leather]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Mooncloth Circlet]]
+|-
+| [[Mooncloth Gloves]] || Cloth || 12x [[Bolt of Runecloth]]<br />6x [[Mooncloth]]<br />2x [[Golden Pearl]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Mooncloth Gloves]]
+|-
+| [[Mooncloth Robe]] || Cloth || 6x [[Bolt of Runecloth]]<br />4x [[Mooncloth]]<br />2x [[Golden Pearl]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Mooncloth Robe]]
+|-
+| [[Mooncloth Shoulders]] || Cloth || 5x [[Bolt of Runecloth]]<br />5x [[Mooncloth]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Mooncloth Shoulders]]
+|-
+| [[Mooncloth Vest]] || Cloth || 6x [[Bolt of Runecloth]]<br />4x [[Mooncloth]]<br />1x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Mooncloth Vest]]
+|-
+| [[Runed Stygian Belt]] || Cloth || 2x [[Bolt of Runecloth]]<br />6x [[Dark Rune]]<br />2x [[Felcloth]]<br />2x [[Enchanted Leather]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Runed Stygian Belt]]
+|-
+| [[Runed Stygian Boots]] || Cloth || 4x [[Bolt of Runecloth]]<br />6x [[Dark Rune]]<br />4x [[Felcloth]]<br />2x [[Enchanted Leather]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Runed Stygian Boots]]
+|-
+| [[Runed Stygian Leggings]] || Cloth || 5x [[Bolt of Runecloth]]<br />8x [[Dark Rune]]<br />6x [[Felcloth]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Runed Stygian Leggings]]
+|-
+| [[Sylvan Crown]] || Cloth || 4x [[Bolt of Runecloth]]<br />2x [[Mooncloth]]<br />2x [[Living Essence]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Sylvan Crown]]
+|-
+| [[Sylvan Shoulders]] || Cloth || 2x [[Bolt of Runecloth]]<br />4x [[Living Essence]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Sylvan Shoulders]]
+|-
+| [[Sylvan Vest]] || Cloth || 4x [[Bolt of Runecloth]]<br />2x [[Living Essence]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Sylvan Vest]]
+|-
+| [[Belt of the Archmage]] || Cloth || 16x [[Bolt of Runecloth]]<br />10x [[Ghost Dye]]<br />10x [[Mooncloth]]<br />12x [[Essence of Water]]<br />12x [[Essence of Fire]]<br />6x [[Large Brilliant Shard]]<br />6x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Belt of the Archmage#Classic)]]
+|-
+| [[Core Felcloth Bag]] || Bag || 20x [[Felcloth]]<br />16x [[Core Leather]]<br />4x [[Essence of Fire]]<br />4x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Core Felcloth Bag]]
+|-
+| [[Flarecore Gloves]] || Cloth || 8x [[Bolt of Runecloth]]<br />6x [[Fiery Core]]<br />4x [[Essence of Fire]]<br />2x [[Enchanted Leather]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Flarecore Gloves]]
+|-
+| [[Flarecore Leggings]] || Cloth || 8x [[Mooncloth]]<br />5x [[Fiery Core]]<br />3x [[Lava Core]]<br />10x [[Essence of Fire]]<br />2x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Flarecore Leggings]]
+|-
+| [[Flarecore Mantle]] || Cloth || 12x [[Bolt of Runecloth]]<br />4x [[Fiery Core]]<br />4x [[Lava Core]]<br />6x [[Enchanted Leather]]<br />2x [[Rune Thread]]<br /> || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Flarecore Mantle]]
+|-
+| [[Flarecore Robe]] || Cloth || 10x [[Mooncloth]]<br />2x [[Fiery Core]]<br />3x [[Lava Core]]<br />6x [[Essence of Fire]]<br />4x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Flarecore Robe]]
+|-
+| [[Flarecore Wraps]] || Cloth || 6x [[Mooncloth]]<br />8x [[Fiery Core]]<br />2x [[Essence of Fire]]<br />6x [[Enchanted Leather]]<br />4x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|335|350}} || style="text-align:center" | [[Pattern: Flarecore Wraps]]
+|-
+| [[Gloves of Spell Mastery]] || Cloth || 10x [[Bolt of Runecloth]]<br />10x [[Mooncloth]]<br />10x [[Ghost Dye]]<br />6x [[Golden Pearl]]<br />6x [[Huge Emerald]]<br />8x [[Enchanted Leather]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Gloves of Spell Mastery]]
+|-
+| [[Robe of the Archmage]] || Cloth || 12x [[Bolt of Runecloth]]<br />10x [[Essence of Fire]]<br />10x [[Essence of Air]]<br />10x [[Essence of Earth]]<br />10x [[Essence of Water]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Robe of the Archmage]]
+|-
+| [[Robe of the Void]] || Cloth || 12x [[Bolt of Runecloth]]<br />20x [[Demonic Rune]]<br />40x [[Felcloth]]<br />12x [[Essence of Fire]]<br />12x [[Essence of Undeath]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Robe of the Void]]
+|-
+| [[Truefaith Vestments]] || Cloth || 12x [[Bolt of Runecloth]]<br />10x [[Mooncloth]]<br />4x [[Righteous Orb]]<br />4x [[Golden Pearl]]<br />10x [[Ghost Dye]]<br />2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|315|330|345}} || style="text-align:center" | [[Pattern: Truefaith Vestments]]
+|}
+</onlyinclude>
+
+==Bot==
+<onlyinclude>{{ProfessionTable|profession=Tailoring|expansion=Classic Tailoring|category={{FULLPAGENAME}}}}</onlyinclude>
+
+[[Category:Tailoring]]
+[[Category:Tailoring crafted items| Patterns01]]

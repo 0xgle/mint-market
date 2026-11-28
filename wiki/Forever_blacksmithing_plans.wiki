@@ -1,0 +1,1023 @@
+{{Forever only|item}}
+{{Blacksmithing}}
+'''''Forever'' blacksmithing recipes''' can be learned by players who have chosen [[Blacksmithing]] as one of their two primary professions during {{g|forever}}. There are a great number of new or updated recipes from [[Classic blacksmithing plans|Classic]].
+
+==Recipes==
+===Apprentice (1-75)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Apprentice blacksmithing recipes
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Copper Rod]] || 1 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Rough Copper Vest]] || 1 ||  || Old || ?
+|-
+| [[Rough Sharpening Stone]] || 1 ||  || Old || ?
+|-
+| [[Rough Weightstone]] || 15 ||  || Old || ?
+|-
+| [[Copper Chain Pants]] || 15 ||  || Old || Trainer
+|-
+| [[Copper Mace]] || 15 ||  || Old || Trainer
+|-
+| [[Copper Bracers]] || 20 ||  || Old || ?
+|-
+| [[Sharpening Wheel]] || 20 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Copper Axe]] || 20 ||  || Old || Trainer
+|-
+| [[Copper Chain Boots]] || 20 ||  || Old || Trainer
+|-
+| [[Rough Grinding Stone]] || 25 ||  || Old || Trainer
+|-
+| [[Copper Claymore]] || 25 ||  || Old || Trainer
+|-
+| [[Copper Dagger]] || 25 ||  || Old || Trainer
+|-
+| [[Copper Shortsword]] || 25 ||  || Old || Trainer
+|-
+| [[Copper Battle Axe]] || 30 ||  || Old || Trainer
+|-
+| [[Copper Chain Belt]] || 30 ||  || Old || Trainer
+|-
+| [[Copper Chain Vest]] || 30 ||  || Old || Drop
+|-
+| [[Gemmed Copper Boots]] || 35 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Glowing Copper Boots]] || 35 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Strange Copper Boots]] || 35 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Gemmed Copper Gauntlets]] || 35 ||  || Old || Drop
+|-
+| [[Runed Copper Gauntlets]] || 35 ||  || Old || Trainer
+|-
+| [[Runed Copper Pants]] || 35 ||  || Old || Trainer
+|-
+| [[Coarse Sharpening Stone]] || 40 ||  || Old || Trainer
+|-
+| [[Coarse Weightstone]] || 40 ||  || Old || Trainer
+|-
+| [[Heavy Copper Maul]] || 40 ||  || Old || Trainer
+|-
+| [[Acolyte's Chain Belt]] || 45 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Crusader's Chain Belt]] || 45 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Guard's Chain Belt]] || 45 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Protector's Chain Belt]] || 45 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Runed Copper Belt]] || 45 ||  || Old || Trainer
+|-
+| [[Thick War Axe]] || 45 ||  || Old || Trainer
+|-
+| [[Veteran's Chain Belt]] || 45 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Coarse Grinding Stone]] || 50 ||  || Old || Trainer
+|-
+| [[Azure Skyforged Chain]] || 50 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Azure Skyforged Wristguards]] || 50 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Skyforged Chain]] || 50 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Skyforged Wristguards]] || 50 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Rough Copper Chain Boots]] || 50 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Azure Skyforged Gauntlets]] || 55 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Azure Skyforged Greaves]] || 55 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Skyforged Gauntlets]] || 55 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Skyforged Greaves]] || 55 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Azure Skyforged Chainmail]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Azure Skyforged Legguards]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Skyforged Chainmail]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Skyforged Legguards]] || 60 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Runed Copper Bracers]] || 65 ||  || Old || Trainer
+|-
+| [[Rough Bronze Boots]] || 70 ||  || Old || Trainer
+|-
+| [[Heavy Copper Broadsword]] || 70 ||  || Old || Trainer
+|-
+| [[Silver Skeleton Key]] || 75 ||  || Old || Trainer
+|-
+| [[Silver Rod]] || 75 ||  || Old || Trainer
+|}
+
+===Journeyman (76-150)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Journeyman blacksmithing recipes
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Guard's Chain Shirt]] || 80 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Runed Copper Breastplate]] || 80 ||  || Old || Drop
+|-
+| [[Acolyte's Gloves]] || 80 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Big Bronze Knife]] || 80 ||  || Old || Trainer
+|-
+| [[Brass Knuckles]] || 80 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Crusader's Gloves]] || 80 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Guard's Gloves]] || 80 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Protector's Gloves]] || 80 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Veteran's Gloves]] || 80 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Rough Bronze Cuirass]] || 80 ||  || Old || Trainer
+|-
+| [[Rough Bronze Leggings]] || 80 ||  || Old || Trainer
+|-
+| [[Acolyte's Chain Shirt]] || 85 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Crusader's Chain Shirt]] || 85 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Protector's Chain Shirt]] || 85 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Veteran's Chain Shirt]] || 85 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Acolyte's Boots]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Bronze Mace]] || 85 ||  || Old || Trainer
+|-
+| [[Crusader's Boots]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Guard's Boots]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pearl-handled Dagger]] || 85 ||  || Old || Trainer
+|-
+| [[Protector's Boots]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Rough Bronze Shoulders]] || 85 ||  || Old || Trainer
+|-
+| [[Veteran's Boots]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Bronze Axe]] || 90 ||  || Old || Trainer
+|-
+| [[Acolyte's Silvered Chain Helm]] || 95 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Bronze Dory]] || 95 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Bronze Shortsword]] || 95 ||  || Old || Trainer
+|-
+| [[Crusader's Silvered Chain Helm]] || 95 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Guard's Silvered Chain Helm]] || 95 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Patterned Bronze Bracers]] || 95 ||  || Old || Trainer
+|-
+| [[Protector's Silvered Chain Helm]] || 95 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Veteran's Silvered Chain Helm]] || 95 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Acolyte's Chain Leggings]] || 100 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Crusader's Chain Leggings]] || 100 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Guard's Chain Leggings]] || 100 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Protector's Chain Leggings]] || 100 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Veteran's Chain Leggings]] || 100 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Blackfathom Sharpening Stone]] || 100 ||  || Old || ?
+|-
+| [[Heavy Sharpening Stone]] || 100 ||  || Old || Trainer
+|-
+| [[Heavy Weightstone]] || 100 ||  || Old || Trainer
+|-
+| [[Heavy Grinding Stone]] || 100 ||  || Old || Trainer
+|-
+| [[Ironforge Breastplate]] || 100 ||  || Old || Quest
+|-
+| [[Sterling Silver Boots]] || 100 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Bronze Warhammer]] || 100 ||  || Old || Trainer
+|-
+| [[Bronze Greatsword]] || 105 ||  || Old || Trainer
+|-
+| [[Heavy Bronze Mace]] || 105 ||  || Old || Trainer
+|-
+| [[Silvered Bronze Boots]] || 105 ||  || Old || Trainer
+|-
+| [[Sterling Silver Gauntlet]] || 105 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Sterling Silver Leggings]] || 105 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Cracked Blacksmith Hammer]] || 110 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Acolyte's Silvered Chain Shirt]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Bronze Battle Axe]] || 110 ||  || Old || Trainer
+|-
+| [[Crusader's Silvered Chain Shirt]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Guard's Silvered Chain Shirt]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Protector's Silvered Chain Shirt]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Silvered Bronze Gauntlets]] || 110 ||  || Old || Trainer
+|-
+| [[Sterling Silver Shoulders]] || 110 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Veteran's Silvered Chain Shirt]] || 110 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shining Silver Breastplate]] || 120 ||  || Old || Trainer
+|-
+| [[Iron Buckle]] || 125 ||  || Old || Trainer
+|-
+| [[Golden Skeleton Key]] || 125 ||  || Old || Trainer
+|-
+| [[Golden Rod]] || 125 ||  || Old || Trainer
+|-
+| [[Deadly Bronze Poniard]] || 125 ||  || Old || Drop
+|-
+| [[Silvered Bronze Shoulders]] || 125 ||  || Old || Drop
+|-
+| [[Acolyte's Silvered Chain Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Crusader's Silvered Chain Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Guard's Silvered Chain Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Protector's Silvered Chain Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Sterling Silver Breastplate]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Veteran's Silvered Chain Leggings]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Acolyte's Chain Helm]] || 130 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Crusader's Chain Helm]] || 130 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Guard's Chain Helm]] || 130 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Protector's Chain Helm]] || 130 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Veteran's Chain Helm]] || 130 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Silvered Bronze Breastplate]] || 130 ||  || Old || Drop
+|-
+| [[Green Iron Leggings]] || 130 ||  || Old || Trainer
+|-
+| [[Iron Fists]] || 130 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Anvil (Camping)]] || 140 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Iridescent Hammer]] || 140 ||  || Old || Drop
+|-
+| [[Green Iron Bracers]] || 140 ||  || Old || Trainer
+|-
+| [[Green Iron Boots]] || 145 ||  || Old || Drop
+|-
+| [[Mighty Iron Hammer]] || 145 ||  || Old || Drop
+|-
+| [[Green Iron Helm]] || 145 ||  || Old || Trainer
+|-
+| [[Hard Gold Cuirass]] || 145 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Mantle of the Second War]] || 150 ||  || Old || Vendor
+|-
+| [[Justicar's Belt]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Officer's Belt]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Prefect's Belt]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Sentinel's Belt]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Warder's Belt]] || 150 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Green Iron Gauntlets]] || 150 ||  || Old || Drop
+|-
+| [[Iron Shield Spike]] || 150 ||  || Old || Drop
+|-
+| [[Hard Gold Boots]] || 150 ||  || {{text|uncommon|NEW}} || Drop
+|}
+
+===Expert (151-225)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Expert blacksmithing recipes
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Silvered Bronze Leggings]] || 155 ||  || Old || Drop
+|-
+| [[Solid Iron Maul]] || 155 ||  || Old || Vendor
+|-
+| [[Glinting Steel Dagger]] || 155 ||  || Old || Trainer
+|-
+| [[Green Iron Hauberk]] || 155 ||  || Old || Trainer
+|-
+| [[Barbaric Iron Breastplate]] || 160 ||  || Old || Quest
+|-
+| [[Barbaric Iron Shoulders]] || 160 ||  || Old || Quest
+|-
+| [[Green Iron Shoulders]] || 160 ||  || Old || Drop
+|-
+| [[Hardened Iron Shortsword]] || 160 ||  || Old || Vendor
+|-
+| [[Golden Scale Bracers]] || 160 ||  || Old || Trainer
+|-
+| [[Hard Gold Bracers]] || 160 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Steel Spear]] || 160 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Iron Counterweight]] || 165 ||  || Old || Drop
+|-
+| [[Hard Gold Leggings]] || 165 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Iron Morningstar]] || 165 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Golden Iron Destroyer]] || 170 ||  || Old || Drop
+|-
+| [[Golden Scale Leggings]] || 170 ||  || Old || Drop
+|-
+| [[Golden Scale Leggings]] || 170 ||  || Old || Drop
+|-
+| [[Hard Gold Coif]] || 170 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Shifting Silver Breastplate]] || 175 ||  || Old || ?
+|-
+| [[Solid Grinding Stone]] || 175 ||  || Old || Trainer
+|-
+| [[Solid Sharpening Stone]] || 175 ||  || Old || Trainer
+|-
+| [[Solid Weightstone]] || 175 ||  || Old || Trainer
+|-
+| [[Truesilver Skeleton Key]] || 175 ||  || Old || Trainer
+|-
+| [[Barbaric Iron Helm]] || 175 ||  || Old || Quest
+|-
+| [[Golden Scale Shoulders]] || 175 ||  || Old || Drop
+|-
+| [[Jade Serpentblade]] || 175 ||  || Old || Drop
+|-
+| [[Truesilver Rod]] || 175 ||  || Old || Trainer
+|-
+| [[Azure Skyforged Helm]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Azure Skyforged Pauldrons]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Skyforged Helm]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Cloudy Skyforged Pauldrons]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Golden Scale Shoulders]] || 175 ||  || Old || Drop
+|-
+| [[Hard Gold Gauntlet]] || 175 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Hard Gold Pauldrons]] || 175 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Justicar's Gauntlet]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Officer's Gauntlet]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Prefect's Gauntlet]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Sentinel's Gauntlet]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Steel Breastplate]] || 175 ||  || Old || Trainer
+|-
+| [[Warder's Gauntlet]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Barbaric Iron Boots]] || 180 ||  || Old || Quest
+|-
+| [[Moonsteel Broadsword]] || 180 ||  || Old || Vendor
+|-
+| [[Heavy Mithril Gauntlet]] || 180 ||  || Old || Trainer
+|-
+| [[Heavy Mithril Shoulder]] || 180 ||  || Old || Trainer
+|-
+| [[Mithril Shortsword]] || 180 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Moonsteel Broadsword]] || 180 ||  || Old || Vendor
+|-
+| [[Barbaric Iron Gloves]] || 185 ||  || Old || Quest
+|-
+| [[Massive Iron Axe]] || 185 ||  || Old || Vendor
+|-
+| [[Polished Steel Boots]] || 185 ||  || Old || Drop
+|-
+| [[Mithril Plate Pants]] || 185 ||  || Old || Trainer
+|-
+| [[Heavy Mithril Axe]] || 185 ||  || Old || Trainer
+|-
+| [[Edge of Winter]] || 190 ||  || Old || Drop
+|-
+| [[Golden Scale Coif]] || 190 ||  || Old || Vendor
+|-
+| [[Searing Golden Blade]] || 190 ||  || Old || Drop
+|-
+| [[Steel Weapon Chain]] || 190 ||  || Old || Drop
+|-
+| [[Mithril Warhammer]] || 190 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Steel Plate Helm]] || 190 ||  || Old || Trainer
+|-
+| [[Golden Scale Coif]] || 190 ||  || Old || Vendor
+|-
+| [[Golden Scale Cuirass]] || 195 ||  || Old || Drop
+|-
+| [[Mithril Blacksmith Hammer]] || 195 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Mithril Claws]] || 195 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Mithril Claymore]] || 195 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Ornate Mithril Pants]] || 195 ||  || Old || Quest
+|-
+| [[Shining Mithril Breastplate]] || 195 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Shining Mithril Pauldrons]] || 195 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Golden Scale Cuirass]] || 195 ||  || Old || Drop
+|-
+| [[Low-Background Truesilver Plates]] || 200 ||  || Old || Vendor
+|-
+| [[Frost Tiger Blade]] || 200 ||  || Old || Drop
+|-
+| [[Golden Scale Boots]] || 200 ||  || Old || Drop
+|-
+| [[Inlaid Mithril Cylinder]] || 200 ||  || Old || Crafted
+|-
+| [[Shadow Crescent Axe]] || 200 ||  || Old || Drop
+|-
+| [[Justicar's Boots]] || 200 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Officer's Boots]] || 200 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Prefect's Boots]] || 200 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Sentinel's Boots]] || 200 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Warder's Boots]] || 200 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Shining Mithril Boots]] || 200 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Truesilver Gauntlets]] || 200 ||  || Old || Trainer
+|-
+| [[Golden Scale Boots]] || 200 ||  || Old || Drop
+|-
+| [[Golden Scale Gauntlets]] || 205 ||  || Old || Quest
+|-
+| [[Golden Scale Gauntlets]] || 205 ||  || Old || ?
+|-
+| [[Heavy Mithril Breastplate]] || 205 ||  || Old || Trainer
+|-
+| [[Mithril Coif]] || 205 ||  || Old || Trainer
+|-
+| [[Big Black Mace]] || 205 ||  || Old || Trainer
+|-
+| [[Heavy Mithril Pants]] || 210 ||  || Old || Drop
+|-
+| [[Heavy Mithril Boots]] || 210 ||  || Old || Trainer
+|-
+| [[Justicar's Pauldrons]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Mithril Stiletto]] || 210 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Officer's Pauldrons]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Prefect's Pauldrons]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Sentinel's Pauldrons]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Warder's Pauldrons]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Mithril Plate Bracers]] || 215 ||  || Old || Vendor
+|-
+| [[Mithril Shield Spike]] || 215 ||  || Old || Drop
+|-
+| [[Charged Mithril Battleaxe]] || 215 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Ornate Mithril Gloves]] || 220 ||  || Old || Quest
+|-
+| [[Blue Glittering Axe]] || 220 ||  || Old || Drop
+|-
+| [[Shining Mithril Gauntlet]] || 220 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Shining Mithril Pants]] || 220 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Truesilver Breastplate]] || 220 ||  || Old || Trainer
+|-
+| [[Ornate Mithril Shoulders]] || 225 ||  || Old || Quest
+|-
+| [[Reflective Truesilver Braincage]] || 225 ||  || Old || Vendor
+|-
+| [[Tempered Interference-Negating Helmet]] || 225 ||  || Old || Vendor
+|-
+| [[Wicked Mithril Blade]] || 225 ||  || Old || Drop
+|-
+| [[Dense Grinding Stone]] || 225 ||  || Old || Trainer
+|-
+| [[Dense Sharpening Stone]] || 225 ||  || Old || Trainer
+|-
+| [[Dense Weightstone]] || 225 ||  || Old || Trainer
+|-
+| [[Justicar's Wristguards]] || 225 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Officer's Wristguards]] || 225 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Prefect's Wristguards]] || 225 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Sentinel's Wristguards]] || 225 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Warder's Wristguards]] || 225 ||  || {{text|uncommon|NEW}} || Vendor
+|}
+
+===Artisan (226-300)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Artisan blacksmithing recipes
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Orcish War Leggings]] || 230 ||  || Old || ?
+|-
+| [[Mithril Plate Shoulders]] || 235 ||  || Old || Drop
+|-
+| [[Mithril Spurs]] || 235 ||  || Old || Drop
+|-
+| [[Shining Mithril Helm]] || 235 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[The Shatterer]] || 235 ||  || Old || ?
+|-
+| [[Ornate Mithril Breastplate]] || 240 ||  || Old || ?
+|-
+| [[Dazzling Mithril Rapier]] || 240 ||  || Old || Drop
+|-
+| [[Blessed Plate Boots]] || 240 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Blessed Plate Pauldrons]] || 240 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Justicar's Sabatons]] || 240 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Officer's Sabatons]] || 240 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Prefect's Sabatons]] || 240 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Sentinel's Sabatons]] || 240 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Warder's Sabatons]] || 240 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Heavy Mithril Helm]] || 245 ||  || Old || Drop
+|-
+| [[Ornate Mithril Boots]] || 245 ||  || Old || ?
+|-
+| [[Ornate Mithril Helm]] || 245 ||  || Old || ?
+|-
+| [[Phantom Blade]] || 245 ||  || Old || ?
+|-
+| [[Runed Mithril Hammer]] || 245 ||  || Old || Drop
+|-
+| [[Blessed Plate Gauntlet]] || 245 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Baleful Pauldrons]] || 250 ||  || Old || ?
+|-
+| [[Fearmonger's Shoulderguards]] || 250 ||  || Old || ?
+|-
+| [[Shoulderplates of Dread]] || 250 ||  || Old || ?
+|-
+| [[Thorium Armor]] || 250 ||  || Old || Drop
+|-
+| [[Thorium Belt]] || 250 ||  || Old || Drop
+|-
+| [[Arcanite Rod]] || 250 ||  || Old || Trainer
+|-
+| [[Arcanite Skeleton Key]] || 250 ||  || Old || Trainer
+|-
+| [[Blight]] || 250 ||  || Old || ?
+|-
+| [[Justicar's Gloves]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Officer's Gloves]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Prefect's Gloves]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Sentinel's Gloves]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Warder's Gloves]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Scarlet Soldier's Protectors]] || 250 ||  || Old || Drop
+|-
+| [[Scarlet Soldier's Waistguard]] || 250 ||  || Old || Drop
+|-
+| [[Justicar's Waistguard]] || 250 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Officer's Waistguard]] || 250 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Sentinel's Waistguard]] || 250 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Thorium Cestus]] || 250 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Thorium Greatmace]] || 250 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Warder's Waistguard]] || 250 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Thorium Bracers]] || 255 ||  || Old || Drop
+|-
+| [[Ebon Shiv]] || 255 ||  || Old || Vendor
+|-
+| [[Blessed Plate Bracers]] || 255 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Imperial Plate Gauntlets]] || 255 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Radiant Belt]] || 260 ||  || Old || Drop
+|-
+| [[Truesilver Champion]] || 260 ||  || Old || ?
+|-
+| [[Scarlet Soldier's Grips]] || 260 ||  || Old || Drop
+|-
+| [[Scarlet Soldier's Stompers]] || 260 ||  || Old || Drop
+|-
+| [[Thorium Poleaxe]] || 260 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Dark Iron Pulverizer]] || 265 ||  || Old || Drop
+|-
+| [[Imperial Plate Belt]] || 265 ||  || Old || Quest
+|-
+| [[Imperial Plate Shoulders]] || 265 ||  || Old || Quest
+|-
+| [[Dark Iron Mail]] || 270 ||  || Old || Drop
+|-
+| [[Imperial Plate Bracers]] || 270 ||  || Old || Quest
+|-
+| [[Radiant Breastplate]] || 270 ||  || Old || Drop
+|-
+| [[Prefect's Waistguard]] || 270 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Arcanite Blacksmith Hammer]] || 270 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Scarlet Soldier's Legplates]] || 270 ||  || Old || Drop
+|-
+| [[Blessed Plate Belt]] || 270 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Blessed Plate Leggings]] || 270 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Bold Dirk]] || 270 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Dark Iron Sunderer]] || 275 ||  || Old || Drop
+|-
+| [[Thorium Shield Spike]] || 275 ||  || Old || Drop
+|-
+| [[Dawn's Edge]] || 275 ||  || Old || Quest
+|-
+| [[Ornate Thorium Handaxe]] || 275 ||  || Old || Vendor
+|-
+| [[Blessed Plate Helm]] || 275 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Dark Iron Shoulders]] || 280 ||  || Old || Drop
+|-
+| [[Thorium Boots]] || 280 ||  || Old || Drop
+|-
+| [[Thorium Helm]] || 280 ||  || Old || Drop
+|-
+| [[Blazing Rapier]] || 280 ||  || Old || Quest
+|-
+| [[Enchanted Battlehammer]] || 280 ||  || Old || Quest
+|-
+| [[Huge Thorium Battleaxe]] || 280 ||  || Old || Vendor
+|-
+| [[Scarlet Soldier's Chestplate]] || 280 ||  || Old || Drop
+|-
+| [[Scarlet Soldier's Helmet]] || 280 ||  || Old || Drop
+|-
+| [[Scarlet Soldier's Spaulders]] || 280 ||  || Old || Drop
+|-
+| [[Blessed Plate Chest]] || 280 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Finely-Enchanted Battlehammer]] || 280 ||  || Old || ?
+|-
+| [[Dark Iron Plate]] || 285 ||  || Old || Drop
+|-
+| [[Demon Forged Breastplate]] || 285 ||  || Old || Quest
+|-
+| [[Radiant Gloves]] || 285 ||  || Old || Drop
+|-
+| [[Serenity (mace)]] || 285 ||  || Old || Drop
+|-
+| [[Clutchlord's Grips]] || 285 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Goregasher Grips]] || 285 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Tempered Dark Iron Plate]] || 285 ||  || Old || Drop
+|-
+| [[Dawnbringer Shoulders]] || 290 ||  || Old || Vendor
+|-
+| [[Fiery Plate Gauntlets]] || 290 ||  || Old || Quest
+|-
+| [[Girdle of the Dawn]] || 290 ||  || Old || Vendor
+|-
+| [[Radiant Boots]] || 290 ||  || Old || Drop
+|-
+| [[Corruption]] || 290 ||  || Old || Drop
+|-
+| [[Volcanic Hammer]] || 290 ||  || Old || Drop
+|-
+| [[Clutchlord's Support]] || 290 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Goregasher Support]] || 290 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Fiery Plate Gauntlets of the Hidden Technique]] || 290 ||  || Old || ?
+|-
+| [[Dark Iron Bracers]] || 295 ||  || Old || Vendor
+|-
+| [[Fiery Chain Girdle]] || 295 ||  || Old || Vendor
+|-
+| [[Imperial Plate Boots]] || 295 ||  || Old || Quest
+|-
+| [[Imperial Plate Helm]] || 295 ||  || Old || Quest
+|-
+| [[Radiant Circlet]] || 295 ||  || Old || Drop
+|-
+| [[Clutchlord's Stompers]] || 295 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Goregasher Stompers]] || 295 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Tempest Gauntlets]] || 295 ||  || Old || Drop
+|-
+| [[Elemental Sharpening Stone]] || 300 ||  || Old || Drop
+|-
+| [[Annihilator]] || 300 ||  || Old || Drop
+|-
+| [[Blackguard]] || 300 ||  || Old || Vendor
+|-
+| [[Ebon Hand]] || 300 ||  || Old || Vendor
+|-
+| [[Imperial Plate Chest]] || 300 ||  || Old || Quest
+|-
+| [[Nightfall]] || 300 ||  || Old || Vendor
+|-
+| [[Runic Plate Boots]] || 300 ||  || Old || Drop
+|-
+| [[Runic Plate Shoulders]] || 300 ||  || Old || Drop
+|-
+| [[Thorium Leggings]] || 300 ||  || Old || Drop
+|-
+| [[Master Forge]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Imperial Plate Leggings]] || 300 ||  || Old || Quest
+|-
+| [[Radiant Leggings]] || 300 ||  || Old || Drop
+|-
+| [[Runic Plate Helm]] || 300 ||  || Old || Drop
+|-
+| [[Runic Breastplate]] || 300 ||  || Old || Drop
+|-
+| [[Runic Plate Leggings]] || 300 ||  || Old || Drop
+|-
+| [[Azerothium Legplates]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Depleted Thorium Sabatons]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Evergreen Shield]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Forest Defender's Axe]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Greenhammer]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Heavy Thorium Gauntlets]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Ironwood Blade]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Whitesoul Helm]] || 300 ||  || Old || Drop
+|-
+| [[Gauntlets of Glory]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Greaves of Glory]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Handguards of Glory]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Epaulets]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Gauntlets]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Gloves]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Greaves]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Handguards]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Leggings]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Legguards]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Legplates]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Pauldrons]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Sabatons]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Spaulders]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Justice Treads]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Legguards of Glory]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Legplates of Glory]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Pauldrons of Glory]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Sabatons of Glory]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Shoulders of Glory]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Arcanite Champion]] || 300 ||  || Old || Drop
+|-
+| [[Arcanite Reaper]] || 300 ||  || Old || Drop
+|-
+| [[Bagh Nakh]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Black Amnesty]] || 300 ||  || Old || Vendor
+|-
+| [[Black Grasp of the Destroyer]] || 300 ||  || Old || Drop
+|-
+| [[Blackfury]] || 300 ||  || Old || Vendor
+|-
+| [[Bloodsoul Breastplate]] || 300 ||  || Old || Vendor
+|-
+| [[Bloodsoul Gauntlets]] || 300 ||  || Old || Vendor
+|-
+| [[Bloodsoul Shoulders]] || 300 ||  || Old || Vendor
+|-
+| [[Breastplate of Salvation]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Champion's Legplates]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Dark Iron Boots]] || 300 ||  || Old || Vendor
+|-
+| [[Dark Iron Destroyer]] || 300 ||  || Old || Vendor
+|-
+| [[Dark Iron Gauntlets]] || 300 ||  || Old || Vendor
+|-
+| [[Dark Iron Helm]] || 300 ||  || Old || Vendor
+|-
+| [[Dark Iron Leggings]] || 300 ||  || Old || Vendor
+|-
+| [[Dark Iron Reaver]] || 300 ||  || Old || Vendor
+|-
+| [[Darkrune Breastplate]] || 300 ||  || Old || Drop
+|-
+| [[Darkrune Gauntlets]] || 300 ||  || Old || Drop
+|-
+| [[Darkrune Helm]] || 300 ||  || Old || Drop
+|-
+| [[Darksoul Breastplate]] || 300 ||  || Old || Vendor
+|-
+| [[Darksoul Leggings]] || 300 ||  || Old || Vendor
+|-
+| [[Darksoul Shoulders]] || 300 ||  || Old || Vendor
+|-
+| [[Enchanted Thorium Breastplate]] || 300 ||  || Old || Quest
+|-
+| [[Enchanted Thorium Helm]] || 300 ||  || Old || Quest
+|-
+| [[Enchanted Thorium Leggings]] || 300 ||  || Old || Quest
+|-
+| [[Enriched Thorium Breastplate]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enriched Thorium Helm]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enriched Thorium Leggings]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Fiery Chain Shoulders]] || 300 ||  || Old || Vendor
+|-
+| [[Frostguard]] || 300 ||  || Old || Drop
+|-
+| [[Gloves of the Dawn]] || 300 ||  || Old || Vendor
+|-
+| [[Hammer of the Titans]] || 300 ||  || Old || Drop
+|-
+| [[Hardened Frostguard]] || 300 ||  || Old || Drop
+|-
+| [[Heartseeker]] || 300 ||  || Old || Drop
+|-
+| [[Heavy Obsidian Belt]] || 300 ||  || Old || ?
+|-
+| [[Icebane Bracers]] || 300 ||  || Old || ?
+|-
+| [[Icebane Breastplate]] || 300 ||  || Old || ?
+|-
+| [[Icebane Gauntlets]] || 300 ||  || Old || ?
+|-
+| [[Invincible Mail]] || 300 ||  || Old || Drop
+|-
+| [[Ironvine Belt]] || 300 ||  || Old || ?
+|-
+| [[Ironvine Breastplate]] || 300 ||  || Old || ?
+|-
+| [[Ironvine Gloves]] || 300 ||  || Old || ?
+|-
+| [[Jagged Obsidian Shield]] || 300 ||  || Old || Vendor
+|-
+| [[Legionite Glaive]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Light Obsidian Belt]] || 300 ||  || Old || ?
+|-
+| [[Lionheart Helm]] || 300 ||  || Old || Drop
+|-
+| [[Martyr's Legplates]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Masterwork Stormhammer]] || 300 ||  || Old || Drop
+|-
+| [[Obsidian Mail Tunic]] || 300 ||  || Old || Vendor
+|-
+| [[Persuader]] || 300 ||  || Old || Drop
+|-
+| [[Refined Arcanite Champion]] || 300 ||  || Old || Drop
+|-
+| [[Refined Arcanite Reaper]] || 300 ||  || Old || Drop
+|-
+| [[Sageblade]] || 300 ||  || Old || Drop
+|-
+| [[Sageblade of the Archmagus]] || 300 ||  || Old || Drop
+|-
+| [[Skyrider's Masterwork Stormhammer]] || 300 ||  || Old || Drop
+|-
+| [[Stalwart Helm]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Stormcarver]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Stronger-hold Gauntlets]] || 300 ||  || Old || Drop
+|-
+| [[Stronghold Gauntlets]] || 300 ||  || Old || Drop
+|-
+| [[Thick Obsidian Breastplate]] || 300 ||  || Old || Drop
+|-
+| [[Titanic Leggings]] || 300 ||  || Old || Drop
+|-
+| [[Warcrest of the Great Chief]] || 300 ||  || Old || Drop
+|-
+| [[Sulfuron Hammer]] || 300 ||  || Old || Quest
+|-
+| [[Sulfuron Hammer]] || 300 ||  || Old || ?
+|-
+| [[Tranquility]] || 310 ||  || Old || ?
+|-
+| [[Obsidian Grinding Stone]] || 315 ||  || Old || ?
+|-
+| [[Desecration]] || 315 ||  || Old || ?
+|-
+| [[Black Grasp of the Destroyer]] || 320 ||  || Old || ?
+|-
+| [[Deadly Heartseeker]] || 320 ||  || Old || ?
+|-
+| [[Dreamscale Visor]] || 320 ||  || Old || ?
+|-
+| [[Heavy Obsidian Belt]] || 320 ||  || Old || ?
+|-
+| [[Icebane Bracers]] || 320 ||  || Old || ?
+|-
+| [[Icebane Breastplate]] || 320 ||  || Old || ?
+|-
+| [[Icebane Gauntlets]] || 320 ||  || Old || ?
+|-
+| [[Ironvine Belt]] || 320 ||  || Old || ?
+|-
+| [[Ironvine Breastplate]] || 320 ||  || Old || ?
+|-
+| [[Ironvine Gloves]] || 320 ||  || Old || ?
+|-
+| [[Jagged Obsidian Shield]] || 320 ||  || Old || ?
+|-
+| [[Light Obsidian Belt]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Champion]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Defender]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Destroyer]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Heartseeker]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Mail Tunic]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Reaver]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Sageblade]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Stormhammer]] || 320 ||  || Old || ?
+|-
+| [[Razorspike Battleplate]] || 320 ||  || Old || ?
+|-
+| [[Razorspike Headcage]] || 320 ||  || Old || ?
+|-
+| [[Razorspike Shoulderplate]] || 320 ||  || Old || ?
+|-
+| [[Refined Hammer of the Titans]] || 320 ||  || Old || ?
+|-
+| [[Thick Obsidian Breastplate]] || 320 ||  || Old || ?

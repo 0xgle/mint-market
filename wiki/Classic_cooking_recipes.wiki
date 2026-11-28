@@ -1,0 +1,9 @@
+{{Cooking}}
+{{Cooking recipes}}
+Classic [[Cooking]] proficiency can be [[train]]ed as from [[level]] 1, permits progression up to 300 [[skill]], and access to the following [[recipe]]s:
+
+<onlyinclude>
+{{ProfessionTable|profession=Cooking|expansion=Classic Cooking|category=Classic cooking recipes}}
+</onlyinclude>
+
+[[Category:Cooking recipe items| Recipes01]]

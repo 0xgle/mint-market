@@ -1,0 +1,555 @@
+{{forever only|item}}
+{{Enchanting}}
+{{Enchanting recipes}}
+
+==Recipes==
+===Apprentice (1-75)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Apprentice enchanting formulas
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Runed Copper Rod]] || 1 ||  || Old || Trainer
+|-
+| [[Dust to Motes]] || 1 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Novice's Practice Wand]] || 1 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Lesser Magic Wand]] || 10 ||  || Old || Trainer
+|-
+| [[Enchant Chest - Inferior Stamina]] || 15 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Inferior Stamina]] || 20 ||  || Old || ?
+|-
+| [[Enchanted Lute]] || 20 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Enchant Chest - Minor Intellect]] || 20 ||  || Old || Drop
+|-
+| [[Enchant Chest - Minor Absorption]] || 40 ||  || Old || Trainer
+|-
+| [[Minor Wizard Oil]] || 45 ||  || Old || Vendor
+|-
+| [[Enchant Cloak - Minor Resistance]] || 45 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Minor Stamina]] || 50 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Minor Spirit]] || 60 ||  || Old || Drop
+|-
+| [[Enchant Chest - Lesser Stamina]] || 60 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Minor Intellect]] || 70 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Enchant Cloak - Minor Protection]] || 70 ||  || Old || Trainer
+|-
+| [[Greater Magic Wand]] || 70 ||  || Old || Trainer
+|}
+
+===Journeyman (76-150)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Journeyman enchanting formulas
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Enchant Bracer - Minor Deflect]] || 80 ||  || Old || ?
+|-
+| [[Enchant Bracer - Minor Agility]] || 80 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Minor Strength]] || 80 ||  || Old || Drop
+|-
+| [[Enchant Chest - Lesser Intellect]] || 80 ||  || Old || Drop
+|-
+| [[Enchant Bracer - Minor Healing Power]] || 90 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Enchant Weapon - Minor Beastslayer]] || 90 ||  || Old || Drop
+|-
+| [[Enchant Weapon - Minor Striking]] || 90 ||  || Old || Trainer
+|-
+| [[Blackfathom Mana Oil]] || 100 ||  || Old || ?
+|-
+| [[Enchant 2H Weapon - Lesser Intellect]] || 100 ||  || Old || Vendor
+|-
+| [[Enchant 2H Weapon - Minor Impact]] || 100 ||  || Old || Trainer
+|-
+| [[Runed Silver Rod]] || 100 ||  || Old || Trainer
+|-
+| [[Enchant Shield - Minor Stamina]] || 105 ||  || Old || Trainer
+|-
+| [[Enchant 2H Weapon - Lesser Spirit]] || 110 ||  || Old || Drop
+|-
+| [[Enchant Cloak - Minor Agility]] || 110 ||  || Old || Drop
+|-
+| [[Enchant Cloak - Lesser Protection]] || 115 ||  || Old || Trainer
+|-
+| [[Enchant Shield - Lesser Protection]] || 115 ||  || Old || Drop
+|-
+| [[Scroll of Spatial Mending]] || 120 ||  || Old || Drop
+|-
+| [[Enchant Bracer - Lesser Spirit]] || 120 ||  || Old || Drop
+|-
+| [[Enchant Chest - Stamina]] || 120 ||  || Old || Trainer
+|-
+| [[Enchant Boots - Minor Agility]] || 125 ||  || Old || Vendor
+|-
+| [[Enchant Boots - Minor Stamina]] || 125 ||  || Old || Trainer
+|-
+| [[Enchant Cloak - Lesser Fire Resistance]] || 125 ||  || Old || Trainer
+|-
+| [[Magic Mushroom]] || 130 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Polished Driftwood Icon]] || 130 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Tenets of the Silver Hand]] || 130 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Bracer - Lesser Stamina]] || 130 ||  || Old || Trainer
+|-
+| [[Enchant Shield - Lesser Spirit]] || 130 ||  || Old || Trainer
+|-
+| [[Enchant Cloak - Lesser Shadow Resistance]] || 135 ||  || Old || Drop
+|-
+| [[Arcane Salvager]] || 140 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Enchant Weapon - Insight]] || 140 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Weapon - Recovery]] || 140 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Weapon - Revelation]] || 140 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Glimmering Staff]] || 140 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Orb of Mystic Insight]] || 140 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Orb of Souls]] || 140 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Soulstaff]] || 140 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Bracer - Lesser Agility]] || 140 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Enchant Bracer - Lesser Strength]] || 140 ||  || Old || Vendor
+|-
+| [[Enchant Chest - Lesser Absorption]] || 140 ||  || Old || Trainer
+|-
+| [[Enchant Weapon - Lesser Striking]] || 140 ||  || Old || Trainer
+|-
+| [[Enchant 2H Weapon - Lesser Impact]] || 145 ||  || Old || Trainer
+|-
+| [[Enchant Chest - Intellect]] || 145 ||  || Old || Trainer
+|-
+| [[Enchant Gloves - Fishing]] || 145 ||  || Old || Drop
+|-
+| [[Enchant Gloves - Herbalism]] || 145 ||  || Old || Drop
+|-
+| [[Enchant Gloves - Mining]] || 145 ||  || Old || Drop
+|-
+| [[Minor Mana Oil]] || 150 ||  || Old || Vendor
+|-
+| [[Enchant Bracer - Lesser Intellect]] || 150 ||  || Old || Trainer
+|-
+| [[Enchant Chest - Minor Stats]] || 150 ||  || Old || Trainer
+|-
+| [[Runed Golden Rod]] || 150 ||  || Old || Trainer
+|}
+
+===Expert (151-225)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Expertenchanting formulas
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Enchant Cloak - Defense]] || 155 ||  || Old || Trainer
+|-
+| [[Enchant Shield - Lesser Stamina]] || 155 ||  || Old || Trainer
+|-
+| [[Lesser Mystic Wand]] || 155 ||  || Old || Trainer
+|-
+| [[Enchant Boots - Lesser Agility]] || 160 ||  || Old || Trainer
+|-
+| [[Enchant Chest - Greater Stamina]] || 160 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Spirit]] || 165 ||  || Old || Trainer
+|-
+| [[Enchant Boots - Lesser Stamina]] || 170 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Lesser Deflection]] || 170||  || Old || Vendor
+|-
+| [[Enchant Bracer - Stamina]] || 170 ||  || Old || Trainer
+|-
+| [[Enchant Cloak - Fire Resistance]] || 175 ||  || Old || Trainer
+|-
+| [[Enchant Weapon - Lesser Beastslayer]] || 175 ||  || Old || Drop
+|-
+| [[Enchant Weapon - Lesser Elemental Slayer]] || 175 ||  || Old || Drop
+|-
+| [[Greater Mystic Wand]] || 175 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Strength]] || 180 ||  || Old || Trainer
+|-
+| [[Enchant Shield - Spirit]] || 180 ||  || Old || Trainer
+|-
+| [[Enchant Chest - Greater Intellect]] || 185 ||  || Old || Trainer
+|-
+| [[Twisted Nether Wand]] || 185 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Boots - Lesser Spirit]] || 190 ||  || Old || Drop
+|-
+| [[Enchant Weapon - Winter's Might]] || 190 ||  || Old || Drop
+|-
+| [[Enchant Bracer - Agility]] || 190 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Shield - Lesser Block]] || 195 ||  || Old || Drop
+|-
+| [[Enchant Weapon - Striking]] || 195 ||  || Old || Trainer
+|-
+| [[Lesser Wizard Oil]] || 200 ||  || Old || Vendor
+|-
+| [[Enchant 2H Weapon - Impact]] || 200 ||  || Old || Trainer
+|-
+| [[Enchant Chest - Lesser Stats]] || 200 ||  || Old || Trainer
+|-
+| [[Enchant Gloves - Skinning]] || 200 ||  || Old || Drop
+|-
+| [[Runed Truesilver Rod]] || 200 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Lesser Healing Power]] || 205 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Enchant Cloak - Greater Defense]] || 205 ||  || Old || Trainer
+|-
+| [[Enchant Cloak - Resistance]] || 205 ||  || Old || Trainer
+|-
+| [[Enchant Necklace - Agility]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Necklace - Deflection]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Necklace - Healing Power]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Necklace - Spell Power]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Necklace - Strength]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Talons of Wrath]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Totem of Ancestral Protection]] || 210 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant 2H Weapon - Lesser Agility]] || 210 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Bracer - Intellect]] || 210 ||  || Old || Trainer
+|-
+| [[Enchant Gloves - Agility]] || 210 ||  || Old || Trainer
+|-
+| [[Enchant Shield - Stamina]] || 210 ||  || Old || Drop
+|-
+| [[Dreambough Wand]] || 215 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Boots - Stamina]] || 215 ||  || Old || Trainer
+|-
+| [[Enchant Gloves - Advanced Mining]] || 215 ||  || Old || Drop
+|-
+| [[Dreamstaff]] || 220 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Chest - Absorption]] || 220 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Radiant Staff]] || 220 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Truesilver Conduit]] || 220 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Twisting Essence Jar]] || 220 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant 2H Weapon - Lesser Strength]] || 220 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Bracer - Greater Spirit]] || 220 ||  || Old || Drop
+|-
+| [[Enchant Chest - Superior Stamina]] || 220 ||  || Old || Trainer
+|-
+| [[Enchant Weapon - Dismantle]] || 225 ||  || Old || Vendor
+|-
+| [[Enchant Chest - Retricutioner]] || 225 ||  || Old || Vendor
+|-
+| [[Sigil of Innovation]] || 225 ||  || Old || Vendor
+|-
+| [[Enchant Boots - Minor Speed]] || 225 ||  || Old || Trainer
+|-
+| [[Enchant Gloves - Advanced Herbalism]] || 225 ||  || Old || Drop
+|-
+| [[Enchant Gloves - Strength]] || 225 ||  || Old || Trainer
+|}
+
+===Artisan (226-300)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Artisan enchanting formulas
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Enchant Chest - Superior Intellect]] || 230 ||  || Old || Trainer
+|-
+| [[Enchant Shield - Greater Spirit]] || 230 ||  || Old || Trainer
+|-
+| [[Enchant Weapon - Demonslaying]] || 230 ||  || Old || Drop
+|-
+| [[Enchant Boots - Agility]] || 235 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Deflection]] || 235 ||  || Old || Vendor
+|-
+| [[Enchant Shield - Frost Resistance]] || 235 ||  || Old || Drop
+|-
+| [[Enchant 2H Weapon - Greater Impact]] || 240 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Greater Agility]] || 240 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Bracer - Greater Strength]] || 240 ||  || Old || Trainer
+|-
+| [[Enchant Bracer - Greater Stamina]] || 245 ||  || Old || Drop
+|-
+| [[Enchant Chest - Stats]] || 245 ||  || Old || Trainer
+|-
+| [[Enchant Weapon - Greater Striking]] || 245 ||  || Old || Trainer
+|-
+| [[Lesser Eternal Wand]] || 245 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Sigil of Living Dreams]] || 250 ||  || Old || ?
+|-
+| [[Enchanted Leather]] || 250 ||  || Old || Trainer
+|-
+| [[Enchanted Thorium]] || 250 ||  || Old || Trainer
+|-
+| [[Lesser Mana Oil]] || 250 ||  || Old || Vendor
+|-
+| [[Enchant Gloves - Advanced Skinning]] || 250 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Gloves - Minor Haste]] || 250 ||  || Old || Trainer
+|-
+| [[Enchant Gloves - Riding Skill]] || 250 ||  || Old || Drop
+|-
+| [[Enchant Bracer - Greater Intellect]] || 255 ||  || Old || Drop
+|-
+| [[Enchant Boots - Greater Stamina]] || 260 ||  || Old || Drop
+|-
+| [[Enchant Cloak - Greater Resistance]] || 265 ||  || Old || Drop
+|-
+| [[Enchant Shield - Greater Stamina]] || 265 ||  || Old || Vendor
+|-
+| [[Enchant Weapon - Fiery Weapon]] || 265 ||  || Old || Drop
+|-
+| [[Smoking Heart of the Mountain]] || 265 ||  || Old || Drop
+|-
+| [[Enchant Bracer - Superior Spirit]] || 270 ||  || Old || Drop
+|-
+| [[Enchant Gloves - Greater Agility]] || 270 ||  || Old || Drop
+|-
+| [[Conductive Shield Coating]] || 275 ||  || Old || Vendor
+|-
+| [[Greater Eternal Wand]] || 275 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Wizard Oil]] || 275 ||  || Old || Vendor
+|-
+| [[Enchant Boots - Spirit]] || 275 ||  || Old || Drop
+|-
+| [[Enchant Chest - Major Stamina]] || 275 ||  || Old || Vendor
+|-
+| [[Brilliant Wand]] || 275 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Shield - Superior Spirit]] || 280 ||  || Old || Drop
+|-
+| [[Enchant 2H Weapon - Grand Arcanist]] || 280 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant 2H Weapon - Grand Inquisitor]] || 280 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant 2H Weapon - Grand Crusader]] || 280 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant 2H Weapon - Grand Sorcerer]] || 280 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Dormant Heart of the Mountain]] || 285 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Frozen Heart of the Mountain]] || 285 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Molten Heart of the Mountain]] || 285 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Cloak - Superior Defense]] || 285 ||  || Old || Vendor
+|-
+| [[Enchant Weapon - Icy Chill]] || 285 ||  || Old || Drop
+|-
+| [[Enchant 2H Weapon - Strength ]] || 290 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Sigil of Flowing Waters]] || 290 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant 2H Weapon - Agility]] || 290 ||  || Old || Vendor
+|-
+| [[Enchant Bracer - Mana Regeneration]] || 290 ||  || Old || Vendor
+|-
+| [[Enchant Chest - Major Intellect]] || 290 ||  || Old || Drop
+|-
+| [[Enchant Weapon - Agility]] || 290 ||  || Old || Vendor
+|-
+| [[Enchant Weapon - Strength]] || 290 ||  || Old || Vendor
+|-
+| [[Runed Arcanite Rod]] || 290 ||  || Old || Vendor
+|-
+| [[Enchant Gloves - Lotus Claw]] || 290 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant 2H Weapon - Superior Impact]] || 295 ||  || Old || Drop
+|-
+| [[Enchant Boots - Greater Agility]] || 295 ||  || Old || Drop
+|-
+| [[Enchant Bracer - Superior Agility]] || 295 ||  || {{text|uncommon|NEW}} || 
+|-
+| [[Enchant Bracer - Superior Strength]] || 295 ||  || Old || Drop
+|-
+| [[Enchant Gloves- Greater Strength]] || 295 ||  || Old || Drop
+|-
+| [[Enchant Weapon - Unholy Weapon]] || 295 ||  || Old || Drop
+
+|-
+| [[Arcane Forge (Camping)]] || 300 ||  || {{text|uncommon|NEW}} || 
+|-
+| [[Idol of Swiftness]] || 300 ||  || {{text|uncommon|NEW}} || 
+|-
+| [[Idol of the Ursine Twins]] || 300 ||  || {{text|uncommon|NEW}} || 
+|-
+| [[Libram of Infusion]] || 300 ||  || {{text|uncommon|NEW}} || 
+|-
+| [[Steadfast Libram]] || 300 ||  || {{text|uncommon|NEW}} || 
+|-
+| [[Torch of Light]] || 300 ||  || {{text|uncommon|NEW}} || 
+|-
+| [[Totem of Urgency]] || 300 ||  || {{text|uncommon|NEW}} || 
+|-
+| [[Brilliant Mana Oil]] || 300 ||  || Old || Vendor
+|-
+| [[Brilliant Wizard Oil]] || 300 ||  || Old || Vendor
+|-
+| [[Magnificant Trollshine]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant 2H Weapon - Major Intellect]] || 300 ||  || Old || Drop
+|-
+| [[Enchant 2H Weapon - Major Spirit]] || 300 ||  || Old || Drop
+|-
+| [[Enchant 2H Weapon - Mighty Healing Power]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant 2H Weapon - Might Spell Power]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+
+
+|-
+| [[Enchant 2H Weapon - Spellblasting]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Bracer - Greater Spellpower]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Bracer - Healing Power]] || 300 ||  || Old || Vendor
+|-
+| [[Enchant Bracer - Superior Deflection]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Bracer - Superior Intellect]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Bracer - Superior Stamina]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Chest - Greater Stats]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Cloak - Agility]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Cloak - Dodge]] || 300 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Enchant Cloak - Greater Fire Resistance]] || 300 ||  || Old || Vendor
+|-
+| [[Enchant Cloak - Greater Nature Resistance]] || 300 ||  || Old || Vendor
+
+
+|-
+| [[Enchant Cloak - Stealth]] || 300 ||  || Old
+|-
+| [[Enchant Cloak - Subtlety]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Gloves - Arcane Power]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Gloves - Fire Power]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Gloves - Frost Power]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Gloves - Healing Power]] || 300 ||  || Old
+|-
+| [[Enchant Gloves - Holy Power]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Gloves - Natural Power]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Gloves - Shadow Power]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Gloves - Superior Agility]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Gloves - Superior Strength]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Gloves - Threat]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Off-Hand - Excellent Spirit]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Off-Hand - Superior Intellect]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Off-Hand - Wisdom]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Shield - Critical Strike]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Shield - Excellent Stamina]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Shield - Law of Nature]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Weapon - Crusader]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Weapon - Healing Power]] || 300 ||  || Old
+|-
+| [[Enchant Weapon - Lifestealing]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Weapon - Mighty Intellect]] || 300 ||  || Old || Vendor
+|-
+| [[Enchant Weapon - Mighty Spirit]] || 300 ||  || Old || ?
+|-
+| [[Enchant Weapon - Spell Power]] || 300 ||  || Old || Drop
+|-
+| [[Enchant Weapon - Superior Striking]] || 300 ||  || Old || Drop
+|-
+| [[Enchanted Repellent]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Idol of the Dream]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Libram of Holy Alacrity]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Scroll: Wrath of the Swarm]] || 300 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Totem of Thunder]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Enchant Bracer - Agility]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Bracer - Spell Power]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchant Chest - Living Stats]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchanted Mushroom]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchanted Prayer Tome]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchanted Stopwatch]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Enchanted Totem]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Idol of Feline Ferocity]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Idol of Sidereal Wrath]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Idol of Ursin Power]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Libram of Righteousness]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Libram of Sanctity]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Libram of the Exorcist]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Lodestone of Retaliation]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Ruby-Encrusted Broach]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Speedstone]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Tear of the Dreamer]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Totem of Flowing Magma]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Totem of Pyroclastic Thunder]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Totem of Thunderous Strikes]] || 320 ||  || {{text|uncommon|NEW}} || ?
+|}
+
+[[Category:Enchantments]]

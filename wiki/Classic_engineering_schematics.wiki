@@ -1,0 +1,278 @@
+{{Engineering}}
+{{Engineering recipes}}
+[[Classic proficiency]] [[Engineering]] can be [[train]]ed as early as [[level]] 5, permits progression up to 300 [[skill]], and access to the following [[schematic]]s:
+<onlyinclude>
+{| class="darktable zebra sortable"
+|- style="text-align:center"
+! rowspan="2" | Item !! rowspan="2" | Category !! class="unsortable" rowspan="2" | Materials !! colspan="4" | Skill !! rowspan="2" | Source
+|-
+! <span class="skill-orange">Orange</span> !! <span class="skill-yellow">Yellow</span> !! <span class="skill-green">Green</span> !! <span class="skill-gray">Gray</span>
+|-
+| [[Rough Blasting Powder]] || Crafting material || 1x [[Rough Stone]] || {{RecipeTable/Difficulty|1|20|30|40}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Rough Dynamite]] || Explosive || 1x [[Rough Blasting Powder]]<br />1x [[Linen Cloth]] || {{RecipeTable/Difficulty|1|30|45|60}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Handful of Copper Bolts]] || Crafting material || 1x [[Copper Bar]] || {{RecipeTable/Difficulty|30|45|53|60}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Rough Copper Bomb]] || Explosive || 1x [[Handful of Copper Bolts]]<br />2x [[Rough Blasting Powder]] || {{RecipeTable/Difficulty|30|60|75|90}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Arclight Spanner]] || Tool || 6x [[Copper Bar]] || {{RecipeTable/Difficulty|50|70|80|90}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Rough Boomstick]] || Gun || 4x [[Copper Bar]]<br />3x [[Handful of Copper Bolts]]<br />1x [[Wooden Stock]] || {{RecipeTable/Difficulty|50|80|95|110}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Crude Scope]] || Item enhancement || 1x [[Malachite]]<br />2x [[Copper Bar]]<br />1x [[Handful of Copper Bolts]] || {{RecipeTable/Difficulty|60|90|105|120}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Coarse Blasting Powder]] || Crafting material || 1x [[Coarse Stone]] || {{RecipeTable/Difficulty|65|85|90|95}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Coarse Dynamite]] || Explosive || 1x [[Coarse Blasting Powder]]<br />1x [[Linen Cloth]] || {{RecipeTable/Difficulty|68|95|100|105}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Mechanical Squirrel Box]] || Companion || 2x [[Malachite]]<br />1x [[Copper Bar]]<br />1x [[Handful of Copper Bolts]] || {{RecipeTable/Difficulty|75|105|120|135}} || style="text-align:center" | [[Schematic: Mechanical Squirrel Box]]
+|-
+| [[Target Dummy]] || Device || 2x [[Bronze Bar]]<br />2x [[Wool Cloth]] || {{RecipeTable/Difficulty|85|115|130|145}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Silver Contact]] || Crafting material || 1x [[Silver Bar]] || {{RecipeTable/Difficulty|90|110|125|140}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Ez-Thro Dynamite]] || Explosive || 4x [[Coarse Blasting Powder]]<br />1x [[Wool Cloth]] || {{RecipeTable/Difficulty|100|115|123|130}} || style="text-align:center" | [[Schematic: EZ-Thro Dynamite]]
+|-
+| [[Clockwork Box]] || Device || 3x [[Bronze Bar]] || {{RecipeTable/Difficulty|100|125|125|125}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Flying Tiger Goggles]] || Cloth || 2x [[Tigerseye]]<br />6x [[Light Leather]] || {{RecipeTable/Difficulty|100|130|145|160}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Small Seaforium Charge]] || Explosive || 2x [[Coarse Blasting Powder]]<br />1x [[Copper Modulator]]<br />1x [[Light Leather]]<br />1x [[Refreshing Spring Water]] || {{RecipeTable/Difficulty|100|130|145|160}} || style="text-align:center" | [[Schematic: Small Seaforium Charge]]
+|-
+| [[Bronze Tube]] || Crafting material || 2x [[Bronze Bar]] || {{RecipeTable/Difficulty|105|115|135|155}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Large Copper Bomb]] || Explosive || 3x [[Copper Bar]]<br />4x [[Coarse Blasting Powder]]1x [[Silver Contact]] || {{RecipeTable/Difficulty|105|125|140|155}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Deadly Blunderbuss]]  || Gun || 4x [[Bronze Tube]]<br />1x [[Standard Scope]]<br />1x [[Wooden Stock]] || {{RecipeTable/Difficulty|105|130|143|155}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Standard Scope]] || Item enhancement || 1x [[Moss Agate]]<br />1x [[Bronze Tube]] || {{RecipeTable/Difficulty|110|135|148|160}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Small Bronze Bomb]] || Explosive || 2x [[Bronze Bar]]<br />4x [[Coarse Blasting Powder]]<br />1x [[Silver Contact]]<br />1x [[Wool Cloth]] || {{RecipeTable/Difficulty|120|120|145|170}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Lovingly Crafted Boomstick]] || Gun || 3x [[Moss Agate]]<br />2x [[Bronze Tube]]<br />2x [[Handful of Copper Bolts]]<br />1x [[Heavy Stock]] || {{RecipeTable/Difficulty|120|145|158|170}} || style="text-align:center" | [[Schematic: Lovingly Crafted Boomstick]]
+|-
+| [[Shadow Goggles]] || Cloth || 2x [[Shadowgem]]<br />4x [[Medium Leather]] || {{RecipeTable/Difficulty|120|145|158|170}} || style="text-align:center" | [[Schematic: Shadow Goggles]]
+|-
+| [[Flame Deflector]] || Other || 1x [[Small Flame Sac]]<br />1x [[Whirring Bronze Gizmo]] || {{RecipeTable/Difficulty|125|125|150|175}} || style="text-align:center" | [[Schematic: Flame Deflector]]
+|-
+| [[Heavy Blasting Powder]] || Crafting material || 1x [[Heavy Stone]] || {{RecipeTable/Difficulty|125|125|135|145}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Heavy Dynamite]] || Explosive || 2x [[Heavy Blasting Powder]]<br />1x [[Wool Cloth]] || {{RecipeTable/Difficulty|125|125|135|145}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Small Blue Rocket]] || Firework || 1x [[Coarse Blasting Powder]]<br />1x [[Medium Leather]] || {{RecipeTable/Difficulty|125|125|138|150}} || style="text-align:center" | [[Schematic: Small Blue Rocket]]
+|-
+| [[Small Green Rocket]] || Firework || 1x [[Coarse Blasting Powder]]<br />1x [[Medium Leather]] || {{RecipeTable/Difficulty|125|125|138|150}} || style="text-align:center" | [[Schematic: Small Green Rocket]]
+|-
+| [[Small Red Rocket]] || Firework || 1x [[Coarse Blasting Powder]]<br />1x [[Medium Leather]] || {{RecipeTable/Difficulty|125|125|138|150}} || style="text-align:center" | [[Schematic: Small Red Rocket]]
+|-
+| [[Whirring Bronze Gizmo]] || Crafting material || 2x [[Bronze Bar]]<br />1x [[Wool Cloth]] || {{RecipeTable/Difficulty|125|125|150|175}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Gnomish Universal Remote]] || Trinket || 1x [[Malachite]]<br />1x [[Tigerseye]]<br />6x [[Bronze Bar]]<br />2x [[Flask of Oil]]<br />1x [[Whirring Bronze Gizmo]] || {{RecipeTable/Difficulty|125|150|163|175}} || style="text-align:center" | [[Schematic: Gnomish Universal Remote]]
+|-
+| [[Silver-plated Shotgun]] || Gun || 3x [[Silver Bar]]<br />2x [[Bronze Tube]]<br />1x [[Heavy Stock]]<br />2x [[Whirring Bronze Gizmo]] || {{RecipeTable/Difficulty|130|155|168|180}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Ornate Spyglass]] || Device || 1x [[Moss Agate]]<br />2x [[Bronze Tube]]<br />1x [[Copper Modulator]]<br />2x [[Whirring Bronze Gizmo]] || {{RecipeTable/Difficulty|135|160|173|185}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Big Bronze Bomb]] || Explosive || 3x [[Bronze Bar]]<br />2x [[Heavy Blasting Powder]]<br />1x [[Silver Contact]] || {{RecipeTable/Difficulty|140|140|165|190}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Minor Recombobulator]] || Trinket || 1x [[Moss Agate]]<br />1x [[Bronze Tube]]<br />2x [[Medium Leather]]<br />2x [[Whirring Bronze Gizmo]] || {{RecipeTable/Difficulty|140|165|178|190}} || style="text-align:center" | [[Schematic: Minor Recombobulator]]
+|-
+| [[Bronze Framework]] || Crafting material || 2x [[Bronze Bar]]<br />1x [[Medium Leather]]<br />1x [[Wool Cloth]] || {{RecipeTable/Difficulty|145|145|170|195}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Moonsight Rifle]] || Gun || 2x [[Lesser Moonstone]]<br />3x [[Bronze Tube]]<br />1x [[Heavy Stock]]<br />3x [[Whirring Bronze Gizmo]] || {{RecipeTable/Difficulty|145|170|183|195}} || style="text-align:center" | [[Schematic: Moonsight Rifle]]
+|-
+| [[Aquadynamic Fish Attractor]] || Device || 2x [[Bronze Bar]]<br />1x [[Coarse Blasting Powder]]<br />1x [[Nightcrawlers]] || {{RecipeTable/Difficulty|150|150|160|170}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Blue Firework]]  || Firework || 1x [[Heavy Blasting Powder]]<br />1x [[Heavy Leather]] || {{RecipeTable/Difficulty|150|150|163|175}} || style="text-align:center" | [[Schematic: Blue Firework]]
+|-
+| [[Green Firework]] || Firework || 1x [[Heavy Blasting Powder]]<br />1x [[Heavy Leather]] || {{RecipeTable/Difficulty|150|150|163|175}} || style="text-align:center" | [[Schematic: Green Firework]]
+|-
+| [[Red Firework]] || Firework || 1x [[Heavy Blasting Powder]]<br />1x [[Heavy Leather]] || {{RecipeTable/Difficulty|150|150|163|175}} || style="text-align:center" | [[Schematic: Red Firework]]
+|-
+| [[Gold Power Core]] || Crafting material || 1x [[Gold Bar]] || {{RecipeTable/Difficulty|150|150|170|190}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Explosive Sheep]] || Explosive || 1x [[Bronze Framework]]<br />2x [[Heavy Blasting Powder]]<br />1x [[Whirring Bronze Gizmo]]<br />2x [[Wool Cloth]] || {{RecipeTable/Difficulty|150|175|188|200}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Green Tinted Goggles]] || Cloth || 2x [[Moss Agate]]<br />1x [[Flying Tiger Goggles]]<br />4x [[Medium Leather]] || {{RecipeTable/Difficulty|150|175|188|200}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Ice Deflector]] || Device || 1x [[Frost Oil]]<br />1x [[Whirring Bronze Gizmo]] || {{RecipeTable/Difficulty|155|175|185|195}} || style="text-align:center" | [[Schematic: Ice Deflector]]
+|-
+| [[Iron Strut]] || Crafting material || 2x [[Iron Bar]] || {{RecipeTable/Difficulty|160|160|170|180}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Discombobulator Ray]] || Device || 1x [[Jade]]<br />1x [[Bronze Tube]]<br />2x [[Silk Cloth]]<br />3x [[Whirring Bronze Gizmo]] || {{RecipeTable/Difficulty|160|180|190|200}} || style="text-align:center" | [[Schematic: Discombobulator Ray]]
+|-
+| [[Goblin Jumper Cables]] || Device || 2x [[Shadowgem]]<br />6x [[Iron Bar]]<br />2x [[Flask of Oil]]<br />1x [[Fused Wiring]]<br />2x [[Silk Cloth]]<br />2x [[Whirring Bronze Gizmo]] || {{RecipeTable/Difficulty|165|165|180|200}} || style="text-align:center" | [[Schematic: Goblin Jumper Cables]]
+|-
+| [[Portable Bronze Mortar]] || Explosive || 4x [[Bronze Tube]]<br />4x [[Heavy Blasting Powder]]<br />1x [[Iron Strut]]<br />4x [[Medium Leather]] || {{RecipeTable/Difficulty|165|185|195|205}} || style="text-align:center" | [[Schematic: Portable Bronze Mortar]]
+|-
+| [[Gyrochronatom]] || Crafting material || 1x [[Iron Bar]]<br />1x [[Gold Power Core]] || {{RecipeTable/Difficulty|170|170|190|210}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Solid Blasting Powder]] || Crafting material || 2x [[Solid Stone]] || {{RecipeTable/Difficulty|175|175|185|195}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Solid Dynamite]] || Explosive || 1x [[Silk Cloth]]<br />1x [[Solid Blasting Powder]] || {{RecipeTable/Difficulty|175|175|185|195}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Large Blue Rocket]] || Firework || 1x [[Heavy Blasting Powder]]<br />1x [[Heavy Leather]] || {{RecipeTable/Difficulty|175|175|188|200}} || style="text-align:center" | [[Schematic: Large Blue Rocket]]
+|-
+| [[Large Green Rocket]] || Firework || 1x [[Heavy Blasting Powder]]<br />1x [[Heavy Leather]] || {{RecipeTable/Difficulty|175|175|188|200}} || style="text-align:center" | [[Schematic: Large Green Rocket]]
+|-
+| [[Large Red Rocket]] || Firework || 1x [[Heavy Blasting Powder]]<br />1x [[Heavy Leather]] || {{RecipeTable/Difficulty|175|175|188|200}} || style="text-align:center" | [[Schematic: Large Red Rocket]]
+|-
+| [[Compact Harvest Reaper Kit]] || Device || 1x [[Bronze Framework]]<br />2x [[Gyrochronatom]]<br />4x [[Heavy Leather]]<br />2x [[Iron Strut]] || {{RecipeTable/Difficulty|175|175|195|215}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Gyromatic Micro-Adjustor]] || Tool || 4x [[Steel Bar]] || {{RecipeTable/Difficulty|175|175|195|215}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Iron Grenade]] || Explosive || 1x [[Iron Bar]]<br />1x [[Heavy Blasting Powder]]<br />1x [[Silk Cloth]] || {{RecipeTable/Difficulty|175|175|195|215}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Bright-Eye Goggles]] || Cloth || 2x [[Citrine]]<br />6x [[Heavy Leather]] || {{RecipeTable/Difficulty|175|195|205|215}} || style="text-align:center" | [[Schematic: Bright-Eye Goggles]]
+|-
+| [[Accurate Scope]] || Item enhancement || 1x [[Citrine]]<br />1x [[Jade]]<br />1x [[Bronze Tube]] || {{RecipeTable/Difficulty|180|200|210|220}} || style="text-align:center" | [[Schematic: Accurate Scope]]
+|-
+| [[Advanced Target Dummy]] || Device || 1x [[Bronze Framework]]<br />1x [[Gyrochronatom]]<br />4x [[Heavy Leather]]<br />1x [[Iron Strut]] || {{RecipeTable/Difficulty|185|185|205|225}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Flash Bomb]] || Explosive || 1x [[Blue Pearl]]<br />1x [[Heavy Blasting Powder]]<br />1x [[Silk Cloth]] || {{RecipeTable/Difficulty|185|185|205|225}} || style="text-align:center" | [[Schematic: Flash Bomb]]
+|-
+| [[Craftsman's Monocle]] || Cloth || 2x [[Citrine]]<br />6x [[Heavy Leather]] || {{RecipeTable/Difficulty|185|205|215|225}} || style="text-align:center" | [[Schematic: Craftsman's Monocle]]
+|-
+| [[Big Iron Bomb]] || Explosive || 3x [[Iron Bar]]<br />3x [[Heavy Blasting Powder]]<br />1x [[Silver Contact]] || {{RecipeTable/Difficulty|190|190|210|230}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Snowmaster 9000]] || Toy || 8x [[Mithril Bar]]<br />1x [[Frost Oil]]<br />4x [[Gyrochronatom]]<br />4x [[Snowball]] || {{RecipeTable/Difficulty|190|190|210|230}} || style="text-align:center" | [[Schematic: Snowmaster 9000]]
+|-
+| [[Mithril Tube]] || Crafting material || 3x [[Mithril Bar]] || {{RecipeTable/Difficulty|195|195|215|235}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Goblin Land Mine]] || Explosive || 2x [[Iron Bar]]<br />1x [[Gyrochronatom]]<br />3x [[Heavy Blasting Powder]] || {{RecipeTable/Difficulty|195|215|225|235}} || style="text-align:center" | [[Schematic: Goblin Land Mine]]
+|-
+| [[Ez-Thro Dynamite II]] || Explosive || 2x [[Mageweave Cloth]]<br />1x [[Solid Blasting Powder]] || {{RecipeTable/Difficulty|200|200|210|220}} || style="text-align:center" | [[Schematic: EZ-Thro Dynamite II]]
+|-
+| [[Large Seaforium Charge]] || Explosive || 2x [[Heavy Leather]]<br />1x [[Refreshing Spring Water]]<br />2x [[Solid Blasting Powder]] || {{RecipeTable/Difficulty|200|200|220|240}} || style="text-align:center" | [[Schematic: Large Seaforium Charge]]
+|-
+| [[Mechanical Repair Kit]] || Device || 1x [[Mithril Bar]]<br />1x [[Mageweave Cloth]]<br />1x [[Solid Blasting Powder]] || {{RecipeTable/Difficulty|200|200|220|240}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Unstable Trigger]] || Crafting material || 1x [[Mithril Bar]]<br />1x [[Mageweave Cloth]]<br />1x [[Solid Blasting Powder]] || {{RecipeTable/Difficulty|200|200|220|240}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Gnomish Cloaking Device]] || Trinket || 2x [[Citrine]]<br />2x [[Jade]]<br />2x [[Lesser Moonstone]]<br />1x [[Fused Wiring]]<br />4x [[Gyrochronatom]] || {{RecipeTable/Difficulty|200|220|230|240}} || style="text-align:center" | [[Schematic: Gnomish Cloaking Device]]
+|-
+| [[Mechanical Dragonling]] || Trinket || 1x [[Citrine]]<br />1x [[Bronze Framework]]<br />2x [[Gyrochronatom]]<br />2x [[Iron Strut]] || {{RecipeTable/Difficulty|200|220|230|240}} || style="text-align:center" | [[Schematic: Mechanical Dragonling]]
+|- 
+| [[Lil' Smoky]] || Companion || 1x [[Truesilver Bar]]<br />2x [[Mithril Bar]]<br />1x [[Core of Earth]]<br />1x [[Fused Wiring]]<br />2x [[Gyrochronatom]] || {{RecipeTable/Difficulty|205|205|205|205}} || style="text-align:center" | [[Schematic: Lil' Smoky]]
+|-
+| [[Pet Bombling]] || Companion || 6x [[Mithril Bar]]<br />1x [[Big Iron Bomb]]<br />1x [[Fused Wiring]]<br />1x [[Heart of Fire]] || {{RecipeTable/Difficulty|205|205|205|205}} || style="text-align:center" | [[Schematic: Pet Bombling]]
+|-
+| [[Fire Goggles]] || Cloth || 2x [[Citrine]]<br />1x [[Green Tinted Goggles]]<br />2x [[Elemental Fire]]<br />4x [[Heavy Leather]] || {{RecipeTable/Difficulty|205|225|235|245}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Mithril Blunderbuss]] || Gun || 4x [[Mithril Bar]]<br />2x [[Elemental Fire]]<br />1x [[Heavy Stock]]<br />1x [[Mithril Tube]]<br />1x [[Unstable Trigger]] || {{RecipeTable/Difficulty|205|225|235|245}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Deadly Scope]] || Item enhancement || 2x [[Aquamarine]]<br />1x [[Mithril Tube]]<br />2x [[Thick Leather]] || {{RecipeTable/Difficulty|210|230|240|250}} || style="text-align:center" | [[Schematic: Deadly Scope]]
+|-
+| [[Mithril Casing]] || Crafting material || 3x [[Mithril Bar]] || {{RecipeTable/Difficulty|215|215|235|255}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Mithril Frag Bomb]] || Explosive || 1x [[Mithril Casing]]<br />1x [[Solid Blasting Powder]]<br />1x [[Unstable Trigger]] || {{RecipeTable/Difficulty|215|215|235|255}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Catseye Ultra Goggles]] || Cloth || 2x [[Aquamarine]]<br />1x [[Catseye Elixir]]<br />4x [[Thick Leather]] || {{RecipeTable/Difficulty|220|240|250|260}} || style="text-align:center" | [[Schematic: Catseye Ultra Goggles]]
+|-
+| [[Mithril Heavy-Bore Rifle]] || Gun || 2x [[Citrine]]<br />6x [[Mithril Bar]]<br />1x [[Heavy Stock]]<br />2x [[Mithril Tube]]<br />1x [[Unstable Trigger]] || {{RecipeTable/Difficulty|220|240|250|260}} || style="text-align:center" | [[Schematic: Mithril Heavy-Bore Rifle]]
+|-
+| [[Firework Launcher]] || Device || 1x [[Goblin Rocket Fuel]]<br />1x [[Inlaid Mithril Cylinder]]<br />1x [[Mithril Casing]]<br />1x [[Unstable Trigger]] || {{RecipeTable/Difficulty|225|245|255|265}} || style="text-align:center" | [[Schematic: Firework Launcher]]
+|-
+| [[Parachute Cloak]] || Cloak || 4x [[Bolt of Mageweave]]<br />2x [[Shadow Silk]]<br />4x [[Solid Blasting Powder]]<br />1x [[Unstable Trigger]] || {{RecipeTable/Difficulty|225|245|255|265}} || style="text-align:center" | [[Schematic: Parachute Cloak]]
+|-
+| [[Spellpower Goggles Xtreme]] || Cloth || 2x [[Star Ruby]]<br />4x [[Thick Leather]] || {{RecipeTable/Difficulty|225|245|255|265}} || style="text-align:center" | [[Schematic: Spellpower Goggles Xtreme]]
+|-
+| [[Blue Rocket Cluster]] || Firework || 1x [[Solid Blasting Powder]]<br />1x [[Thick Leather]] || {{RecipeTable/Difficulty|225|255|238|250}} || style="text-align:center" | [[Schematic: Blue Rocket Cluster]]
+|-
+| [[Green Rocket Cluster]] || Firework || 1x [[Solid Blasting Powder]]<br />1x [[Thick Leather]] || {{RecipeTable/Difficulty|225|255|238|250}} || style="text-align:center" | [[Schematic: Green Rocket Cluster]]
+|-
+| [[Red Rocket Cluster]] || Firework || 1x [[Solid Blasting Powder]]<br />1x [[Thick Leather]] || {{RecipeTable/Difficulty|225|255|238|250}} || style="text-align:center" | [[Schematic: Red Rocket Cluster]]
+|-
+| [[Deepdive Helmet]] || Cloth || 4x [[Malachite]]<br />4x [[Tigerseye]]<br />1x [[Truesilver Bar]]<br />8x [[Mithril Bar]]<br />1x [[Mithril Casing]] || {{RecipeTable/Difficulty|230|250|260|270}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|- 
+| [[Rose Colored Goggles]] || Cloth || 2x [[Star Ruby]]<br />6x [[Thick Leather]] || {{RecipeTable/Difficulty|230|250|260|270}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Hi-Explosive Bomb]] || Explosive || 2x [[Mithril Casing]]<br />2x [[Solid Blasting Powder]]<br />1x [[Unstable Trigger]] || {{RecipeTable/Difficulty|235|235|255|275}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|- 
+| [[Sniper Scope]] || Item enhancement || 1x [[Star Ruby]]<br />2x [[Truesilver Bar]]<br />1x [[Mithril Tube]] || {{RecipeTable/Difficulty|240|260|270|280}} || style="text-align:center" | [[Schematic: Sniper Scope]]
+|-
+| [[Green Lens]] || Cloth || 3x [[Aquamarine]]<br />3x [[Jade]]<br />2x [[Heart of the Wild (crafting reagent)]]<br />8x [[Thick Leather]]<br />2x [[Wildvine]] || {{RecipeTable/Difficulty|245|265|275|285}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|- 
+| [[Dense Blasting Powder]] || Crafting material || 2x [[Dense Stone]] || {{RecipeTable/Difficulty|250|250|255|260}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|- 
+| [[Dense Dynamite]] || Explosive || 2x [[Dense Blasting Powder]]<br />3x [[Runecloth]] || {{RecipeTable/Difficulty|250|250|260|270}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Snake Burst Firework]] || Firework || 1x [[Deeprock Salt]]<br />2x [[Dense Blasting Powder]]<br />2x [[Runecloth]] || {{RecipeTable/Difficulty|250|250|260|270}} || style="text-align:center" | [[Schematic: Snake Burst Firework]]
+|-
+| [[High-Powered Flashlight]] || Trinket || 4x [[Thorium Widget]]<br />6x [[Truesilver Bar]]<br />6x [[Essence of Fire]] || {{RecipeTable/Difficulty|250|270|280|290}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Mithril Mechanical Dragonling]] || Trinket || 2x [[Star Ruby]]<br />4x [[Truesilver Bar]]<br />14x [[Mithril Bar]]<br />2x [[Goblin Rocket Fuel]]<br />4x [[Heart of Fire]]<br />2x [[Inlaid Mithril Cylinder]] || {{RecipeTable/Difficulty|250|270|280|290}} || style="text-align:center" | [[Schematic: Mithril Mechanical Dragonling]]
+|- 
+| [[Tranquil Mechanical Yeti]] || Companion || 1x [[Cured Rugged Hide]]<br />2x [[Globe of Water]]<br />1x [[Gold Power Core]]<br />4x [[Thorium Widget]]<br />2x [[Truesilver Transformer]] || {{RecipeTable/Difficulty|250|320|330|340}} || style="text-align:center" | [[A Yeti of Your Own]]
+|-
+| [[Truesilver Transformer]] || Crafting material || 2x [[Truesilver Bar]]<br />1x [[Elemental Air]]<br />2x [[Elemental Earth]] || {{RecipeTable/Difficulty|260|270|275|280}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Gyrofreeze Ice Reflector]] || Trinket || 2x [[Blue Sapphire]]<br />4x [[Essence of Fire]]<br />2x [[Frost Oil]]<br />4x [[Icecap]]<br />6x [[Thorium Widget]]<br />2x [[Truesilver Transformer]] || {{RecipeTable/Difficulty|260|280|290|300}} || style="text-align:center" | [[Schematic: Gyrofreeze Ice Reflector]]
+|- 
+| [[Thorium Grenade]] || Explosive || 3x [[Thorium Bar]]<br />3x [[Dense Blasting Powder]]<br />3x [[Runecloth]]<br />1x [[Thorium Widget]] || {{RecipeTable/Difficulty|260|280|290|300}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Thorium Rifle]] || Gun || 4x [[Thorium Bar]]<br />1x [[Deadly Scope]]<br />2x [[Mithril Casing]]<br />2x [[Mithril Tube]]<br />2x [[Thorium Widget]] || {{RecipeTable/Difficulty|260|280|290|300}} || style="text-align:center" | [[Schematic: Thorium Rifle]]
+|- 
+| [[Thorium Widget]] || Crafting material || 3x [[Thorium Bar]]<br />1x [[Runecloth]] || {{RecipeTable/Difficulty|260|280|290|300}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|- 
+| [[Lifelike Mechanical Toad]] || Companion || 1x [[Living Essence]]<br />1x [[Gold Power Core]]<br />1x [[Rugged Leather]]<br />4x [[Thorium Widget]] || {{RecipeTable/Difficulty|265|285|295|305}} || style="text-align:center" | [[Schematic: Lifelike Mechanical Toad]]
+|-
+| [[Spellpower Goggles Xtreme Plus]] || Cloth || 4x [[Star Ruby]]<br />1x [[Spellpower Goggles Xtreme]]<br />2x [[Enchanted Leather]]<br />8x [[Runecloth]] || {{RecipeTable/Difficulty|270|290|300|310}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Fused Wiring]] || Crafting material ||  3x [[Delicate Copper Wire]]<br /> 2x [[Essence of Fire]] || {{RecipeTable/Difficulty|275|275|280|285}} || style="text-align:center" | [[Schematic: Fused Wiring]]
+|- 
+| [[Large Blue Rocket Cluster]] || Firework || 1x [[Dense Blasting Powder]]<br />1x [[Rugged Leather]] || {{RecipeTable/Difficulty|275|275|280|285}} || style="text-align:center" | [[Schematic: Large Blue Rocket Cluster]]
+|-
+| [[Large Green Rocket Cluster]] || Firework || 1x [[Dense Blasting Powder]]<br />1x [[Rugged Leather]] || {{RecipeTable/Difficulty|275|275|280|285}} || style="text-align:center" | [[Schematic: Large Green Rocket Cluster]]
+|- 
+| [[Large Red Rocket Cluster]] || Firework || 1x [[Dense Blasting Powder]]<br />1x [[Rugged Leather]] || {{RecipeTable/Difficulty|275|275|280|285}} || style="text-align:center" | [[Schematic: Large Red Rocket Cluster]]
+|-
+| [[Powerful Seaforium Charge]] || Explosive || 3x [[Dense Blasting Powder]]<br />1x [[Refreshing Spring Water]]<br />2x [[Rugged Leather]]<br />2x [[Thorium Widget]] || {{RecipeTable/Difficulty|275|275|285|295}} || style="text-align:center" | [[Schematic: Powerful Seaforium Charge]]
+|-
+| [[Steam Tonk Controller]] || Device ||  3x [[Mithril Bar]]<br /> 1x [[Gold Power Core]] || {{RecipeTable/Difficulty|275|275|280|285}} || style="text-align:center" | [[Schematic: Steam Tonk Controller]]
+|-
+| [[Major Recombobulator]] || Trinket || 2x [[Runecloth]]<br />2x [[Thorium Tube]]<br />1x [[Truesilver Transformer]] || {{RecipeTable/Difficulty|275|285|290|295}} || style="text-align:center" | [[Schematic: Major Recombobulator]]
+|-
+| [[Cluster Launcher]] || Device || 4x [[Goblin Rocket Fuel]]<br />4x [[Inlaid Mithril Cylinder]]<br />1x [[Mithril Casing]]<br />2x [[Truesilver Transformer]] || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Schematic: Cluster Launcher]]
+|-
+| [[Dark Iron Rifle]] || Gun || 2x [[Blue Sapphire]]<br />2x [[Large Opal]]<br />6x [[Dark Iron Bar]]<br />2x [[Deadly Scope]]<br />4x [[Rugged Leather]]<br />2x Thorium Tube || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Schematic: Dark Iron Rifle]]
+|- 
+| [[Masterwork Target Dummy]] || Device || 1x [[Truesilver Bar]]<br />1x [[Mithril Casing]]<br />2x [[Rugged Leather]]<br />4x [[Runecloth]]<br />1x [[Thorium Tube]]<br />2x [[Thorium Widget]] || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Schematic: Masterwork Target Dummy]]
+|- 
+| [[Thorium Tube]] || Crafting material || 6x [[Thorium Bar]] || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|-
+| [[Dark Iron Bomb]] || Explosive || 1x [[Dark Iron Bar]]<br />3x [[Dense Blasting Powder]]<br />3x [[Runecloth]]<br />2x [[Thorium Widget]] || {{RecipeTable/Difficulty|285|305|315|325}} || style="text-align:center" | [[Schematic: Dark Iron Bomb]]
+|- 
+| [[Delicate Arcanite Converter]] || Crafting material || 1x [[Arcanite Bar]]<br />1x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|285|305|315|325}} || style="text-align:center" | [[Schematic: Delicate Arcanite Converter]]
+|-
+| [[Hyper-Radiant Flame Reflector]] || Trinket || 2x [[Azerothian Diamond]]<br />4x [[Star Ruby]]<br />4x [[Dark Iron Bar]]<br />6x [[Essence of Water]]<br />3x [[Truesilver Transformer]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Schematic: Hyper-Radiant Flame Reflector]]
+|-
+| [[Master Engineer's Goggles]] || Cloth || 2x [[Huge Emerald]]<br />1x [[Fire Goggles]]<br />4x [[Enchanted Leather]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Engineering trainers|Trainer]]
+|- 
+| [[Voice Amplification Modulator]] || Necklace || 1x [[Large Opal]]<br />2x [[Delicate Arcanite Converter]]<br />1x [[Gold Power Core]]<br />1x [[Thorium Widget]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Schematic: Voice Amplification Modulator]]
+|-
+| [[Arcane Bomb]] || Explosive || 3x [[Thorium Bar]]<br />1x [[Delicate Arcanite Converter]]<br />1x [[Runecloth]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Arcane Bomb]]
+|- 
+| [[Arcanite Dragonling]] || Trinket || 4x [[Delicate Arcanite Converter]]<br />1x [[Mithril Mechanical Dragonling]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Arcanite Dragonling]]
+|-
+| [[Biznicks 247x128 Accurascope]] || Item enhancement || 6x [[Dark Iron Bar]]<br />2x [[Lava Core]]<br />2x [[Essence of Earth]]<br />4x [[Delicate Arcanite Converter]]<br />1x [[Thorium Tube]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Biznicks 247x128 Accurascope]]
+|- 
+| [[Bloodvine Goggles]] || Cloth || 5x [[Souldarite]]<br />4x [[Bloodvine]]<br />2x [[Delicate Arcanite Converter]]<br />4x [[Enchanted Leather]]<br />8x [[Powerful Mojo]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Bloodvine Goggles]]
+|-
+| [[Bloodvine Lens]] || Leather || 5x [[Souldarite]]<br />5x [[Bloodvine]]<br />1x [[Delicate Arcanite Converter]]<br />4x [[Enchanted Leather]]<br />8x [[Powerful Mojo]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Bloodvine Lens]]
+|- 
+| [[Core Marksman Rifle]] || Gun || 4x [[Fiery Core]]<br />2x [[Lava Core]]<br />6x [[Arcanite Bar]]<br />2x [[Delicate Arcanite Converter]]<br />2x [[Thorium Tube]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Core Marksman Rifle]]
+|-
+| [[Field Repair Bot 74A]] || Device || 16x [[Thorium Bar]]<br />1x [[Fused Wiring]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Field Repair Bot 74A]]
+|- 
+| [[Flawless Arcanite Rifle]] || Gun || 2x [[Azerothian Diamond]]<br />10x [[Arcanite Bar]]<br />2x [[Essence of Earth]]<br />2x [[Essence of Fire]]<br />2x [[Enchanted Leather]]<br />2x [[Thorium Tube]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Flawless Arcanite Rifle]]
+|-
+| [[Force Reactive Disk]] || Shield || 6x [[Arcanite Bar]]<br />8x [[Essence of Air]]<br />8x [[Essence of Earth]]<br />12x [[Living Essence]]<br />2x [[Delicate Arcanite Converter]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Force Reactive Disk]]
+|- 
+| [[Ultra-Flash Shadow Reflector]] || Trinket || 2x [[Azerothian Diamond]]<br />2x [[Large Opal]]<br />8x [[Dark Iron Bar]]<br />4x [[Essence of Undeath]]<br />6x [[Living Essence]]<br />4x [[Truesilver Transformer]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Schematic: Ultra-Flash Shadow Reflector]]
+|}
+</onlyinclude>
+
+[[Category:Engineering]]
+[[Category:Engineering crafted items| Schematics01]]

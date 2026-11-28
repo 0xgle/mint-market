@@ -1,0 +1,574 @@
+{{Forever only|item}}
+{{Engineering}}{{Engineering recipes}}
+'''''Forever'' engineering schematics''' can be learned by players who have chosen [[Engineering]] as one of their two primary professions during {{g|forever}}. There are a great number of new or updated recipes from [[Classic engineering schematics|Classic]].
+
+==Recipes==
+===Apprentice (1-75)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Apprentice engineering schematics
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Rough Blasting Powder]] || 1 ||  || Old || ?
+|-
+| [[Reagent Bot]] || 20 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[SAF-T Tabs]] || 25 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[SAF-T Dynamite]] || 25 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Crafted Light Shot]] || 30 ||  || Old || ?
+|-
+| [[Rough Dynamite]] || 30 ||  || Old || ?
+|-
+| [[Handful of Copper Bolts]] || 30 ||  || Old || Trainer
+|-
+| [[Rough Copper Bomb]] || 30 ||  || Old || Trainer
+|-
+| [[Arclight Spanner]] || 50 ||  || Old || Trainer
+|-
+| [[Copper Tube]] || 50 ||  || Old || Trainer
+|-
+| [[Rough Boomstick]] || 50 ||  || Old || Trainer
+|-
+| [[SAF-T Copper Bomb]] || 55 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Crude Scope]] || 60 ||  || Old || Trainer
+|-
+| [[Harvester Override Signalcaster]] || 65 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Copper Modulator]] || 65 ||  || Old || Trainer
+|-
+| [[Coarse Blasting Powder]] || 75 ||  || Old || Trainer
+|-
+| [[Crafted Heavy Shot]] || 75 ||  || Old || Trainer
+|-
+| [[Coarse Dynamite]] || 75 ||  || Old || Trainer
+|-
+| [[Mechanical Squirrel]] || 75 ||  || Old || Drop
+|}
+
+===Journeyman (76-150)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Journeyman engineering schematics
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Satchel of Copper Bombs]] || 85 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Target Dummy]] || 85 ||  || Old || Trainer
+|-
+| [[Silver Contact]] || 90 ||  || Old || Trainer
+|-
+| [[EZ-Thro Wrap]] || 100 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[EZ-Thro Dynamite]] || 100 ||  || Old || Drop
+|-
+| [[Practice Lock]] || 100 ||  || Old || Trainer
+|-
+| [[Flying Tiger Goggles]] || 100 ||  || Old || Trainer
+|-
+| [[Small Seaforium Charge]] || 100 ||  || Old || Drop
+|-
+| [[Bronze Tube]] || 105 ||  || Old || Trainer
+|-
+| [[Large Copper Bomb]] || 105 ||  || Old || Trainer
+|-
+| [[Deadly Blunderbuss]] || 105 ||  || Old || Trainer
+|-
+| [[Standard Scope]] || 110 ||  || Old || Trainer
+|-
+| [[Small Bronze Bomb]] || 120 ||  || Old || Trainer
+|-
+| [[Sandpaper]] || 120 ||  || {{text|uncommon|NEW}} || Trainer
+|-
+| [[Lovingly Crafted Boomstick]] || 120 ||  || Old || Vendor
+|-
+| [[Shadow Goggles]] || 120 ||  || Old || Drop
+|-
+| [[9-60 Battery Pack]] || 125 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Crafted Solid Shot]] || 125 ||  || Old || Trainer
+|-
+| [[Heavy Blasting Powder]] || 125 ||  || Old || Trainer
+|-
+| [[Heavy Dynamite]] || 125 ||  || Old || Trainer
+|-
+| [[Small Blue Rocket]] || 125 ||  || Old || ?
+|-
+| [[Small Green Rocket]] || 125 ||  || Old || ?
+|-
+| [[Small Purple Rocket]] || 125 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Small Red Rocket]] || 125 ||  || Old || ?
+|-
+| [[Small White Rocket]] || 125 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Small Yellow Rocket]] || 125 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Flame Deflector]] || 125 ||  || Old || Drop
+|-
+| [[Whirring Bronze Gizmo]] || 125 ||  || Old || Trainer
+|-
+| [[Gnomish Universal Remote]] || 125 ||  || Old || Drop
+|-
+| [[EZ-Thro Copper Bomb XL]] || 130 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Silver-plated Shotgun]] || 130 ||  || Old || Trainer
+|-
+| [[Shredder Autosalvage Unit]] || 135 ||  || Old || Drop
+|-
+| [[Ornate Spyglass]] || 135 ||  || Old || Trainer
+|-
+| [[Repair Bot (Camping)]] || 140 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Big Bronze Bomb]] || 140 ||  || Old || Trainer
+|-
+| [[Hoof-Shaped Foot Pedal]] || 140 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Minor Recombobulator]] || 140 ||  || Old || Drop
+|-
+| [[No Slip SAF-T Padding]] || 145 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Bronze Framework]] || 145 ||  || Old || Trainer
+|-
+| [[SAF-T Bronze Bomb]] || 145 ||  || {{text|uncommon|NEW}} || Drop
+|-
+| [[Moonsight Rifle]] || 145 ||  || Old || Drop
+|-
+| [[Aquadynamic Fish Attractor]] || 150 ||  || Old || Trainer
+|-
+| [[SAF-T Jumbo Dynamite]] || 150 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Blue Firework]] || 150 ||  || Old || Vendor
+|-
+| [[Green Firework]] || 150 ||  || Old || Vendor
+|-
+| [[Red Firework]] || 150 ||  || Old || Vendor
+|-
+| [[Gold Power Core]] || 150 ||  || Old || Trainer
+|-
+| [[Explosive Sheep]] || 150 ||  || Old || Trainer
+|-
+| [[Green Tinted Goggles]] || 150 ||  || Old || Trainer
+|}
+
+===Expert (151-225)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Expert engineering schematics
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Ice Deflector]] || 155 ||  || Old || Vendor
+|-
+| [[Iron Strut]] || 160 ||  || Old || Trainer
+|-
+| [[Discombobulator Ray]] || 160 ||  || Old || Drop
+|-
+| [[Goblin Jumper Cables]] || 165 ||  || Old || Drop
+|-
+| [[Satchel of Bronze Bombs]] || 165 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Portable Bronze Mortar]] || 165 ||  || Old || Drop
+|-
+| [[Gyrochronatom]] || 170 ||  || Old || Trainer
+|-
+| [[SAF-T Bell]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Solid Blasting Powder]] || 175 ||  || Old || Trainer
+|-
+| [[Solid Dynamite]] || 175 ||  || Old || Trainer
+|-
+| [[Large Blue Rocket]] || 175 ||  || Old || ?
+|-
+| [[Large Green Rocket]] || 175 ||  || Old || ?
+|-
+| [[Large Purple Rocket]] || 175 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Large Red Rocket]] || 175 ||  || Old || ?
+|-
+| [[Large White Rocket]] || 175 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Large Yellow Rocket]] || 175 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Compact Harvest Reaper Kit]] || 175 ||  || Old || Trainer
+|-
+| [[Gyromatic Micro-Adjustor]] || 175 ||  || Old || Trainer
+|-
+| [[Iron Grenade]] || 175 ||  || Old || Trainer
+|-
+| [[Clanking Cord]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Gizmo Girdle]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Serrated Strap]] || 175 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Whimsical Waistwrap]] || 175 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Bright-Eye Goggles]] || 175 ||  || Old || Drop
+|-
+| [[Shafety Sheep]] || 175 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Accurate Scope]] || 180 ||  || Old || Vendor
+|-
+| [[Advanced Target Dummy]] || 185 ||  || Old || Trainer
+|-
+| [[Flash Bomb]] || 185 ||  || Old || Drop
+|-
+| [[Craftsman's Monocle]] || 185 ||  || Old || Drop
+|-
+| [[EZ-Thro Fireproof Fuse]] || 190 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Centaur Banner Deployment Device]] || 190 ||  || {{text|uncommon|NEW}} || Quest
+|-
+| [[Big Iron Bomb]] || 190 ||  || Old || Trainer
+|-
+| [[Snowmaster 9000]] || 190 ||  || Old || Drop
+|-
+| [[EZ-Thro Bronze Mortar]] || 190 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Mithril Tube]] || 195 ||  || Old || Trainer
+|-
+| [[Goblin Land Mine]] || 195 ||  || Old || Drop
+|-
+| [[EZ-Thro Dynamite II]] || 200 ||  || Old || Vendor
+|-
+| [[Polished Truesilver Gears]] || 200 ||  || Old || Vendor
+|-
+| [[EZ-Thro Grenade]] || 200 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Large Seaforium Charge]] || 200 ||  || Old || Drop
+|-
+| [[Mechanical Repair Kit]] || 200 ||  || Old || Trainer
+|-
+| [[Unstable Trigger]] || 200 ||  || Old || Trainer
+|-
+| [[Bent Goggles]] || 200 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Dented Goggles]] || 200 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Floppy Goggles]] || 200 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Stuckbutton Goggles]] || 200 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Gnomish Cloaking Device]] || 200 ||  || Old || Drop
+|-
+| [[Mechanical Dragonling]] || 200 ||  || Old || Vendor
+|-
+| [[Goblin Rocket Fuel Recipe]] || 205 ||  || Old || Trainer
+|-
+| [[Inlaid Mithril Cylinder Plans]] || 205 ||  || Old || Trainer
+|-
+| [[Lil' Smoky]] || 205 ||  || Old || ?
+|-
+| [[Pet Bombling]] || 205 ||  || Old || ?
+|-
+| [[Soul Vessel]] || 205 ||  || Old || Vendor
+|-
+| [[Goblin Sapper Charge]] || 205 ||  || Old || Trainer
+|-
+| [[Fire Goggles]] || 205 ||  || Old || Trainer
+|-
+| [[Gnomish Shrink Ray]] || 205 ||  || Old || Trainer
+|-
+| [[Goblin Construction Helmet]] || 205 ||  || Old || Trainer
+|-
+| [[Goblin Mining Helmet]] || 205 ||  || Old || Vendor
+|-
+| [[Mithril Blunderbuss]] || 205 ||  || Old || Trainer
+|-
+| [[The Mortar: Reloaded]] || 205 ||  || Old || ?
+|-
+| [[Hi-Impact Mithril Slugs]] || 210 ||  || Old || Trainer
+|-
+| [[Deadly Scope]] || 210 ||  || Old || Vendor
+|-
+| [[Gnomish Goggles]] || 210 ||  || Old || Trainer
+|-
+| [[Gnomish Net-o-Matic Projector]] || 210 ||  || Old || Trainer
+|-
+| [[SAF-T Casing]] || 215 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[SAF-T Bomb]] || 215 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Mithril Casing]] || 215 ||  || Old || Trainer
+|-
+| [[Mithril Frag Bomb]] || 215 ||  || Old || Trainer
+|-
+| [[Gnomish Harm Prevention Belt]] || 215 ||  || Old || Trainer
+|-
+| [[Catseye Ultra Goggles]] || 220 ||  || Old || Drop
+|-
+| [[Mithril Heavy-bore Rifle]] || 220 ||  || Old || Drop
+|-
+| [[Goblin Mortar]] || 225 ||  || Old || ?
+|-
+| [[Ez-Thro Radiation Bomb]] || 225 ||  || Old || Vendor
+|-
+| [[High-Yield Radiation Bomb]] || 225 ||  || Old || Vendor
+|-
+| [[Hyperconductive Goldwap]] || 225 ||  || Old || Vendor
+|-
+| [[Whirling Truesilver Gearwall]] || 225 ||  || Old || Vendor
+|-
+| [[Blue Rocket Cluster]] || 225 ||  || Old || ?
+|-
+| [[Green Rocket Cluster]] || 225 ||  || Old || ?
+|-
+| [[Purple Rocket Cluster]] || 225 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Red Rocket Cluster]] || 225 ||  || Old || ?
+|-
+| [[White Rocket Cluster]] || 225 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Yellow Rocket Cluster]] || 225 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Compact Critter Carrier]] || 225 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Emergency Field Cloak]] || 225 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Firework Launcher]] || 225 ||  || Old || Quest
+|-
+| [[Gnomish Rocket Boots]] || 225 ||  || Old || Trainer
+|-
+| [[Goblin Rocket Boots]] || 225 ||  || Old || Drop
+|-
+| [[Parachute Cloak]] || 225 ||  || Old || Drop
+|-
+| [[Spellpower Goggles Xtreme]] || 225 ||  || Old || Drop
+|}
+
+===Artisan (226-300)===
+{|class="darktable zebra sortable bigtable nohover nosticky"
+|+ Artisan engineering schematics
+|-
+! Item !! Skill !! Type !! New? !! Source
+|-
+| [[Goblin Bomb Dispenser]] || 230 ||  || Old || Trainer
+|-
+| [[Satchel of Iron Bombs]] || 230 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Deepdive Helmet]] || 230 ||  || Old || Vendor
+|-
+| [[Gnomish Battle Chicken]] || 230 ||  || Old || Trainer
+|-
+| [[Rose Colored Goggles]] || 230 ||  || Old || Trainer
+|-
+| [[Hi-Explosive Bomb]] || 235 ||  || Old || Trainer
+|-
+| [[The Big One]] || 235 ||  || Old || Trainer
+|-
+| [[Gnomish Mind Control Cap]] || 235 ||  || Old || Trainer
+|-
+| [[EZ-Thro Tru-Trigger]] || 240 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Tru-Trigger Frag Bomb]] || 240 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Gnomish Death Ray]] || 240 ||  || Old || Trainer
+|-
+| [[Goblin Dragon Gun]] || 240 ||  || Old || Trainer
+|-
+| [[Sniper Scope]] || 240 ||  || Old || Drop
+|-
+| [[Mithril Gyro-Shot]] || 245 ||  || Old || Trainer
+|-
+| [[Goblin Rocket Helmet]] || 245 ||  || Old || Trainer
+|-
+| [[Green Lens]] || 245 ||  || Old || Trainer
+|-
+| [[Void-Powered Invoker's Vambraces]] || 250 ||  || Old || ?
+|-
+| [[Void-Powered Protector's Vambraces]] || 250 ||  || Old || ?
+|-
+| [[Void-Powered Slayer's Vambraces]] || 250 ||  || Old || ?
+|-
+| [[Gnomish Army Knife]] || 250 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Dense Blasting Powder]] || 250 ||  || Old || Trainer
+|-
+| [[Dense Dynamite]] || 250 ||  || Old || Trainer
+|-
+| [[Snake Burst Firework]] || 250 ||  || Old || Vendor
+|-
+| [[Pop-Up Shrub]] || 250 ||  || Old || ?
+|-
+| [[Tinkerbox]] || 250 ||  || Old || ?
+|-
+| [[Mithril Mechanical Dragonling]] || 250 ||  || Old || Vendor
+|-
+| [[SAF-T Disposable Parachute]] || 250 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Salt Shaker]] || 250 ||  || Old || Trainer
+|-
+| [[Creepy Censor Sensors]] || 250 ||  || Old || ?
+|-
+| [[World Enlarger]] || 260 ||  || Old || Drop
+|-
+| [[Truesilver Transformer]] || 260 ||  || Old || Vendor
+|-
+| [[Tinkerbox: Magnetic Displacement]] || 260 ||  || Old || ?
+|-
+| [[Tinkerbox: Nitro Boosts]] || 260 ||  || Old || ?
+|-
+| [[Tinkerbox: Teleport]] || 260 ||  || Old || ?
+|-
+| [[Gyrofreeze Ice Reflector]] || 260 ||  || Old || Vendor
+|-
+| [[Thorium Grenade]] || 260 ||  || Old || Vendor
+|-
+| [[Thorium Rifle]] || 260 ||  || Old || Drop
+|-
+| [[Thorium Widget]] || 260 ||  || Old || Vendor
+|-
+| [[Unsanctified Grenade]] || 260 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Alarm-O-Bot]] || 265 ||  || Old || Drop
+|-
+| [[Goblin Jumper Cables XL]] || 265 ||  || Old || Drop
+|-
+| [[Lifelike Mechanical Toad]] || 265 ||  || Old || Drop
+|-
+| [[Spellpower Goggles Xtreme Plus]] || 270 ||  || Old || Drop
+|-
+| [[Loot-A-Rang]] || 275 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[SAF-T Tube]] || 275 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Large Blue Rocket Cluster]] || 275 ||  || Old || ?
+|-
+| [[Large Green Rocket Cluster]] || 275 ||  || Old || ?
+|-
+| [[Large Purple Rocket Cluster]] || 275 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Large Red Rocket Cluster]] || 275 ||  || Old || ?
+|-
+| [[Large White Rocket Cluster]] || 275 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Large Yellow Rocket Cluster]] || 275 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Powerful Seaforium Charge]] || 275 ||  || Old || Vendor
+|-
+| [[SAF-T Clever Dynamite]] || 275 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Major Recombobulator]] || 275 ||  || Old || Drop
+|-
+| [[Dark Iron Rifle]] || 275 ||  || Old || Drop
+|-
+| [[Firework Cluster Launcher]] || 275 ||  || Old || Quest
+|-
+| [[Masterwork Target Dummy]] || 275 ||  || Old || Vendor
+|-
+| [[Steam Tonk Controller]] || 275 ||  || Old || Quest
+|-
+| [[Thorium Tube]] || 275 ||  || Old || Vendor
+|-
+| [[Tinker: Magnetic Displacement]] || 280 ||  || Old || ?
+|-
+| [[Tinker: Nitro Boosts]] || 280 ||  || Old || ?
+|-
+| [[Tinker: Teleport]] || 280 ||  || Old || ?
+|-
+| [[Dimensional Ripper - Everlook]] || 285 ||  || Old || ?
+|-
+| [[Ultrasafe Transporter - Gadgetzan]] || 285 ||  || Old || ?
+|-
+| [[EZ-Thro Shell]] || 285 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[EZ-Thro Thorium Grenade]] || 285 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Satchel of Dark Iron Bombs]] || 285 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Dark Iron Bomb]] || 285 ||  || Old || Drop
+|-
+| [[Delicate Arcanite Converter]] || 285 ||  || Old || Vendor
+|-
+| [[Thorium Shells]] || 285 ||  || Old || Drop
+|-
+| [[Hyper-Radiant Flame Reflector]] || 290 ||  || Old || Drop
+|-
+| [[Master Engineer's Goggles]] || 290 ||  || Old || Drop
+|-
+| [[Voice Amplification Modulator]] || 290 ||  || Old || Drop
+|-
+| [[Anarchist's Workbench]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Semisafe Transporter: New Avalon]] || 300 ||  || Old || ?
+|-
+| [[Swiftfeather Arrow]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Swiftstrike Shot]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Hyper Deluxe Sniper Rifle Mk XVII]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[SAF-T Ultra Precision Scope]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Arcane Bomb]] || 300 ||  || Old || Drop
+|-
+| [[Arcanite Dragonling]] || 300 ||  || Old || Drop
+|-
+| [[Biznicks 247x128 Accurascope]] || 300 ||  || Old || Drop
+|-
+| [[Bloodvine Goggles]] || 300 ||  || Old || Vendor
+|-
+| [[Bloodvine Lens]] || 300 ||  || Old || Vendor
+|-
+| [[Core Marksman Rifle]] || 300 ||  || Old || Drop
+|-
+| [[Dimensional Transporter - Mt. Hyjal]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[EZ and SAF Field Transporter: Mt. Hyjal]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[EZ-Thro Dark Bomb]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[EZ-Thro Field Transporter: Gadgetzan]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[EZ-Thro Magnetic Displacer]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[EZ-Thro Mana Bomb]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Field Repair Bot 74A]] || 300 ||  || Old || ?
+|-
+| [[Flawless Arcanite Rifle]] || 300 ||  || Old || Drop
+|-
+| [[Force Reactive Disk]] || 300 ||  || Old || Drop
+|-
+| [[Gnomish Poultryizer]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Gnomish Weather Machine]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[SAF-T Emergency Ripper: Everlook]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[SAF-T Nitro Boosts]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[SAF-T Teleport]] || 300 ||  || {{text|uncommon|NEW}} || ?
+|-
+| [[Stealthman 52]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Ultra-Flash Shadow Reflector]] || 300 ||  || Old || Drop
+|-
+| [[Ultralight Goblin Glider]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Ultrasafe Rechargeable Battery]] || 300 ||  || {{text|uncommon|NEW}} || Vendor
+|-
+| [[Arcane Megabomb]] || 315 ||  || Old || ?
+|-
+| [[G00 DV-1B3 Generator]] || 315 ||  || Old || ?
+|-
+| [[Obsidian Blasting Powder]] || 315 ||  || Old || ?
+|-
+| [[Obsidian Bomb]] || 315 ||  || Old || ?
+|-
+| [[The Fumigator]] || 315 ||  || Old || ?
+|-
+| [[Tuned Force Reactive Disk]] || 315 ||  || Old || ?
+|-
+| [[Fiery Core Sharpshooter Rifle]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Scope]] || 320 ||  || Old || ?
+|-
+| [[Obsidian Shotgun]] || 320 ||  || Old || ?
+|-
+| [[Tranquil Mechanical Yeti]] || 320 ||  || Old || ?
+|}
+
+[[Category:Engineering crafted items]]

@@ -1,0 +1,497 @@
+{{Leatherworking}}
+{{Leatherworking recipes}}
+[[Classic proficiency|Classic]] [[Leatherworking]] can be [[train]]ed as early as [[level]] 5, permits progression up to 300 [[skill]], and allows access to the following [[pattern]]s:
+
+{{Note|Skill levels shown have not been updated to include the [[Battle for Azeroth]] profession destacking.}}
+<onlyinclude>
+{| class="darktable zebra sortable"
+|- align="center"
+! rowspan="2" | Item !! rowspan="2" | Category !! class="unsortable" rowspan="2" | Materials !! colspan="4" | Skill !! rowspan="2" | Source
+|-
+! <span class="skill-orange">Orange</span> !! <span class="skill-yellow">Yellow</span> !! <span class="skill-green">Green</span> !! <span class="skill-gray">Gray</span>
+|-
+| [[Light Leather]] || Crafting material || 3x [[Ruined Leather Scraps]] || {{RecipeTable/Difficulty|1|20|30|40}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Light Armor Kit]] || Item enhancement || 1x [[Light Leather]] || {{RecipeTable/Difficulty|1|30|45|60}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Handstitched Leather Boots]] || Leather || 2x [[Light Leather]]<br/> 1x [[Coarse Thread]] || {{RecipeTable/Difficulty|1|40|55|70}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Handstitched Leather Bracers]] || Leather || 3x [[Coarse Thread]]<br/> 2x [[Light Leather]] || {{RecipeTable/Difficulty|1|40|55|70}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Handstitched Leather Cloak]] || Cloak || 2x [[Light Leather]]<br/> 1x [[Coarse Thread]] || {{RecipeTable/Difficulty|1|40|55|70}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Handstitched Leather Vest]] || Leather || 3x [[Light Leather]]<br/> 1x [[Coarse Thread]] || {{RecipeTable/Difficulty|1|40|55|70}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Handstitched Leather Pants]] || Leather || 4x [[Light Leather]]<br/> 1x [[Coarse Thread]] || {{RecipeTable/Difficulty|15|45|60|75}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Handstitched Leather Belt]] ||Leather  || 6x [[Light Leather]]<br/> 1x [[Coarse Thread]] || {{RecipeTable/Difficulty|25|55|70|85}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Cured Light Hide]] || Crafting material || 1x [[Light Hide]]<br/> 1x [[Salt]] || {{RecipeTable/Difficulty|35|55|65|75}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Rugged Leather Pants]] || Leather || 5x [[Light Leather]]<br/> 5x [[Coarse Thread]] || {{RecipeTable/Difficulty|35|65|80|95}} || align="center" | [[Pattern: Rugged Leather Pants]]
+|-
+| [[Embossed Leather Vest]] || Leather || 8x [[Light Leather]]<br/> 4x [[Coarse Thread]] || {{RecipeTable/Difficulty|40|70|85|100}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Kodo Hide Bag]] || Bag || 4x [[Light Leather]]<br/> 3x [[Thin Kodo Leather]]<br/> 1x [[Coarse Thread]] || {{RecipeTable/Difficulty|40|70|85|100}} || align="center" | [[Pattern: Kodo Hide Bag]]
+|-
+| [[Embossed Leather Boots]] || Leather || 8x [[Light Leather]]<br/> 5x [[Coarse Thread]] || {{RecipeTable/Difficulty|55|85|100|115}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Embossed Leather Gloves]] || Leather || 3x [[Light Leather]]<br/> 2x [[Coarse Thread]] || {{RecipeTable/Difficulty|55|85|100|115}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Embossed Leather Cloak]] || Cloak || 5x [[Light Leather]]<br/> 2x [[Coarse Thread]] || {{RecipeTable/Difficulty|60|90|105|120}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[White Leather Jerkin]] || Leather || 8x [[Light Leather]]<br/> 2x [[Coarse Thread]]<br/> 1x [[Bleach]] || {{RecipeTable/Difficulty|60|90|105|120}} || align="center" | [[Pattern: White Leather Jerkin]]
+|-
+| [[Light Leather Bracers]] || Leather || 6x [[Light Leather]]<br/> 4x [[Coarse Thread]] || {{RecipeTable/Difficulty|70|100|115|130}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Embossed Leather Pants]] || Leather || 6x [[Light Leather]]<br/> 2x [[Coarse Thread]]<br/> 1x [[Cured Light Hide]] || {{RecipeTable/Difficulty|75|105|120|135}} || align="center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Fine Leather Gloves]] || Leather || 4x [[Light Leather]]<br/> 2x [[Coarse Thread]]<br/> 1x [[Cured Light Hide]] || {{RecipeTable/Difficulty|75|105|120|135}} || align="center" | [[Pattern: Fine Leather Gloves]]
+|-
+| [[Fine Leather Belt]] || Leather || 6x [[Light Leather]]<br/> 2x [[Coarse Thread]] || {{RecipeTable/Difficulty|80|110|125|140}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Fine Leather Cloak]] || Cloak || 10x [[Light Leather]]<br/> 2x [[Fine Thread]] || {{RecipeTable/Difficulty|85|105|120|135}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Fine Leather Tunic]] || Leather || 6x [[Light Leather]]<br/> 4x [[Coarse Thread]]<br/> 3x [[Cured Light Hide]] || {{RecipeTable/Difficulty|85|115|130|145}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Moonglow Vest]] || Leather || 6x [[Light Leather]]<br/> 4x [[Coarse Thread]]<br/> 1x [[Small Lustrous Pearl]]<br/> 1x [[Cured Light Hide]] || {{RecipeTable/Difficulty|90|115|130|145}} || style="text-align:center" | [[Pattern: Moonglow Vest]]
+|-
+| [[Deviate Scale Cloak]] || Cloak || 4x [[Deviate Scale]]<br/> 1x [[Cured Light Hide]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|90|120|135|150}} || style="text-align:center" | [[Pattern: Deviate Scale Cloak]]
+|-
+| [[Fine Leather Boots]] || Leather || 7x [[Light Leather]]<br/> 2x [[Coarse Thread]] || {{RecipeTable/Difficulty|90|120|135|150}} || style="text-align:center" | [[Pattern: Fine Leather Boots]]
+|-
+| [[Murloc Scale Belt]] || Leather || 8x [[Slimy Murloc Scale]]<br/> 6x [[Light Leather]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|90|120|135|150}} || style="text-align:center" | [[Pattern: Murloc Scale Belt]]
+|-
+| [[Light Leather Pants]] || Leather || 10x [[Light Leather]]<br/> 1x [[Cured Light Hide]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|95|125|140|155}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Murloc Scale Breastplate]] || Leather || 12x [[Slimy Murloc Scale]]<br/> 8x [[Light Leather]]<br/> 1x [[Fine Thread]]<br/> 1x [[Cured Light Hide]] || {{RecipeTable/Difficulty|95|125|140|155}} || style="text-align:center" | [[Pattern: Murloc Scale Breastplate]]
+|-
+| [[Medium Leather]] || Crafting material || 4x [[Light Leather]] || {{RecipeTable/Difficulty|100|100|105|110}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Cured Medium Hide]] || Crafting material || 1x [[Medium Hide]]<br/> 1x [[Salt]] || {{RecipeTable/Difficulty|100|115|122|130}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Medium Armor Kit]] || Item enhancement || 4x [[Medium Leather]]<br/> 1x [[Coarse Thread]] || {{RecipeTable/Difficulty|100|115|122|130}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Black Whelp Cloak]] || Cloak || 12x [[Black Whelp Scale]]<br/> 4x [[Medium Leather]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|100|125|137|150}} || style="text-align:center" | [[Pattern: Black Whelp Cloak]]
+|-
+| [[Black Whelp Tunic]] || Leather || 8x [[Medium Leather]]<br/> 8x [[Black Whelp Scale]]<br/> 2x [[Fine Thread]]<br/> 1x [[Cured Light Hide]] || {{RecipeTable/Difficulty|100|125|137|150}} || style="text-align:center" | [[Pattern: Black Whelp Tunic]]
+|-
+| [[Dark Leather Boots]] || Leather || 4x [[Medium Leather]]<br/> 2x [[Fine Thread]]<br/> 1x [[Gray Dye]] || {{RecipeTable/Difficulty|100|125|137|150}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Dark Leather Tunic]] || Leather || 6x [[Medium Leather]]<br/> 1x [[Fine Thread]]<br/> 1x [[Gray Dye]] || {{RecipeTable/Difficulty|100|125|137|150}} || style="text-align:center" | [[Pattern: Dark Leather Tunic]]
+|-
+| [[Hillman's Leather Vest]] || Leather || 2x [[Cured Light Hide]]<br/> 2x [[Coarse Thread]]<br/> 1x [[Fine Leather Tunic]] || {{RecipeTable/Difficulty|100|125|137|150}} || style="text-align:center" | [[Pattern: Hillman's Leather Vest]]
+|-
+| [[Deviate Scale Gloves]] || Leather || 5x [[Deviate Scale]]<br/> 2x [[Fine Thread]] || {{RecipeTable/Difficulty|105|130|142|155}} || style="text-align:center" | [[Pattern: Deviate Scale Gloves]]
+|-
+| [[Fine Leather Pants]] || Leather || 8x [[Medium Leather]]<br/> 1x [[Bolt of Woolen Cloth]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|105|130|142|155}} || style="text-align:center" | [[Pattern: Fine Leather Pants]]
+|-
+| [[Dark Leather Cloak]] || Cloak || 8x [[Medium Leather]]<br/> 1x [[Fine Thread]]<br/> 1x [[Gray Dye]] || {{RecipeTable/Difficulty|110|135|147|160}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Dark Leather Pants]] || Leather || 12x [[Medium Leather]]<br/> 1x [[Gray Dye]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|115|140|152|165}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Deviate Scale Belt]] || Leather || 6x [[Perfect Deviate Scale]]<br/> 4x [[Deviate Scale]]<br/> 2x [[Fine Thread]] || {{RecipeTable/Difficulty|115|140|152|165}} || style="text-align:center" | [[Pattern: Deviate Scale Belt]]
+|-
+| [[Hillman's Belt]] || Leather || 8x [[Medium Leather]]<br/> 2x [[Fine Thread]]<br/> 1x [[Elixir of Wisdom]] || {{RecipeTable/Difficulty|120|145|157|170}} || style="text-align:center" | [[Pattern: Hillman's Belt]]
+|-
+| [[Nimble Leather Gloves]] || Leather || 6x [[Medium Leather]]<br/> 1x [[Fine Thread]]<br/> 1x [[Elixir of Minor Agility]] || {{RecipeTable/Difficulty|120|145|157|170}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Red Whelp Gloves]] || Leather || 6x [[Red Dye]]<br/> 10x [[Medium Leather]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|120|145|157|170}} || style="text-align:center" | [[Pattern: Red Whelp Gloves]]
+|-
+| [[Toughened Leather Armor]] || Leather || 10x [[Medium Leather]]<br/> 6x [[Cured Light Hide]]<br/> 2x [[Fine Thread]] || {{RecipeTable/Difficulty|120|145|157|170}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Dark Leather Gloves]] || Leather || 1x [[Gray Dye]]<br/> 1x [[Fine Thread]]<br/> 1x [[Fine Leather Gloves]]<br/> 1x [[Cured Medium Hide]] || {{RecipeTable/Difficulty|120|155|167|180}} || style="text-align:center" | [[Pattern: Dark Leather Gloves]]
+|-
+| [[Dark Leather Belt]] || Leather || 2x [[Fine Thread]]<br/> 1x [[Gray Dye]]<br/> 1x [[Fine Leather Belt]]<br/> 1x [[Cured Medium Hide]] || {{RecipeTable/Difficulty|125|150|162|175}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Fletcher's Gloves]] || Leather || 8x [[Medium Leather]]<br/> 4x [[Cured Medium Hide]]<br/> 2x [[Fine Thread]] || {{RecipeTable/Difficulty|125|150|162|175}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Hillman's Shoulders]] || Leather || 4x [[Medium Leather]]<br/> 1x [[Fine Thread]]<br/> 1x [[Cured Medium Hide]] || {{RecipeTable/Difficulty|130|155|167|180}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Earthen Leather Shoulders]] || Leather || 6x [[Medium Leather]]<br/> 2x [[Fine Thread]]<br/> 1x [[Elemental Earth]] || {{RecipeTable/Difficulty|135|160|172|185}} || style="text-align:center" | [[Pattern: Earthen Leather Shoulders]]
+|-
+| [[Herbalist's Gloves]] || Leather || 8x [[Medium Leather]]<br/> 4x [[Kingsblood]]<br/> 2x [[Fine Thread]] || {{RecipeTable/Difficulty|135|160|172|185}} || style="text-align:center" | [[Pattern: Herbalist's Gloves]]
+|-
+| [[Toughened Leather Gloves]] || Leather || 4x [[Medium Leather]]<br/> 2x [[Spider's Silk]]<br/> 2x [[Fine Thread]]<br/> 2x [[Elixir of Defense]]<br/> 2x [[Cured Medium Hide]] || {{RecipeTable/Difficulty|135|160|172|185}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Dark Leather Shoulders]] || Leather || 12x [[Medium Leather]]<br/> 2x [[Fine Thread]]<br/> 1x [[Gray Dye]]<br/> 1x [[Elixir of Lesser Agility]] || {{RecipeTable/Difficulty|140|165|177|190}} || style="text-align:center" | [[Pattern: Dark Leather Shoulders]]
+|-
+| [[Pilferer's Gloves]] || Leather || 10x [[Medium Leather]]<br/> 2x [[Lucky Charm]]<br/> 2x [[Fine Thread]] || {{RecipeTable/Difficulty|140|165|177|190}} || style="text-align:center" | [[Pattern: Pilferer's Gloves]]
+|-
+| [[Heavy Earthen Gloves]] || Leather || 12x [[Medium Leather]]<br/> 2x [[Elemental Earth]]<br/> 2x [[Bolt of Woolen Cloth]]<br/> 2x [[Fine Thread]] || {{RecipeTable/Difficulty|145|170|182|195}} || style="text-align:center" | [[Pattern: Heavy Earthen Gloves]]
+|-
+| [[Hillman's Leather Gloves]] || Leather || 14x [[Medium Leather]]<br/> 4x [[Fine Thread]] || {{RecipeTable/Difficulty|145|170|182|195}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Heavy Leather]] || Leather || 5x [[Medium Leather]] || {{RecipeTable/Difficulty|150|150|155|160}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Heavy Leather Ball]] || Other || 2x [[Heavy Leather]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|150|150|155|160}} || style="text-align:center" | [[Pattern: Heavy Leather Ball]]
+|-
+| [[Cured Heavy Hide]] || Crafting material || 3x [[Salt]]<br/> 1x [[Heavy Hide]] || {{RecipeTable/Difficulty|150|160|165|170}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Barbaric Gloves]] || Leather || 6x [[Heavy Leather]]<br/> 2x [[Large Fang]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|150|170|180|190}} || style="text-align:center" | [[Pattern: Barbaric Gloves]]
+|-
+| [[Heavy Armor Kit]] || Item enhancement || 5x [[Heavy Leather]]<br/> 1x [[Fine Thread]] || {{RecipeTable/Difficulty|150|170|180|190}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Hillman's Cloak]] || Cloak || 5x [[Heavy Leather]]<br/> 2x [[Fine Thread]] || {{RecipeTable/Difficulty|150|170|180|190}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Barbaric Bracers]] || Leather || 8x [[Heavy Leather]]<br/> 4x [[Small Lustrous Pearl]]<br/> 4x [[Large Fang]]<br/> 2x [[Cured Heavy Hide]]<br/> 1x [[Raptor Hide]] || {{RecipeTable/Difficulty|155|175|185|195}} || style="text-align:center" | [[Pattern: Barbaric Bracers]]
+|-
+| [[Green Leather Armor]] || Leather || 9x [[Heavy Leather]]<br/> 4x [[Fine Thread]]<br/> 2x [[Green Dye]] || {{RecipeTable/Difficulty|155|175|185|195}} || style="text-align:center" | [[Pattern: Green Leather Armor]]
+|-
+| [[Green Leather Belt]] || Leather || 5x [[Heavy Leather]]<br/>1x [[Cured Heavy Hide]]<br/>1x [[Fine Thread]]<br/>1x [[Green Dye]]<br/>1x [[Iron Buckle]] || {{RecipeTable/Difficulty|160|180|190|200}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Guardian Pants]] || Leather || 12x [[Heavy Leather]]<br/>2x [[Bolt of Silk Cloth]]<br/>2x [[Fine Thread]] || {{RecipeTable/Difficulty|160|180|190|200}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Dusky Leather Leggings]] || Leather || 10x [[Heavy Leather]]<br/>2x [[Fine Thread]]<br/>1x [[Black Dye]] || {{RecipeTable/Difficulty|165|185|195|205}} || style="text-align:center" | [[Pattern: Dusky Leather Leggings]]
+|-
+| [[Raptor Hide Belt]] || Leather || 4x [[Raptor Hide]]<br/>4x [[Heavy Leather]]<br/>2x [[Fine Thread]] || {{RecipeTable/Difficulty|165|185|195|205}} || style="text-align:center" | [[Pattern: Raptor Hide Belt]]
+|-
+| [[Raptor Hide Harness]] || Leather || 6x [[Raptor Hide]]<br/>4x [[Heavy Leather]]<br/>2x [[Fine Thread]] || {{RecipeTable/Difficulty|165|185|195|205}} || style="text-align:center" | [[Pattern: Raptor Hide Harness]]
+|-
+| [[Barbaric Leggings]] || Leather || 10x [[Heavy Leather]]<br/>2x [[Fine Thread]]<br/>1x [[Moss Agate]] || {{RecipeTable/Difficulty|170|190|200|210}} || style="text-align:center" | [[Pattern: Barbaric Leggings]]
+|-
+| [[Guardian Belt]] || Leather || 4x [[Heavy Leather]]<br/>2x [[Cured Heavy Hide]]<br/>1x [[Fine Thread]]<br/>1x [[Iron Buckle]] || {{RecipeTable/Difficulty|170|190|200|210}} || style="text-align:center" | [[Pattern: Guardian Belt]]
+|-
+| [[Thick Murloc Armor]] || Leather || 12x [[Thick Murloc Scale]]<br/>10x [[Heavy Leather]]<br/>3x [[Fine Thread]]<br/>1x [[Cured Heavy Hide]] || {{RecipeTable/Difficulty|170|190|200|210}} || style="text-align:center" | [[Pattern: Thick Murloc Armor]]
+|-
+| [[Barbaric Shoulders]] ||Leather  || 8x [[Heavy Leather]]<br/>2x [[Fine Thread]]<br/>1x [[Cured Heavy Hide]] || {{RecipeTable/Difficulty|175|195|205|215}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Dusky Leather Armor]] || Leather || 10x [[Heavy Leather]]<br/>2x [[Fine Thread]]<br/>1x [[Shadow Oil]] || {{RecipeTable/Difficulty|175|195|205|215}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Green Whelp Armor]] || Leather || 10x [[Heavy Leather]]<br/>4x [[Green Whelp Scale]]<br/>2x [[Fine Thread]] || {{RecipeTable/Difficulty|175|195|205|215}} || style="text-align:center" | [[Pattern: Green Whelp Armor]]
+|-
+| [[Guardian Armor]] || Leather || 12x [[Heavy Leather]]<br/>2x [[Cured Heavy Hide]]<br/>2x [[Fine Thread]]<br/>1x [[Shadow Oil]] || {{RecipeTable/Difficulty|175|195|205|215}} || style="text-align:center" | [[Pattern: Guardian Armor]]
+|-
+| [[Frost Leather Cloak]] || Cloak || 6x [[Heavy Leather]]<br/>2x [[Elemental Earth]]<br/>2x [[Elemental Water]]<br/>2x [[Fine Thread]] || {{RecipeTable/Difficulty|180|200|210|220}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Green Leather Bracers]] || Leather || 6x [[Heavy Leather]]<br/>2x [[Cured Heavy Hide]]<br/>1x [[Green Dye]]<br/>1x [[Fine Thread]] || {{RecipeTable/Difficulty|180|200|210|220}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Dusky Bracers]] || Leather || 16x [[Heavy Leather]]<br/>2x [[Silken Thread]]<br/>1x [[Black Dye]] || {{RecipeTable/Difficulty|185|205|215|225}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Gem-Studded Leather Belt]] || Leather || 4x [[Cured Heavy Hide]]<br/>2x [[Iridescent Pearl]]<br/>2x [[Jade]]<br/>1x [[Citrine]]<br/>1x [[Fine Thread]] || {{RecipeTable/Difficulty|185|205|215|225}} || style="text-align:center" | [[Pattern: Gem-Studded Leather Belt]]
+|-
+| [[Guardian Cloak]] || Cloak || 14x [[Heavy Leather]]<br/>2x [[Bolt of Silk Cloth]]<br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|185|205|215|225}} || style="text-align:center" | [[Pattern: Guardian Cloak]]
+|-
+| [[Barbaric Harness]] || Leather || 14x [[Heavy Leather]]<br/>2x [[Fine Thread]]<br/>1x [[Iron Buckle]] || {{RecipeTable/Difficulty|190|210|220|230}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Gloves of the Greatfather]] || Leather || 8x [[Heavy Leather]]<br/>4x [[Elemental Earth]]<br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|190|210|220|230}} || style="text-align:center" | [[Pattern: Gloves of the Greatfather]]
+|-
+| [[Green Whelp Bracers]] || Leather || 8x [[Heavy Leather]]<br/>6x [[Green Whelp Scale]]<br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|190|210|220|230}} || style="text-align:center" | [[Pattern: Green Whelp Bracers]]
+|-
+| [[Guardian Gloves]] || Leather || 4x [[Heavy Leather]]<br/>1x [[Cured Heavy Hide]]<br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|190|210|220|230}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Murloc Scale Bracers]] || Leather || 16x [[Thick Murloc Scale]]<br/>14x [[Heavy Leather]]<br/>1x [[Cured Heavy Hide]]<br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|190|210|220|230}} || style="text-align:center" | [[Pattern: Murloc Scale Bracers]]
+|-
+| [[Dusky Belt]] || Leather || 10x [[Heavy Leather]]<br/>2x [[Bolt of Silk Cloth]]<br/>2x [[Black Dye]]<br/>1x [[Iron Buckle]] || {{RecipeTable/Difficulty|195|215|225|235}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Guardian Leather Bracers]] || Leather || 6x [[Heavy Leather]]<br/>2x [[Cured Heavy Hide]]<br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|195|215|225|235}} || style="text-align:center" | [[Pattern: Guardian Leather Bracers]]
+|-
+| [[Cured Thick Hide]] || Crafting material || 1x [[Thick Hide]]<br/>1x [[Deeprock Salt]] || {{RecipeTable/Difficulty|200|200|200|200}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Thick Leather]] || Crafting material || 6x [[Heavy Leather]] || {{RecipeTable/Difficulty|200|200|202|205}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Shadowskin Gloves]] || Leather || 8x [[Shadow Silk]]<br/>6x [[Thick Leather]]<br/>4x [[Cured Heavy Hide]]<br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|200|210|220|230}} || style="text-align:center" | [[Pattern: Shadowskin Gloves]]
+|-
+| [[Barbaric Belt]] || Leather || 6x [[Heavy Leather]]<br/>2x [[Cured Heavy Hide]]<br/>2x [[Coarse Gorilla Hair]]<br/>1x [[Great Rage Potion]]<br/>1x [[Silken Thread]]<br/>1x [[Iron Buckle]] || {{RecipeTable/Difficulty|200|220|230|240}} || style="text-align:center" | [[Pattern: Barbaric Belt]]
+|-
+| [[Comfortable Leather Hat]] || Leather || 12x [[Heavy Leather]]<br/>2x [[Cured Heavy Hide]]<br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|200|220|230|240}} || style="text-align:center" | [[Pattern: Comfortable Leather Hat]]
+|-
+| [[Dusky Boots]] || Leather || 8x [[Heavy Leather]]<br/>2x [[Shadow Silk]]<br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|200|220|230|240}} || style="text-align:center" | [[Pattern: Dusky Boots]]
+|-
+| [[Swift Boots]] || Leather || 10x [[Heavy Leather]]<br/>2x [[Swiftness Potion]]<br/>2x [[Thick Spider's Silk]]<br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|200|220|230|240}} || style="text-align:center" | [[Pattern: Swift Boots]]
+|-
+| [[Thick Armor Kit]] || Item enhancement || 5x [[Thick Leather]]<br/>1x [[Silken Thread]] || {{RecipeTable/Difficulty|200|220|230|240}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Nightscape Headband]] || Leather || 5x [[Thick Leather]]<br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|205|225|235|245}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Nightscape Tunic]] || Leather || 7x [[Thick Leather]]<br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|205|225|235|245}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Turtle Scale Gloves]] || Mail || 8x [[Turtle Scale]]<br/>6x [[Thick Leather]]<br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|205|225|235|245}} || style="text-align:center" | [[Pattern: Turtle Scale Gloves]]
+|-
+|[[Nightscape Shoulders]] || Leather || 8x [[Thick Leather]]<br/>6x [[Mageweave Cloth]]<br/>3x [[Silken Thread]] || {{RecipeTable/Difficulty|210|230|240|250}} || style="text-align:center" | [[Pattern: Nightscape Shoulders]]
+|-
+| [[Turtle Scale Bracers]] || Mail || 12x [[Turtle Scale]]<br/>8x [[Thick Leather]]<br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|210|230|240|250}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Turtle Scale Breastplate]] || Mail || 12x [[Turtle Scale]]<br/>6x [[Thick Leather]]<br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|210|230|240|250}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Big Voodoo Robe]] || Leather || 10x [[Thick Leather]]<br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|215|235|245|255}} || style="text-align:center" | [[Pattern: Big Voodoo Robe]]
+|-
+| [[Big Voodoo Mask]] || Leather || 8x [[Thick Leather]]<br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|220|240|250|260}} || style="text-align:center" | [[Pattern: Big Voodoo Mask]]
+|-
+| [[Tough Scorpid Bracers]] || Mail || 10x [[Thick Leather]]<br/>4x [[Scorpid Scale]]<br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|220|240|250|260}} || style="text-align:center" | [[Pattern: Tough Scorpid Bracers]]
+|-
+| [[Tough Scorpid Breastplate]] || Mail || 12x [[Thick Leather]]<br/>12x [[Scorpid Scale]]<br/>4x [[Silken Thread]] || {{RecipeTable/Difficulty|220|240|250|260}} || style="text-align:center" | [[Pattern: Tough Scorpid Breastplate]]
+|-
+| [[Wild Leather Shoulders]] || Leather || 10x [[Thick Leather]]<br/>1x [[Wildvine]]<br/>1x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|220|240|250|260}} || style="text-align:center" | [[Pattern: Wild Leather Shoulders]]
+|-
+| [[Dragonscale Gauntlets]] || Mail || 24x [[Thick Leather]]<br/>12x [[Worn Dragonscale]]<br/>4x [[Heavy Silken Thread]]<br/>2x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|225|245|255|265}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Tough Scorpid Gloves]] || Mail || 8x [[Scorpid Scale]]<br/>6x [[Thick Leather]]<br/>2x [[Silken Thread]] || {{RecipeTable/Difficulty|225|245|255|265}} || style="text-align:center" | [[Pattern: Tough Scorpid Gloves]]
+|-
+| [[Wild Leather Helmet]] || Leather || 10x [[Thick Leather]]<br/>2x [[Wildvine]]<br/>1x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|225|245|255|265}} || style="text-align:center" | [[Pattern: Wild Leather Helmet]]
+|-
+| [[Wild Leather Vest]] || Leather || 12x [[Thick Leather]]<br/>2x [[Wildvine]]<br/>1x [[Cured Thick Hide]]|| {{RecipeTable/Difficulty|225|245|255|265}} || style="text-align:center" | [[Pattern: Wild Leather Vest]]
+|-
+| [[Wolfshead Helm]] || Leather || 18x [[Thick Leather]]<br/>12x [[Wildvine]]<br/>4x [[Heavy Silken Thread]]<br/>2x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|225|245|255|265}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Gauntlets of the Sea]] || Leather || 20x [[Thick Leather]]<br/>8x [[Globe of Water]]<br/>4x [[Heavy Silken Thread]]<br/>2x [[Core of Earth]]<br/>1x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|230|250|260|270}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Nightscape Pants]] || Leather || 14x [[Thick Leather]]<br/>4x [[Silken Thread]] || {{RecipeTable/Difficulty|230|250|260|270}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Turtle Scale Helm]] || Mail ||24x [[Turtle Scale]]<br/>14x [[Thick Leather]]<br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|230|250|260|270}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Nightscape Boots]] || Leather || 16x [[Thick Leather]]<br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|235|255|265|275}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Tough Scorpid Boots]] || Mail || 12x [[Thick Leather]]<br/>12x [[Scorpid Scale]]<br/>6x [[Silken Thread]] || {{RecipeTable/Difficulty|235|255|265|275}} || style="text-align:center" | [[Pattern: Tough Scorpid Boots]]
+|-
+| [[Turtle Scale Leggings]] || Mail || 28x [[Turtle Scale]]<br/>14x [[Thick Leather]]<br/>1x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|235|255|265|275}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Big Voodoo Cloak]] || Cloak || 14x [[Thick Leather]]<br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|240|260|270|280}} || style="text-align:center" | [[Pattern: Big Voodoo Cloak]]
+|-
+| [[Big Voodoo Pants]] || Leather || 10x [[Thick Leather]]<br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|240|260|270|280}} || style="text-align:center" | [[Pattern: Big Voodoo Pants]]
+|-
+| [[Tough Scorpid Shoulders]] || Mail || 16x [[Scorpid Scale]]<br/>12x [[Thick Leather]]<br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|240|260|270|280}} || style="text-align:center" | [[Pattern: Tough Scorpid Shoulders]]
+|-
+| [[Tough Scorpid Leggings]] || Mail || 14x [[Thick Leather]]<br/>8x [[Scorpid Scale]]<br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|245|265|275|285}} || style="text-align:center" | [[Pattern: Tough Scorpid Leggings]]
+|-
+| [[Wild Leather Boots]] || Leather || 14x [[Thick Leather]]<br/>4x [[Wildvine]]<br/>2x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|245|265|275|285}} || style="text-align:center" | [[Pattern: Wild Leather Boots]]
+|-
+| [[Rugged Leather]] || Crafting material || 6x [[Thick Leather]] || {{RecipeTable/Difficulty|250|250|250|250}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Cured Rugged Hide]] || Crafting material || 1x [[Rugged Hide]]<br/>1x [[Refined Deeprock Salt]] || {{RecipeTable/Difficulty|250|250|255|260}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Rugged Armor Kit]] || Item enhancement || 5x [[Rugged Leather]] || {{RecipeTable/Difficulty|250|255|265|275}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Feathered Breastplate]] || Leather || 40x [[Thick Leather]]<br/>40x [[Jet Black Feather]]<br/>4x [[Heavy Silken Thread]]<br/>4x [[Cured Thick Hide]]<br/>2x [[Black Pearl]] || {{RecipeTable/Difficulty|250|270|280|290}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Helm of Fire]] || Leather || 40x [[Thick Leather]]<br/>8x [[Heart of Fire]]<br/>4x [[Heavy Silken Thread]]<br/>4x [[Core of Earth]]<br/>2x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|250|270|280|290}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Tough Scorpid Helm]] || Mail || 20x [[Scorpid Scale]]<br/>10x [[Thick Leather]]<br/>2x [[Heavy Silken Thread]] || {{RecipeTable/Difficulty|250|270|280|290}} || style="text-align:center" | [[Pattern: Tough Scorpid Helm]]
+|-
+| [[Wild Leather Cloak]] || Cloak || 16x [[Thick Leather]]<br/>6x [[Wildvine]]<br/>2x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|250|270|280|290}} || style="text-align:center" | [[Pattern: Wild Leather Cloak]]
+|-
+| [[Wild Leather Leggings]] || Leather || 16x [[Thick Leather]]<br/>6x [[Wildvine]]<br/>2x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|250|270|280|290}} || style="text-align:center" | [[Pattern: Wild Leather Leggings]]
+|-
+| [[Dragonscale Breastplate]] || Mail || 40x [[Thick Leather]]<br/>30x [[Worn Dragonscale]]<br/>4x [[Heavy Silken Thread]]<br/>4x [[Cured Thick Hide]] || {{RecipeTable/Difficulty|255|275|285|295}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Heavy Scorpid Bracers]] || Mail || 4x [[Rugged Leather]]<br/>4x [[Heavy Scorpid Scale]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|255|275|285|295}} || style="text-align:center" | [[Pattern: Heavy Scorpid Bracers]]
+|-
+| [[Blackstorm Leggings]] || Leather || 10x [[Rugged Leather]]<br/>8x [[Breath of Wind]]<br/>2x [[Cured Thick Hide]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|260|280|290|300}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Dragonstrike Leggings]] || Mail || 10x [[Rugged Leather]]<br/>10x [[Worn Dragonscale]]<br/>2x [[Heart of Fire]]<br/>2x [[Cured Thick Hide]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|260|280|290|300}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Green Dragonscale Breastplate]] || Mail || 25x [[Green Dragonscale]]<br/>20x [[Rugged Leather]]<br/>2x [[Rune Thread]] || {{RecipeTable/Difficulty|260|280|290|300}} || style="text-align:center" | [[Pattern: Green Dragonscale Breastplate]]
+|-
+| [[Wicked Leather Gauntlets]] || Leather || 8x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Black Dye]] || {{RecipeTable/Difficulty|260|280|290|300}} || style="text-align:center" | [[Pattern: Wicked Leather Gauntlets]]
+|-
+| [[Wildfeather Leggings]] || Leather || 40x [[Jet Black Feather]]<br/>10x [[Rugged Leather]]<br/>4x [[Wildvine]]<br/>2x [[Cured Thick Hide]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|260|280|290|300}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Chimeric Gloves]] || Leather || 6x [[Rugged Leather]]<br/>1x [[Living Essence]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|265|285|295|305}} || style="text-align:center" | [[Pattern: Chimeric Gloves]]
+|-
+| [[Heavy Scorpid Vest]] || Mail || 6x [[Rugged Leather]]<br/>6x [[Heavy Scorpid Scale]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|265|285|295|305}} || style="text-align:center" | [[Pattern: Heavy Scorpid Vest]]
+|-
+| [[Wicked Leather Bracers]] || Leather || 8x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Black Dye]] || {{RecipeTable/Difficulty|265|285|295|305}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Green Dragonscale Leggings]] || Mail || 25x [[Green Dragonscale]]<br/>20x [[Rugged Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|270|290|300|310}} || style="text-align:center" | [[Pattern: Green Dragonscale Leggings]]
+|-
+| [[Ironfeather Shoulders]] || Leather || 80x [[Ironfeather]]<br/>24x [[Rugged Leather]]<br/>2x [[Jade]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|270|290|300|310}} || style="text-align:center" | [[Pattern: Ironfeather Shoulders]]
+|-
+| [[Living Shoulders]] || Leather || 12x [[Rugged Leather]]<br/>4x [[Living Essence]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|270|290|300|310}} || style="text-align:center" | [[Pattern: Living Shoulders]]
+|-
+| [[Runic Leather Gauntlets]] || Leather || 10x [[Rugged Leather]]<br/>6x [[Runecloth]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|270|290|300|310}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Volcanic Leggings]] || Leather || 6x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Essence of Fire]]<br/>1x [[Core of Earth]] || {{RecipeTable/Difficulty|270|290|300|310}} || style="text-align:center" | [[Pattern: Volcanic Leggings]]
+|-
+| [[Gordok Ogre Suit]] || Other || 4x [[Rugged Leather]]<br/>2x [[Bolt of Runecloth]]<br/>1x [[Rune Thread]]<br/>1x [[Ogre Tannin]] || {{RecipeTable/Difficulty|275|285|290|295}} || style="text-align:center" | Learned from [[quest]]:<br/>[[The Gordok Ogre Suit]]
+|-
+| [[Chimeric Boots]] || Leather || 8x [[Chimera Leather]]<br/>4x [[Rugged Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Pattern: Chimeric Boots]]
+|-
+| [[Frostsaber Boots]] || Leather || 4x [[Rugged Leather]]<br/>1x [[Essence of Water]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Pattern: Frostsaber Boots]]
+|-
+| [[Heavy Scorpid Gauntlets]] || Mail || 8x [[Heavy Scorpid Scale]]<br/>6x [[Rugged Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Pattern: Heavy Scorpid Gauntlets]]
+|-
+| [[Runic Leather Bracers]] || Leather || 6x [[Runecloth]]<br/>6x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Black Pearl]] || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Stormshroud Pants]] || Leather || 16x [[Rugged Leather]]<br/>2x [[Essence of Water]]<br/>2x [[Essence of Air]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Pattern: Stormshroud Pants]]
+|-
+| [[Warbear Harness]] || Leather || 28x [[Rugged Leather]]<br/>12x [[Warbear Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|275|295|305|315}} || style="text-align:center" | [[Pattern: Warbear Harness]]
+|-
+| [[Chimeric Leggings]] || Leather || 8x [[Rugged Leather]]<br/>8x [[Chimera Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|280|300|310|320}} || style="text-align:center" | [[Pattern: Chimeric Leggings]]
+|-
+| [[Green Dragonscale Gauntlets]] || Mail || 30x [[Green Dragonscale]]<br/>20x [[Rugged Leather]]<br/>2x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|280|300|310|320}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Heavy Scorpid Belt]] || Mail || 8x [[Heavy Scorpid Scale]]<br/>6x [[Rugged Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|280|300|310|320}} || style="text-align:center" | [[Pattern: Heavy Scorpid Belt]]
+|-
+| [[Runic Leather Belt]] || Leather || 12x [[Rugged Leather]]<br/>10x [[Runecloth]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|280|300|310|320}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Wicked Leather Headband]] || Leather || 12x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Black Dye]] || {{RecipeTable/Difficulty|280|300|310|320}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Winter Boots]] || Cosmetic || 4x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Copper Bar]]<br/>1x [[Bolt of Woolen Cloth]] || {{RecipeTable/Difficulty|285|285|285|285}} || style="text-align:center" | [[Pattern: Winter Boots]]
+|-
+| [[Blue Dragonscale Breastplate]] || Mail || 30x [[Blue Dragonscale]]<br/>28x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|285|305|315|325}} || style="text-align:center" | [[Pattern: Blue Dragonscale Breastplate]]
+|-
+| [[Frostsaber Leggings]] || Leather || 6x [[Rugged Leather]]<br/>1x [[Essence of Water]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|285|305|315|325}} || style="text-align:center" | [[Pattern: Frostsaber Leggings]]
+|-
+| [[Heavy Scorpid Leggings]] || Mail || 12x [[Heavy Scorpid Scale]]<br/>8x [[Rugged Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|285|305|315|325}} || style="text-align:center" | [[Pattern: Heavy Scorpid Leggings]]
+|-
+| [[Living Leggings]] || Leather || 16x [[Rugged Leather]]<br/>6x [[Living Essence]]<br/>1x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|285|305|315|325}} || style="text-align:center" | [[Pattern: Living Leggings]]
+|-
+| [[Stormshroud Armor]] || Leather || 16x [[Rugged Leather]]<br/>3x [[Essence of Water]]<br/>3x [[Essence of Air]]<br/>1x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|285|305|315|325}} || style="text-align:center" | [[Pattern: Stormshroud Armor]]
+|-
+| [[Volcanic Breastplate]] || Leather || 8x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Essence of Fire]]<br/>1x [[Essence of Earth]] || {{RecipeTable/Difficulty|285|305|315|325}} || style="text-align:center" | [[Pattern: Volcanic Breastplate]]
+|-
+| [[Warbear Woolies]] || Leather || 24x [[Rugged Leather]]<br/>14x [[Warbear Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|285|305|315|325}} || style="text-align:center" | [[Pattern: Warbear Woolies]]
+|-
+| [[Black Dragonscale Breastplate]] || Mail || 60x [[Black Dragonscale]]<br/>40x [[Rugged Leather]]<br/>2x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Pattern: Black Dragonscale Breastplate]]
+|-
+| [[Chimeric Vest]] || Leather || 10x [[Rugged Leather]]<br/>10x [[Chimera Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Pattern: Chimeric Vest]]
+|-
+| [[Dawn Treaders]] || Leather || 30x [[Rugged Leather]]<br/>4x [[Essence of Water]]<br/>2x [[Rune Thread]]<br/>2x [[Guardian Stone]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Pattern: Dawn Treaders]]
+|-
+| [[Devilsaur Gauntlets]] || Leather || 30x [[Rugged Leather]]<br/>8x [[Devilsaur Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Pattern: Devilsaur Gauntlets]]
+|-
+| [[Ironfeather Breastplate]] || Leather || 120x [[Ironfeather]]<br/>40x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Jade]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Pattern: Ironfeather Breastplate]]
+|-
+| [[Might of the Timbermaw]] || Leather || 30x [[Rugged Leather]]<br/>4x [[Living Essence]]<br/>2x [[Rune Thread]]<br/>2x [[Powerful Mojo]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Pattern: Might of the Timbermaw]]
+|-
+| [[Runic Leather Headband]] || Leather || 14x [[Rugged Leather]]<br/>10x [[Runecloth]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Wicked Leather Pants]] || Leather || 16x [[Rugged Leather]]<br/>3x [[Black Dye]]<br/>1x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|290|310|320|330}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Blue Dragonscale Shoulders]] || Mail || 30x [[Blue Dragonscale]]<br/>28x [[Rugged Leather]]<br/>2x [[Enchanted Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|295|315|325|335}} || style="text-align:center" | [[Pattern: Blue Dragonscale Shoulders]]
+|-
+| [[Corehound Boots]] || Leather || 20x [[Core Leather]]<br/>6x [[Fiery Core]]<br/>2x [[Rune Thread]]<br/>2x [[Lava Core]] || {{RecipeTable/Difficulty|295|315|325|335}} || style="text-align:center" | [[Pattern: Corehound Boots]]
+|-
+| [[Frostsaber Gloves]] || Leather || 6x [[Rugged Leather]]<br/>1x [[Essence of Water]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|295|315|325|335}} || style="text-align:center" | [[Pattern: Frostsaber Gloves]]
+|-
+| [[Heavy Scorpid Helm]] || Mail || 12x [[Heavy Scorpid Scale]]<br/>8x [[Rugged Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|295|315|325|335}} || style="text-align:center" | [[Pattern: Heavy Scorpid Helm]]
+|-
+| [[Stormshroud Shoulders]] || Leather || 12x [[Rugged Leather]]<br/>3x [[Essence of Water]]<br/>3x [[Essence of Air]]<br/>2x [[Enchanted Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|295|315|325|335}} || style="text-align:center" | [[Pattern: Stormshroud Shoulders]]
+|-
+| [[Comfortable Insoles]] || Item enhancement || 2x [[Knothide Leather]] || {{RecipeTable/Difficulty|300|300|305|310}} || style="text-align:center" | [[Pattern: Comfortable Insoles]]
+|-
+| [[Knothide Leather]] || Crafting material || 5x [[Knothide Leather Scraps]] || {{RecipeTable/Difficulty|300|300|305|310}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Felscale Gloves]] || Mail || 5x [[Knothide Leather]]<br/>2x [[Rune Thread]]<br/>1x [[Fel Scales]] || {{RecipeTable/Difficulty|300|310|320|330}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Leatherworker's Satchel]] || Bag || 20x [[Knothide Leather]]<br/>4x [[Fel Scales]]<br/>4x [[Fel Hide]]<br/>3x [[Rune Thread]] || {{RecipeTable/Difficulty|300|310|320|330}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Scaled Draenic Pants]] || Mail || 6x [[Knothide Leather]]<br/>3x [[Fel Scales]]<br/>2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|310|320|330}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Thick Draenic Gloves]] || Leather || 6x [[Knothide Leather]]<br/>2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|310|320|330}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Wild Draenish Boots]] || Leather || 6x [[Knothide Leather]]<br/>3x [[Rune Thread]] || {{RecipeTable/Difficulty|300|310|320|330}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Knothide Armor Kit]] || Item enhancement || 4x [[Knothide Leather]] || {{RecipeTable/Difficulty|300|310|325|340}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Black Dragonscale Boots]] || Mail || 30x [[Black Dragonscale]]<br/>6x [[Enchanted Leather]]<br/>4x [[Fiery Core]]<br/>3x [[Lava Core]]<br/>2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Black Dragonscale Boots]]
+|-
+| [[Black Dragonscale Leggings]] || Mail || 60x [[Black Dragonscale]]<br/>40x [[Rugged Leather]]<br/>4x [[Enchanted Leather]]<br/>2x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Black Dragonscale Leggings]]
+|-
+| [[Black Dragonscale Shoulders]] || Mail || 45x [[Black Dragonscale]]<br/>44x [[Rugged Leather]]<br/>2x [[Enchanted Leather]]<br/>1x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Black Dragonscale Shoulders]]
+|-
+| [[Blood Tiger Breastplate]] || Leather || 35x [[Primal Tiger Leather]]<br/>3x [[Rune Thread]]<br/>3x [[Cured Rugged Hide]]<br/>2x [[Bloodvine]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Blood Tiger Breastplate]]
+|-
+| [[Blood Tiger Shoulders]] || Leather || 25x [[Primal Tiger Leather]]<br/>3x [[Rune Thread]]<br/>3x [[Cured Rugged Hide]]<br/>2x [[Bloodvine]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Blood Tiger Shoulders]]
+|-
+| [[Blue Dragonscale Leggings]] || Mail || 36x [[Blue Dragonscale]]<br/>28x [[Rugged Leather]]<br/>2x [[Rune Thread]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Bramblewood Belt]] || Leather || 4x [[Enchanted Leather]]<br/>2x [[Living Essence]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Bramblewood Belt]]
+|-
+| [[Bramblewood Boots]] || Leather || 6x [[Enchanted Leather]]<br/>2x [[Living Essence]]<br/>2x [[Larval Acid]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Bramblewood Boots]]
+|-
+| [[Bramblewood Helm]] || Leather || 12x [[Enchanted Leather]]<br/>2x [[Living Essence]]<br/>2x [[Cured Rugged Hide]]<br/>2x [[Bloodvine]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Bramblewood Helm]]
+|-
+| [[Chromatic Cloak]] || Cloak || 30x [[Rugged Leather]]<br/>30x [[Red Dragonscale]]<br/>30x [[Black Dragonscale]]<br/>12x [[Brilliant Chromatic Scale]]<br/>8x [[Rune Thread]]<br/>5x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Chromatic Cloak]]
+|-
+| [[Chromatic Gauntlets]] || Mail || 5x [[Fiery Core]]<br/>4x [[Ironweb Spider Silk]]<br/>4x [[Cured Rugged Hide]]<br/>4x [[Core Leather]]<br/>4x [[Brilliant Chromatic Scale]]<br/>2x [[Lava Core]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Chromatic Gauntlets]]
+|-
+| [[Core Armor Kit]] || Item enhancement || 3x [[Core Leather]]<br/>2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Core Armor Kit]]
+|-
+| [[Corehound Belt]] || Leather || 12x [[Core Leather]]<br/>10x [[Enchanted Leather]]<br/>8x [[Fiery Core]]<br/>4x [[Ironweb Spider Silk]]<br/>4x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Corehound Belt]]
+|-
+| [[Devilsaur Leggings]] || Leather || 30x [[Rugged Leather]]<br/>14x [[Devilsaur Leather]]<br/>1x [[Cured Rugged Hide]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Devilsaur Leggings]]
+|-
+| [[Dreamscale Breastplate]] || Mail || 12x [[Enchanted Leather]]<br/>6x [[Ironweb Spider Silk]]<br/>6x [[Dreamscale]]<br/>4x [[Living Essence]]<br/>4x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Dreamscale Breastplate]]
+|-
+| [[Frostsaber Tunic]] || Leather || 12x [[Rugged Leather]]<br/>1x [[Essence of Water]]<br/>2x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Frostsaber Tunic]]
+|-
+| [[Girdle of Insight]] || Leather || 12x [[Rugged Leather]]<br/>12x [[Powerful Mojo]]<br/>4x [[Rune Thread]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Girdle of Insight]]
+|-
+| [[Golden Mantle of the Dawn]] || Leather || 8x [[Enchanted Leather]]<br/>4x [[Living Essence]]<br/>4x [[Guardian Stone]]<br/>2x [[Rune Thread]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Golden Mantle of the Dawn]]
+|-
+| [[Heavy Scorpid Shoulders]] || Mail || 14x [[Rugged Leather]]<br/>14x [[Heavy Scorpid Scale]]<br/>2x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Heavy Scorpid Shoulders]]
+|-
+| [[Hide of the Wild]] || Cloak || 30x [[Rugged Leather]]<br/>12x [[Living Essence]]<br/>10x [[Essence of Water]]<br/>8x [[Rune Thread]]<br/>8x [[Larval Acid]]<br/>3x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Hide of the Wild]]
+|-
+| [[Icy Scale Bracers]] || Mail || 16x [[Heavy Scorpid Scale]]<br/>4x [[Ironweb Spider Silk]]<br/>4x [[Frozen Rune]]<br/>2x [[Essence of Water]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | May be known to some players, but no longer available.
+|-
+| [[Icy Scale Breastplate]] || Mail || 24x [[Heavy Scorpid Scale]]<br/>7x [[Frozen Rune]]<br/>4x [[Cured Rugged Hide]]<br/>4x [[Ironweb Spider Silk]]<br/>2x [[Essence of Water]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | May be known to some players, but no longer available.
+|-
+| [[Icy Scale Gauntlets]] || Mail || 16x [[Heavy Scorpid Scale]]<br/>5x [[Frozen Rune]]<br/>4x [[Ironweb Spider Silk]]<br/>3x [[Cured Rugged Hide]]<br/>2x [[Essence of Water]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | May be known to some players, but no longer available.
+|-
+| [[Lava Belt]] || Leather || 5x [[Lava Core]]<br/>4x [[Cured Rugged Hide]]<br/>4x [[Ironweb Spider Silk]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Lava Belt]]
+|-
+| [[Living Breastplate]] || Leather || 16x [[Rugged Leather]]<br/>8x [[Living Essence]]<br/>2x [[Rune Thread]]<br/>2x [[Mooncloth]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Living Breastplate]]
+|-
+| [[Molten Belt]] || Leather || 7x [[Lava Core]]<br/>6x [[Essence of Earth]]<br/>4x [[Ironweb Spider Silk]]<br/>4x [[Cured Rugged Hide]]<br/>2x [[Fiery Core]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Molten Belt]]
+|-
+| [[Molten Helm]] || Leather || 15x [[Core Leather]]<br/>6x [[Lava Core]]<br/>3x [[Fiery Core]]<br/>2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Molten Helm]]
+|-
+| [[Mongoose Boots]] || Leather || 12x [[Rugged Leather]]<br/>6x [[Essence of Air]]<br/>4x [[Rune Thread]]<br/>4x [[Black Diamond]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Mongoose Boots]]
+|-
+| [[Onyxia Scale Cloak]] || Cloak || 1x [[Scale of Onyxia]]<br/>1x [[Rune Thread]]<br/>1x [[Cindercloth Cloak]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | Learned from [[quest]]:<br/>[[The Journey Has Just Begun (Alliance)]] or<br/>[[The Journey Has Just Begun (Horde)]]
+|-
+| [[Polar Bracers]] || Leather || 12x [[Enchanted Leather]]<br/>4x [[Ironweb Spider Silk]]<br/>4x [[Frozen Rune]]<br/>2x [[Essence of Water]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | May be known to some players, but no longer available.
+|-
+| [[Polar Gloves]] || Leather || 12x [[Enchanted Leather]]<br/>5x [[Frozen Rune]]<br/>4x [[Ironweb Spider Silk]]<br/>3x [[Cured Rugged Hide]]<br/>2x [[Essence of Water]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | May be known to some players, but no longer available.
+|-
+| [[Polar Tunic]] || Leather || 16x [[Enchanted Leather]]<br/>7x [[Frozen Rune]]<br/>4x [[Ironweb Spider Silk]]<br/>4x [[Cured Rugged Hide]]<br/>2x [[Essence of Water]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | May be known to some players, but no longer available.
+|-
+| [[Primal Batskin Bracers]] || Leather || 8x [[Primal Bat Leather]]<br/>4x [[Living Essence]]<br/>3x [[Rune Thread]]<br/>3x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Primal Batskin Bracers]]
+|-
+| [[Primal Batskin Gloves]] || Leather || 10x [[Primal Bat Leather]]<br/>4x [[Living Essence]]<br/>4x [[Cured Rugged Hide]]<br/>3x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Primal Batskin Gloves]]
+|-
+| [[Primal Batskin Jerkin]] || Leather || 14x [[Primal Bat Leather]]<br/>5x [[Cured Rugged Hide]]<br/>4x [[Rune Thread]]<br/>4x [[Living Essence]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Primal Batskin Jerkin]]
+|-
+| [[Red Dragonscale Breastplate]] || Mail || 40x [[Rugged Leather]]<br/>30x [[Red Dragonscale]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Red Dragonscale Breastplate]]
+|-
+| [[Runic Leather Armor]] || Leather || 22x [[Rugged Leather]]<br/>16x [[Runecloth]]<br/>4x [[Enchanted Leather]]<br/>2x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Runic Leather Pants]] || Leather || 18x [[Rugged Leather]]<br/>12x [[Runecloth]]<br/>2x [[Enchanted Leather]]<br/>1x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Runic Leather Shoulders]] || Leather || 18x [[Runecloth]]<br/>16x [[Rugged Leather]]<br/>4x [[Enchanted Leather]]<br/>2x [[Rune Thread]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Sandstalker Bracers]] || Mail || 20x [[Silithid Chitin]]<br/>2x [[Larval Acid]]<br/>1x [[Heavy Silithid Carapace]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Sandstalker Bracers]]
+|-
+| [[Sandstalker Breastplate]] || Mail || 40x [[Silithid Chitin]]<br/>3x [[Heavy Silithid Carapace]]<br/>2x [[Larval Acid]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Sandstalker Breastplate]]
+|-
+| [[Sandstalker Gauntlets]] || Mail || 30x [[Silithid Chitin]]<br/>2x [[Larval Acid]]<br/>2x [[Heavy Silithid Carapace]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Sandstalker Gauntlets]]
+|-
+| [[Shifting Cloak]] || Cloak || 30x [[Rugged Leather]]<br/>12x [[Essence of Air]]<br/>8x [[Rune Thread]]<br/>8x [[Guardian Stone]]<br/>4x [[Skin of Shadow]]<br/>4x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Shifting Cloak]]
+|-
+| [[Spitfire Bracers]] || Mail || 20x [[Silithid Chitin]]<br/>2x [[Essence of Fire]]<br/>1x [[Light Silithid Carapace]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Spitfire Bracers]]
+|-
+| [[Spitfire Breastplate]] || Mail || 40x [[Silithid Chitin]]<br/>3x [[Light Silithid Carapace]]<br/>2x [[Essence of Fire]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Spitfire Breastplate]]
+|-
+| [[Spitfire Gauntlets]] || Mail || 30x [[Silithid Chitin]]<br/>2x [[Light Silithid Carapace]]<br/>2x [[Essence of Fire]]<br/>1x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Spitfire Gauntlets]]
+|-
+| [[Stormshroud Gloves]] || Leather || 6x [[Enchanted Leather]]<br/>4x [[Essence of Water]]<br/>4x [[Essence of Air]]<br/>2x [[Ironweb Spider Silk]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Stormshroud Gloves]]
+|-
+| [[Swift Flight Bracers]] || Mail || 60x [[Ironfeather]]<br/>12x [[Rugged Leather]]<br/>8x [[Larval Acid]]<br/>4x [[Rune Thread]]<br/>4x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Swift Flight Bracers]]
+|-
+| [[Timbermaw Brawlers]] || Leather || 8x [[Enchanted Leather]]<br/>6x [[Powerful Mojo]]<br/>6x [[Living Essence]]<br/>2x [[Ironweb Spider Silk]]<br/>2x [[Cured Rugged Hide]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Timbermaw Brawlers]]
+|-
+| [[Volcanic Shoulders]] || Leather || 10x [[Rugged Leather]]<br/>2x [[Rune Thread]]<br/>1x [[Essence of Fire]]<br/>1x [[Essence of Earth]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Pattern: Volcanic Shoulders]]
+|-
+| [[Wicked Leather Armor]] || Leather || 20x [[Rugged Leather]]<br/>4x [[Black Dye]]<br/>2x [[Cured Rugged Hide]]<br/>2x [[Felcloth]]<br/>2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|-
+| [[Wicked Leather Belt]] || Leather || 14x [[Rugged Leather]]<br/>2x [[Black Dye]]<br/>2x [[Rune Thread]] || {{RecipeTable/Difficulty|300|320|330|340}} || style="text-align:center" | [[Leatherworking trainers|Trainer]]
+|}
+</onlyinclude>
+
+==Bot==
+<onlyinclude>{{ProfessionTable|profession=Leatherworking|expansion=Classic Leatherworking|category={{FULLPAGENAME}}}}</onlyinclude>
+
+[[Category:Leatherworking]]
+[[Category:Leatherworking crafted items| Patterns01]]
