@@ -3,6 +3,7 @@ name: Read the auction houses and publish
 on:
   schedule:
     - cron: "17 * * * *"      # every hour; Blizzard refreshes about once an hour
+    - cron: "47 * * * *"      # a second chance: GitHub can skip or delay a scheduled run; an unchanged house is a cheap 304
   workflow_dispatch:
   push:
     branches: [main]
