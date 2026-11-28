@@ -1,0 +1,73 @@
+name: Read the auction houses and publish
+
+on:
+  schedule:
+    - cron: "17 * * * *"      # every hour; Blizzard refreshes about once an hour
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore the history
+        uses: actions/cache/restore@v4
+        with:
+          path: public/data
+          key: data-${{ github.run_id }}
+          restore-keys: data-
+
+      - name: Fall back to the live site when the cache is empty
+        run: |
+          if [ ! -f public/data/meta.json ]; then
+            python collector/restore.py public/data "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"
+          fi
+
+      - name: Read every auction house
+        env:
+          BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
+          BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
+        run: python collector/collect.py --out public/data --regions eu,us --lookups 1500
+
+      - name: Keep the history for the next run
+        uses: actions/cache/save@v4
+        with:
+          path: public/data
+          key: data-${{ github.run_id }}
+
+      - name: Add the website
+        run: |
+          rm -f public/data/catalog.json.tmp
+          cp -r site/. public/
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
