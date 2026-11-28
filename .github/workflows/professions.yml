@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   gather:
@@ -20,7 +20,12 @@ jobs:
           BLIZZARD_CLIENT_ID: ${{ secrets.BLIZZARD_CLIENT_ID }}
           BLIZZARD_CLIENT_SECRET: ${{ secrets.BLIZZARD_CLIENT_SECRET }}
         run: python collector/professions_dump.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: professions-dump
-          path: dump
+      - name: Keep the dump on its own branch
+        run: |
+          cd dump
+          git init -q -b professions-dump
+          git config user.name "0xgle"
+          git config user.email "0xgle@users.noreply.github.com"
+          git add -A
+          git commit -qm "Profession data dump"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" professions-dump
