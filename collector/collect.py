@@ -58,12 +58,12 @@ class Api:
         self.token = None
         self.calls = 0
 
-    def _http(self, url, headers=None, data=None, timeout=120):
+    def _http(self, url, headers=None, data=None, timeout=120, tries=4):
         req = urllib.request.Request(url, data=data, headers=dict(headers or {}))
         req.add_header("Accept-Encoding", "gzip")
         req.add_header("User-Agent", "0xgle-Mint-Market/" + VERSION)
         last = None
-        for attempt in range(4):
+        for attempt in range(tries):
             try:
                 with urllib.request.urlopen(req, timeout=timeout) as r:
                     body = r.read()
@@ -80,7 +80,8 @@ class Api:
                     break
             except (urllib.error.URLError, TimeoutError, OSError) as e:
                 last = e
-            time.sleep(2 * (attempt + 1))
+            if attempt + 1 < tries:
+                time.sleep(2 * (attempt + 1))
         return 0, None, b""
 
     def login(self):
@@ -92,14 +93,14 @@ class Api:
             raise SystemExit("no access token (HTTP %d)" % status)
         self.token = json.loads(body)["access_token"]
 
-    def get(self, region, path, namespace, since=None):
+    def get(self, region, path, namespace, since=None, timeout=120, tries=4):
         base = self.base or "https://%s.api.blizzard.com" % region
         url = "%s%s?namespace=%s-%s" % (base, path, namespace, region)
         headers = {"Authorization": "Bearer " + self.token}
         if since:
             headers["If-Modified-Since"] = since
         self.calls += 1
-        status, head, body = self._http(url, headers)
+        status, head, body = self._http(url, headers, timeout=timeout, tries=tries)
         doc = None
         if status == 200 and body:
             try:
@@ -274,7 +275,7 @@ def write_house(folder, house_id, info, items, ts):
 
 
 # -------------------------------------------------------------------- items
-def lookup_items(api, region, ids, catalog, limit):
+def lookup_items(api, region, ids, catalog, limit, budget=300):
     """Names, quality, class, vendor price and icon from the item API, a few
     hundred a run. Items the API does not know are tried again after a week."""
     now = int(time.time())
@@ -283,10 +284,21 @@ def lookup_items(api, region, ids, catalog, limit):
     if not todo:
         return 0
 
+    deadline = time.time() + budget
+    tally = {"ok": 0, "missing": 0, "failed": 0, "late": 0}
+
     def one(iid):
-        status, _, doc = api.get(region, "/data/wow/item/%d" % iid, "static-forever")
-        if status != 200 or not doc:
+        if time.time() > deadline:
+            tally["late"] += 1
+            return iid, None
+        status, _, doc = api.get(region, "/data/wow/item/%d" % iid, "static-forever", timeout=15, tries=2)
+        if status == 404:
+            tally["missing"] += 1
             return iid, {"x": 1, "t": now}
+        if status != 200 or not doc:
+            tally["failed"] += 1
+            return iid, None
+        tally["ok"] += 1
         name = doc.get("name")
         names = name if isinstance(name, dict) else {"en_US": name}
         e = {"n": {k: names[k] for k in NAME_LOCALES if names.get(k)}, "t": now}
@@ -298,7 +310,7 @@ def lookup_items(api, region, ids, catalog, limit):
             e["s"] = doc["sell_price"]
         media = doc.get("media") or {}
         if isinstance(media, dict) and media.get("id"):
-            ms, _, mdoc = api.get(region, "/data/wow/media/item/%d" % media["id"], "static-forever")
+            ms, _, mdoc = api.get(region, "/data/wow/media/item/%d" % media["id"], "static-forever", timeout=15, tries=2)
             for a in (mdoc or {}).get("assets") or []:
                 if a.get("key") == "icon" and isinstance(a.get("value"), str):
                     e["i"] = a["value"].rsplit("/", 1)[-1].rsplit(".", 1)[0]
@@ -306,12 +318,15 @@ def lookup_items(api, region, ids, catalog, limit):
 
     with cf.ThreadPoolExecutor(8) as pool:
         for iid, e in pool.map(one, todo):
+            if e is None:
+                continue
             old = catalog.get(str(iid), {})
             if e.get("x") and old.get("n"):
                 old["t"] = now  # keep what a seed gave
                 continue
             catalog[str(iid)] = e
-    return len(todo)
+    log("item lookups: %(ok)d found, %(missing)d unknown to the API, %(failed)d failed, %(late)d left for next run" % tally)
+    return tally["ok"] + tally["missing"]
 
 
 def write_names(out, catalog, seed):
